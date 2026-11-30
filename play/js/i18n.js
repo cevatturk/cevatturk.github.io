@@ -24,8 +24,8 @@
             ],
             // Character Studio
             charSub: "Bölümlerde topladığın <strong>Coin (✪)</strong> ile gerçekçi tarihi ve modern kıyafetleri aç! Kıyafeti giydirince karakterin <strong>yüz tipi, bıyığı/sakalı ve duruşu</strong> da gerçekle birebir değişir!",
-            btnAdChestChar: "🎬 Reklam İzle (+50 ✪ Coin)",
-            btnAdChestCust: "🎬 Reklam İzle (+10 ❖ Zümrüt & +50 ✪ Coin)",
+            btnAdChestChar: "✪ +50 Coin Kazan & Reklam İzle",
+            btnAdChestCust: "🎁 +10 ❖ Zümrüt & +50 ✪ Coin Kazan • Reklam İzle",
             charTabAll: "🌟 Tüm Karakterler",
             charTabOwned: "✅ Satın Alınanlar",
             charTabLocked: "🔒 Satın Alınabilir",
@@ -166,17 +166,17 @@
             // Insufficient Balance Modal
             insuffEmeraldTitle: "ANTİK ZÜMRÜT (❖) BAKİYESİ YETERSİZ!",
             insuffEmeraldDesc: "<strong>{item}</strong> özelliğini açmak için <strong>{missing} ❖ Antik Zümrüt</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+10 ❖ Zümrüt + 25 ✪ Coin</strong> hediye alabilirsin!",
-            insuffEmeraldBtn: "🎬 Reklam İzle & +10 ❖ Zümrüt Hediye Al",
+            insuffEmeraldBtn: "❖ +10 Zümrüt Hediye Al & Reklam İzle",
             insuffCrystalTitle: "MAVİ KRİSTAL (◆) BAKİYESİ YETERSİZ!",
             insuffCrystalDesc: "<strong>{item}</strong> güçlendirmesini açmak için <strong>{missing} ◆ Kristal</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+80 ◆ Kristal + 5 ❖ Zümrüt</strong> hediye alabilirsin!",
-            insuffCrystalBtn: "🎬 Reklam İzle & +80 ◆ Kristal Hediye Al",
+            insuffCrystalBtn: "◆ +80 Kristal Hediye Al & Reklam İzle",
             insuffGoldTitle: "ALTIN COİN (✪) BAKİYESİ YETERSİZ!",
             insuffGoldDesc: "<strong>{item}</strong> karakterini açmak için <strong>{missing} ✪ Coin</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+50 ✪ Altın Coin Hediye</strong> alabilirsin!",
-            insuffGoldBtn: "🎬 Reklam İzle & +50 ✪ Coin Hediye Al",
+            insuffGoldBtn: "✪ +50 Coin Hediye Al & Reklam İzle",
             btnCancel: "Vazgeç",
             // Pause / Victory / Game Over Ad buttons & Update Modal
-            btnReviveAd: "🎬 Reklam İzle & Kaldığın Yerden Canlan (+3 ♥)",
-            btnDoubleAd: "🎬 Reklam İzle & Bölüm Ödüllerini 2'ye Katla (2x ✪❖◆)",
+            btnReviveAd: "❤️ Kaldığın Yerden Canlan & Reklam İzle (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ Bölüm Ödüllerini 2'ye Katla & Reklam İzle (2x ✪❖◆)",
             updateTitle: "YENİ GÜNCELLEME MEVCUT!",
             updateDesc: "<strong>Marinext 2100</strong> oyununun yeni sürümü yayınlandı! En yeni özellikler ve iyileştirmeler için hemen güncelleyin.",
             btnDoUpdate: "📲 GOOGLE PLAY'DEN GÜNCELLE ▶",
@@ -194,8 +194,8 @@
             btnTestAd: "🎬 REKLAM TESTİ",
             crystalLabel: "Kristal:",
             btnTutorialSkip: "⏩ Rehberi Atla",
-            btnReviveAd1: "🎬 Reklam İzle & Canlan (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 Reklam İzle & Son Şans Canlan (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ Kaldığın Yerden Canlan & Reklam İzle (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ Kaldığın Yerden Canlan (Son Şans) & Reklam İzle (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ Hiper Hız (120 FPS)",
             profileSpeedStd: "⚡ Standart Hız",
             profileHeartsWord: "Can",
@@ -210,7 +210,10 @@
             adOpeningBtn: "📺 Reklam Açılıyor...",
             adSkippedNotice: "ℹ️ Ödülü kazanmak için video sonuna kadar izlenmelidir.",
             adUnavailableAlert: "Şu anda uygun video reklam yüklenemedi veya internet bağlantınız kapalı. Lütfen birkaç saniye sonra tekrar deneyin.",
+            adOverlayPrefix: "🎁 OYUN İÇİ BONUS •",
             adOverlayBadge: "ÖDÜLLÜ VİDEO",
+            adOverlayDefaultTitle: "Ödüllü Bonus Video",
+            adOverlayDefaultDesc: "Süre tamamlandığında ödülün anında hesabına eklenecek!",
             adOverlayPlaying: "⏳ Hazırlanıyor... ({sec})",
             adOverlayReady: "🎁 Ödülü Al ve Kapat",
             adOverlayClaimBtn: "🎁 Ödülü Al ve Kapat",
@@ -245,8 +248,8 @@
                 "ZONE 10: IMPERIAL THRONE"
             ],
             charSub: "Unlock realistic historical and cyber outfits using <strong>Coins (✪)</strong> collected in levels! Equipping an outfit also changes your hero's <strong>face, beard/mustache, and stance</strong>!",
-            btnAdChestChar: "🎬 Watch Ad (+50 ✪ Coin)",
-            btnAdChestCust: "🎬 Watch Ad (+10 ❖ Emerald & +50 ✪ Coin)",
+            btnAdChestChar: "✪ Get +50 Coins & Watch Ad",
+            btnAdChestCust: "🎁 Get +10 ❖ Emeralds & +50 ✪ Coins • Watch Ad",
             charTabAll: "🌟 All Heroes",
             charTabOwned: "✅ Owned",
             charTabLocked: "🔒 Available to Unlock",
@@ -380,16 +383,16 @@
             btnCloseFeedback: "CLOSE ✕",
             insuffEmeraldTitle: "NOT ENOUGH ANCIENT EMERALDS (❖)!",
             insuffEmeraldDesc: "You need <strong>{missing} ❖ more Ancient Emeralds</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+10 ❖ Emeralds + 25 ✪ Coins</strong> instantly!",
-            insuffEmeraldBtn: "🎬 Watch Ad & Get +10 ❖ Emeralds",
+            insuffEmeraldBtn: "❖ Get +10 Free Emeralds & Watch Ad",
             insuffCrystalTitle: "NOT ENOUGH BLUE CRYSTALS (◆)!",
             insuffCrystalDesc: "You need <strong>{missing} ◆ more Crystals</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+80 ◆ Crystals + 5 ❖ Emeralds</strong> instantly!",
-            insuffCrystalBtn: "🎬 Watch Ad & Get +80 ◆ Crystals",
+            insuffCrystalBtn: "◆ Get +80 Free Crystals & Watch Ad",
             insuffGoldTitle: "NOT ENOUGH GOLD COINS (✪)!",
             insuffGoldDesc: "You need <strong>{missing} ✪ more Coins</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+50 ✪ Gold Coins</strong> instantly!",
-            insuffGoldBtn: "🎬 Watch Ad & Get +50 ✪ Coins",
+            insuffGoldBtn: "✪ Get +50 Free Coins & Watch Ad",
             btnCancel: "Cancel",
-            btnReviveAd: "🎬 Watch Ad & Revive On The Spot (+3 ♥)",
-            btnDoubleAd: "🎬 Watch Ad & Double Level Rewards (2x ✪❖◆)",
+            btnReviveAd: "❤️ Revive Where You Died & Watch Ad (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ Double Level Rewards & Watch Ad (2x ✪❖◆)",
             updateTitle: "NEW UPDATE AVAILABLE!",
             updateDesc: "A new version of <strong>Marinext 2100</strong> is live! Update now for the latest features and improvements.",
             btnDoUpdate: "📲 UPDATE ON GOOGLE PLAY ▶",
@@ -407,8 +410,8 @@
             btnTestAd: "🎬 TEST AD",
             crystalLabel: "Crystal:",
             btnTutorialSkip: "⏩ Skip Guide",
-            btnReviveAd1: "🎬 Watch Ad & Revive (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 Watch Ad & Last Chance Revive (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ Revive Where You Died & Watch Ad (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ Revive Where You Died (Last Chance) & Watch Ad (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ Hyper Speed (120 FPS)",
             profileSpeedStd: "⚡ Standard Speed",
             profileHeartsWord: "Hearts",
@@ -424,6 +427,9 @@
             adSkippedNotice: "ℹ️ Please watch the full video to receive your reward.",
             adUnavailableAlert: "No video ad is currently available or internet connection is offline. Please try again in a few seconds.",
             adOverlayBadge: "REWARDED VIDEO",
+            adOverlayDefaultDesc: "Your reward will be added automatically when playback finishes!",
+            adOverlayDefaultTitle: "Rewarded Bonus Video",
+            adOverlayPrefix: "🎁 IN-GAME BONUS •",
             adOverlayPlaying: "⏳ Preparing... ({sec})",
             adOverlayReady: "🎁 Claim Reward & Close",
             adOverlayClaimBtn: "🎁 Claim Reward & Close",
@@ -458,8 +464,8 @@
                 "ЗОНА 10: ИМПЕРСКИЙ ТРОН"
             ],
             charSub: "Открывай исторические и кибер-костюмы за <strong>Монеты (✪)</strong>! При смене костюма меняются <strong>черты лица, борода/усы и стойка героя</strong>!",
-            btnAdChestChar: "🎬 Реклама (+50 ✪ Монет)",
-            btnAdChestCust: "🎬 Реклама (+10 ❖ Изумрудов и +50 ✪)",
+            btnAdChestChar: "✪ Получить +50 монет и реклама",
+            btnAdChestCust: "🎁 Получить +10 ❖ изумрудов и +50 ✪ монет • Реклама",
             charTabAll: "🌟 Все Герои",
             charTabOwned: "✅ Купленные",
             charTabLocked: "🔒 Доступные",
@@ -593,16 +599,16 @@
             btnCloseFeedback: "ЗАКРЫТЬ ✕",
             insuffEmeraldTitle: "НЕДОСТАТОЧНО ДРЕВНИХ ИЗУМРУДОВ (❖)!",
             insuffEmeraldDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ❖ Изумрудов</strong>.<br>Посмотрите короткое видео и получите <strong>+10 ❖ Изумрудов + 25 ✪ Монет</strong>!",
-            insuffEmeraldBtn: "🎬 Смотреть видео (+10 ❖ Изумрудов)",
+            insuffEmeraldBtn: "❖ Получить +10 изумрудов и посмотреть рекламу",
             insuffCrystalTitle: "НЕДОСТАТОЧНО СИНИХ КРИСТАЛЛОВ (◆)!",
             insuffCrystalDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ◆ Кристаллов</strong>.<br>Посмотрите короткое видео и получите <strong>+80 ◆ Кристаллов + 5 ❖ Изумрудов</strong>!",
-            insuffCrystalBtn: "🎬 Смотреть видео (+80 ◆ Кристаллов)",
+            insuffCrystalBtn: "◆ Получить +80 кристаллов и посмотреть рекламу",
             insuffGoldTitle: "НЕДОСТАТОЧНО ЗОЛОТЫХ МОНЕТ (✪)!",
             insuffGoldDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ✪ Монет</strong>.<br>Посмотрите короткое видео и получите <strong>+50 ✪ Золотых Монет</strong>!",
-            insuffGoldBtn: "🎬 Смотреть видео (+50 ✪ Монет)",
+            insuffGoldBtn: "✪ Получить +50 монет и посмотреть рекламу",
             btnCancel: "Отмена",
-            btnReviveAd: "🎬 Смотреть рекламу и воскреснуть на месте (+3 ♥)",
-            btnDoubleAd: "🎬 Смотреть рекламу и удвоить награду (2x ✪❖◆)",
+            btnReviveAd: "❤️ Воскреснуть на месте и посмотреть рекламу (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ Удвоить награды уровня и посмотреть рекламу (2x ✪❖◆)",
             updateTitle: "ДОСТУПНО ОБНОВЛЕНИЕ!",
             updateDesc: "Вышла новая версия <strong>Marinext 2100</strong>! Обновите игру в Google Play.",
             btnDoUpdate: "📲 ОБНОВИТЬ В GOOGLE PLAY ▶",
@@ -620,8 +626,8 @@
             btnTestAd: "🎬 ТЕСТ РЕКЛАМЫ",
             crystalLabel: "Кристалл:",
             btnTutorialSkip: "⏩ Пропустить",
-            btnReviveAd1: "🎬 Возродиться за рекламу (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 Возродиться — последний шанс (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ Воскреснуть на месте и посмотреть рекламу (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ Воскреснуть на месте (Последний шанс) и реклама (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ Гипер-скорость (120 FPS)",
             profileSpeedStd: "⚡ Стандартная скорость",
             profileHeartsWord: "Жизни",
@@ -637,6 +643,9 @@
             adSkippedNotice: "ℹ️ Пожалуйста, досмотрите видео до конца, чтобы получить награду.",
             adUnavailableAlert: "Видеореклама сейчас недоступна или нет интернет-соединения. Попробуйте через пару секунд.",
             adOverlayBadge: "ВИДЕО С НАГРАДОЙ",
+            adOverlayDefaultDesc: "По окончании видео награда будет зачислена автоматически!",
+            adOverlayDefaultTitle: "Бонусное видео с наградой",
+            adOverlayPrefix: "🎁 ИГРОВОЙ БОНУС •",
             adOverlayPlaying: "⏳ Подготовка... ({sec})",
             adOverlayReady: "🎁 Забрать награду и закрыть",
             adOverlayClaimBtn: "🎁 Забрать награду и закрыть",
@@ -671,8 +680,8 @@
                 "ZONA 10: TRONO IMPERIALE"
             ],
             charSub: "Sblocca costumi storici e cyber con le <strong>Monete (✪)</strong>! Ogni costume cambia anche <strong>il volto, la barba/baffi e la postura dell'eroe</strong>!",
-            btnAdChestChar: "🎬 Guarda Video (+50 ✪ Monete)",
-            btnAdChestCust: "🎬 Guarda Video (+10 ❖ Smeraldi & +50 ✪)",
+            btnAdChestChar: "✪ Ottieni +50 Monete & Guarda Video",
+            btnAdChestCust: "🎁 Ottieni +10 ❖ Smeraldi & +50 ✪ Monete • Guarda Video",
             charTabAll: "🌟 Tutti gli Eroi",
             charTabOwned: "✅ Sbloccati",
             charTabLocked: "🔒 Da Sbloccare",
@@ -806,16 +815,16 @@
             btnCloseFeedback: "CHIUDI ✕",
             insuffEmeraldTitle: "SMERALDI ANTICHI (❖) INSUFFICIENTI!",
             insuffEmeraldDesc: "Ti mancano <strong>{missing} ❖ Smeraldi</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+10 ❖ Smeraldi + 25 ✪ Monete</strong>!",
-            insuffEmeraldBtn: "🎬 Guarda Video (+10 ❖ Smeraldi)",
+            insuffEmeraldBtn: "❖ Ottieni +10 Smeraldi Gratis & Guarda Video",
             insuffCrystalTitle: "CRISTALLI BLU (◆) INSUFFICIENTI!",
             insuffCrystalDesc: "Ti mancano <strong>{missing} ◆ Cristalli</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+80 ◆ Cristalli + 5 ❖ Smeraldi</strong>!",
-            insuffCrystalBtn: "🎬 Guarda Video (+80 ◆ Cristalli)",
+            insuffCrystalBtn: "◆ Ottieni +80 Cristalli Gratis & Guarda Video",
             insuffGoldTitle: "MONETE D'ORO (✪) INSUFFICIENTI!",
             insuffGoldDesc: "Ti mancano <strong>{missing} ✪ Monete</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+50 ✪ Monete d'Oro</strong>!",
-            insuffGoldBtn: "🎬 Guarda Video (+50 ✪ Monete)",
+            insuffGoldBtn: "✪ Ottieni +50 Monete Gratis & Guarda Video",
             btnCancel: "Annulla",
-            btnReviveAd: "🎬 Guarda Video e Risorgi Subito (+3 ♥)",
-            btnDoubleAd: "🎬 Guarda Video e Raddoppia i Premi (2x ✪❖◆)",
+            btnReviveAd: "❤️ Risorgi dal Punto Esatto & Guarda Video (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ Raddoppia i Premi del Livello & Guarda Video (2x ✪❖◆)",
             updateTitle: "NUOVO AGGIORNAMENTO DISPONIBILE!",
             updateDesc: "È disponibile una nuova versione di <strong>Marinext 2100</strong>! Aggiorna subito da Google Play.",
             btnDoUpdate: "📲 AGGIORNA SU GOOGLE PLAY ▶",
@@ -833,8 +842,8 @@
             btnTestAd: "🎬 TEST PUBBLICITÀ",
             crystalLabel: "Cristallo:",
             btnTutorialSkip: "⏩ Salta Guida",
-            btnReviveAd1: "🎬 Guarda Pubblicità & Rivivi (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 Guarda Pubblicità & Ultima Possibilità (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ Risorgi dal Punto Esatto & Guarda Pubblicità (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ Risorgi sul Posto (Ultima Chance) & Guarda Pubblicità (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ Velocità Iper (120 FPS)",
             profileSpeedStd: "⚡ Velocità Standard",
             profileHeartsWord: "Cuori",
@@ -850,6 +859,9 @@
             adSkippedNotice: "ℹ️ Guarda il video fino alla fine per ricevere la ricompensa.",
             adUnavailableAlert: "Pubblicità non disponibile al momento o connessione assente. Riprova tra poco.",
             adOverlayBadge: "VIDEO PREMIATO",
+            adOverlayDefaultDesc: "Il premio verrà aggiunto automaticamente al termine della riproduzione!",
+            adOverlayDefaultTitle: "Video Bonus Premiato",
+            adOverlayPrefix: "🎁 BONUS DI GIOCO •",
             adOverlayPlaying: "⏳ Preparazione... ({sec})",
             adOverlayReady: "🎁 Riscatta Premio e Chiudi",
             adOverlayClaimBtn: "🎁 Riscatta Premio e Chiudi",
@@ -884,8 +896,8 @@
                 "ZONA 10: TRONO IMPERIAL"
             ],
             charSub: "¡Desbloquea trajes históricos y cibernéticos con las <strong>Monedas (✪)</strong>! ¡Al equipar un traje también cambian <strong>el rostro, la barba/bigote y la postura del héroe</strong>!",
-            btnAdChestChar: "🎬 Ver Video (+50 ✪ Monedas)",
-            btnAdChestCust: "🎬 Ver Video (+10 ❖ Esmeraldas y +50 ✪)",
+            btnAdChestChar: "✪ Gana +50 Monedas y Ver Video",
+            btnAdChestCust: "🎁 Gana +10 ❖ Esmeraldas y +50 ✪ Monedas • Ver Video",
             charTabAll: "🌟 Todos los Héroes",
             charTabOwned: "✅ Desbloqueados",
             charTabLocked: "🔒 Por Desbloquear",
@@ -1019,16 +1031,16 @@
             btnCloseFeedback: "CERRAR ✕",
             insuffEmeraldTitle: "¡ESMERALDAS ANTIGUAS (❖) INSUFICIENTES!",
             insuffEmeraldDesc: "Te faltan <strong>{missing} ❖ Esmeraldas</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+10 ❖ Esmeraldas + 25 ✪ Monedas</strong> al instante!",
-            insuffEmeraldBtn: "🎬 Ver Video (+10 ❖ Esmeraldas)",
+            insuffEmeraldBtn: "❖ Recibir +10 Esmeraldas Gratis y Ver Video",
             insuffCrystalTitle: "¡CRISTALES AZULES (◆) INSUFICIENTES!",
             insuffCrystalDesc: "Te faltan <strong>{missing} ◆ Cristales</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+80 ◆ Cristales + 5 ❖ Esmeraldas</strong> al instante!",
-            insuffCrystalBtn: "🎬 Ver Video (+80 ◆ Cristales)",
+            insuffCrystalBtn: "◆ Recibir +80 Cristales Gratis y Ver Video",
             insuffGoldTitle: "¡MONEDAS DE ORO (✪) INSUFICIENTES!",
             insuffGoldDesc: "Te faltan <strong>{missing} ✪ Monedas</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+50 ✪ Monedas de Oro</strong> al instante!",
-            insuffGoldBtn: "🎬 Ver Video (+50 ✪ Monedas)",
+            insuffGoldBtn: "✪ Recibir +50 Monedas Gratis y Ver Video",
             btnCancel: "Cancelar",
-            btnReviveAd: "🎬 Ver Video y Revivir en el Lugar (+3 ♥)",
-            btnDoubleAd: "🎬 Ver Video y Duplicar Recompensas (2x ✪❖◆)",
+            btnReviveAd: "❤️ Revivir Donde Caíste y Ver Video (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ Duplicar Premios del Nivel y Ver Video (2x ✪❖◆)",
             updateTitle: "¡NUEVA ACTUALIZACIÓN DISPONIBLE!",
             updateDesc: "¡Ya está disponible una nueva versión de <strong>Marinext 2100</strong>! Actualiza ahora en Google Play.",
             btnDoUpdate: "📲 ACTUALIZAR EN GOOGLE PLAY ▶",
@@ -1046,8 +1058,8 @@
             btnTestAd: "🎬 PROBAR ANUNCIO",
             crystalLabel: "Cristal:",
             btnTutorialSkip: "⏩ Saltar Guía",
-            btnReviveAd1: "🎬 Ver Anuncio y Revivir (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 Ver Anuncio y Última Oportunidad (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ Revivir Donde Caíste y Ver Anuncio (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ Revivir Donde Caíste (Última Oportunidad) y Ver Anuncio (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ Hipervelocidad (120 FPS)",
             profileSpeedStd: "⚡ Velocidad Estándar",
             profileHeartsWord: "Corazones",
@@ -1063,6 +1075,9 @@
             adSkippedNotice: "ℹ️ Mira el video completo para recibir tu recompensa.",
             adUnavailableAlert: "No hay anuncios disponibles en este momento o no hay conexión a internet. Inténtalo de nuevo.",
             adOverlayBadge: "VÍDEO BONIFICADO",
+            adOverlayDefaultDesc: "¡Tu premio se añadirá automáticamente al terminar el vídeo!",
+            adOverlayDefaultTitle: "Vídeo de Bonificación",
+            adOverlayPrefix: "🎁 BONO DEL JUEGO •",
             adOverlayPlaying: "⏳ Preparando... ({sec})",
             adOverlayReady: "🎁 Reclamar Recompensa y Cerrar",
             adOverlayClaimBtn: "🎁 Reclamar Recompensa y Cerrar",
@@ -1097,8 +1112,8 @@
                 "ZONE 10 : TRÔNE IMPÉRIAL"
             ],
             charSub: "Débloque des tenues historiques et cyber avec les <strong>Pièces (✪)</strong> ! Chaque tenue change aussi <strong>le visage, la barbe/moustache et la posture du héros</strong> !",
-            btnAdChestChar: "🎬 Voir Vidéo (+50 ✪ Pièces)",
-            btnAdChestCust: "🎬 Voir Vidéo (+10 ❖ Émeraudes & +50 ✪)",
+            btnAdChestChar: "✪ Gagner +50 Pièces & Voir une Pub",
+            btnAdChestCust: "🎁 Gagner +10 ❖ Émeraudes & +50 ✪ Pièces • Voir Pub",
             charTabAll: "🌟 Tous les Héros",
             charTabOwned: "✅ Débloqués",
             charTabLocked: "🔒 À Débloquer",
@@ -1232,16 +1247,16 @@
             btnCloseFeedback: "FERMER ✕",
             insuffEmeraldTitle: "ÉMERAUDES ANCIENNES (❖) INSUFFISANTES !",
             insuffEmeraldDesc: "Il te manque <strong>{missing} ❖ Émeraudes</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+10 ❖ Émeraudes + 25 ✪ Pièces</strong> immédiatement !",
-            insuffEmeraldBtn: "🎬 Voir Vidéo (+10 ❖ Émeraudes)",
+            insuffEmeraldBtn: "❖ Recevoir +10 Émeraudes Gratuites & Voir Pub",
             insuffCrystalTitle: "CRISTAUX BLEUS (◆) INSUFFISANTS !",
             insuffCrystalDesc: "Il te manque <strong>{missing} ◆ Cristaux</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+80 ◆ Cristaux + 5 ❖ Émeraudes</strong> immédiatement !",
-            insuffCrystalBtn: "🎬 Voir Vidéo (+80 ◆ Cristaux)",
+            insuffCrystalBtn: "◆ Recevoir +80 Cristaux Gratuits & Voir Pub",
             insuffGoldTitle: "PIÈCES D'OR (✪) INSUFFISANTES !",
             insuffGoldDesc: "Il te manque <strong>{missing} ✪ Pièces</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+50 ✪ Pièces d'Or</strong> immédiatement !",
-            insuffGoldBtn: "🎬 Voir Vidéo (+50 ✪ Pièces)",
+            insuffGoldBtn: "✪ Recevoir +50 Pièces Gratuites & Voir Pub",
             btnCancel: "Annuler",
-            btnReviveAd: "🎬 Voir Vidéo & Ressusciter sur Place (+3 ♥)",
-            btnDoubleAd: "🎬 Voir Vidéo & Doubler les Récompenses (2x ✪❖◆)",
+            btnReviveAd: "❤️ Reprendre sur Place & Voir une Vidéo (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ Doubler les Gains du Niveau & Voir une Vidéo (2x ✪❖◆)",
             updateTitle: "NOUVELLE MISE À JOUR DISPONIBLE !",
             updateDesc: "Une nouvelle version de <strong>Marinext 2100</strong> est disponible ! Mets à jour maintenant sur Google Play.",
             btnDoUpdate: "📲 METTRE À JOUR SUR GOOGLE PLAY ▶",
@@ -1259,8 +1274,8 @@
             btnTestAd: "🎬 TEST PUBLICITAIRE",
             crystalLabel: "Cristal :",
             btnTutorialSkip: "⏩ Passer le guide",
-            btnReviveAd1: "🎬 Regarder Pub & Revivre (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 Regarder Pub & Dernière Chance (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ Reprendre sur Place & Voir une Pub (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ Reprendre sur Place (Dernière Chance) & Voir une Pub (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ Hyper Vitesse (120 FPS)",
             profileSpeedStd: "⚡ Vitesse Standard",
             profileHeartsWord: "Cœurs",
@@ -1276,6 +1291,9 @@
             adSkippedNotice: "ℹ️ Regardez la vidéo jusqu'au bout pour recevoir la récompense.",
             adUnavailableAlert: "Aucune vidéo publicitaire disponible ou connexion internet absente. Réessayez dans un instant.",
             adOverlayBadge: "VIDÉO RÉCOMPENSÉE",
+            adOverlayDefaultDesc: "Votre récompense sera ajoutée automatiquement à la fin de la vidéo !",
+            adOverlayDefaultTitle: "Vidéo Bonus Récompensée",
+            adOverlayPrefix: "🎁 BONUS EN JEU •",
             adOverlayPlaying: "⏳ Préparation... ({sec})",
             adOverlayReady: "🎁 Récupérer Récompense & Fermer",
             adOverlayClaimBtn: "🎁 Récupérer Récompense & Fermer",
@@ -1310,8 +1328,8 @@
                 "지역 10: 제국의 왕좌"
             ],
             charSub: "스테이지에서 모은 <strong>코인(✪)</strong>으로 역사와 사이버 의상을 해금하세요! 의상을 장착하면 캐릭터의 <strong>얼굴형, 수염, 자세</strong>도 함께 변합니다!",
-            btnAdChestChar: "🎬 광고 보기 (+50 ✪ 코인)",
-            btnAdChestCust: "🎬 광고 보기 (+10 ❖ 에메랄드 & +50 ✪)",
+            btnAdChestChar: "✪ +50 코인 받기 & 광고 보기",
+            btnAdChestCust: "🎁 +10 ❖ 에메랄드 & +50 ✪ 코인 받기 • 광고 보기",
             charTabAll: "🌟 전체 캐릭터",
             charTabOwned: "✅ 보유 중",
             charTabLocked: "🔒 해금 가능",
@@ -1445,16 +1463,16 @@
             btnCloseFeedback: "닫기 ✕",
             insuffEmeraldTitle: "고대 에메랄드(❖)가 부족합니다!",
             insuffEmeraldDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ❖ 에메랄드</strong>가 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+10 ❖ 에메랄드 + 25 ✪ 코인</strong>을 받으세요!",
-            insuffEmeraldBtn: "🎬 광고 보고 +10 ❖ 에메랄드 받기",
+            insuffEmeraldBtn: "❖ +10 에메랄드 선물 받기 & 광고 보기",
             insuffCrystalTitle: "블루 크리스탈(◆)이 부족합니다!",
             insuffCrystalDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ◆ 크리스탈</strong>이 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+80 ◆ 크리스탈 + 5 ❖ 에메랄드</strong>를 받으세요!",
-            insuffCrystalBtn: "🎬 광고 보고 +80 ◆ 크리스탈 받기",
+            insuffCrystalBtn: "◆ +80 크리스탈 선물 받기 & 광고 보기",
             insuffGoldTitle: "골드 코인(✪)이 부족합니다!",
             insuffGoldDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ✪ 코인</strong>이 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+50 ✪ 골드 코인</strong>을 받으세요!",
-            insuffGoldBtn: "🎬 광고 보고 +50 ✪ 코인 받기",
+            insuffGoldBtn: "✪ +50 코인 선물 받기 & 광고 보기",
             btnCancel: "취소",
-            btnReviveAd: "🎬 광고 보고 그 자리에서 부활 (+3 ♥)",
-            btnDoubleAd: "🎬 광고 보고 스테이지 보상 2배 받기 (2x ✪❖◆)",
+            btnReviveAd: "❤️ 그 자리에서 부활 & 광고 보기 (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ 스테이지 보상 2배 받기 & 광고 보기 (2x ✪❖◆)",
             updateTitle: "새로운 업데이트 출시!",
             updateDesc: "<strong>Marinext 2100</strong> 최신 버전이 출시되었습니다! 지금 Google Play에서 업데이트하세요.",
             btnDoUpdate: "📲 GOOGLE PLAY에서 업데이트 ▶",
@@ -1472,8 +1490,8 @@
             btnTestAd: "🎬 광고 테스트",
             crystalLabel: "크리스탈:",
             btnTutorialSkip: "⏩ 가이드 건너뛰기",
-            btnReviveAd1: "🎬 광고 시청 후 부활 (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 광고 시청 후 마지막 부활 (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ 그 자리에서 부활 & 광고 보기 (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ 그 자리에서 마지막 부활 & 광고 보기 (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ 하이퍼 스피드 (120 FPS)",
             profileSpeedStd: "⚡ 표준 속도",
             profileHeartsWord: "생명",
@@ -1489,6 +1507,9 @@
             adSkippedNotice: "ℹ️ 보상을 받으려면 동영상을 끝까지 시청해야 합니다.",
             adUnavailableAlert: "현재 재생 가능한 동영상 광고가 없거나 인터넷이 오프라인입니다. 잠시 후 다시 시도해 주세요.",
             adOverlayBadge: "보상형 동영상",
+            adOverlayDefaultDesc: "영상이 끝나면 보상이 자동으로 계정에 지급됩니다!",
+            adOverlayDefaultTitle: "보상형 보너스 동영상",
+            adOverlayPrefix: "🎁 인게임 보너스 •",
             adOverlayPlaying: "⏳ 준비 중... ({sec})",
             adOverlayReady: "🎁 보상 받기 및 닫기",
             adOverlayClaimBtn: "🎁 보상 받기 및 닫기",
@@ -1523,8 +1544,8 @@
                 "区域 10: 帝国王座"
             ],
             charSub: "使用关卡中收集的<strong>金币 (✪)</strong>解锁历史与赛博服装！穿上服装后角色的<strong>脸型、胡须与姿态</strong>也会同步改变！",
-            btnAdChestChar: "🎬 观看视频 (+50 ✪ 金币)",
-            btnAdChestCust: "🎬 观看视频 (+10 ❖ 翡翠 & +50 ✪)",
+            btnAdChestChar: "✪ 领取+50金币并看广告",
+            btnAdChestCust: "🎁 领取+10 ❖翡翠和+50 ✪金币 • 看广告",
             charTabAll: "🌟 全部角色",
             charTabOwned: "✅ 已拥有",
             charTabLocked: "🔒 可解锁",
@@ -1658,16 +1679,16 @@
             btnCloseFeedback: "关闭 ✕",
             insuffEmeraldTitle: "远古翡翠 (❖) 余额不足！",
             insuffEmeraldDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ❖ 远古翡翠</strong>。<br>观看简短激励视频即可立即获得 <strong>+10 ❖ 翡翠 + 25 ✪ 金币</strong>！",
-            insuffEmeraldBtn: "🎬 观看视频领取 +10 ❖ 翡翠",
+            insuffEmeraldBtn: "❖ 免费领+10翡翠并看广告",
             insuffCrystalTitle: "蓝色水晶 (◆) 余额不足！",
             insuffCrystalDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ◆ 水晶</strong>。<br>观看简短激励视频即可立即获得 <strong>+80 ◆ 水晶 + 5 ❖ 翡翠</strong>！",
-            insuffCrystalBtn: "🎬 观看视频领取 +80 ◆ 水晶",
+            insuffCrystalBtn: "◆ 免费领+80水晶并看广告",
             insuffGoldTitle: "金币 (✪) 余额不足！",
             insuffGoldDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ✪ 金币</strong>。<br>观看简短激励视频即可立即获得 <strong>+50 ✪ 金币</strong>！",
-            insuffGoldBtn: "🎬 观看视频领取 +50 ✪ 金币",
+            insuffGoldBtn: "✪ 免费领+50金币并看广告",
             btnCancel: "取消",
-            btnReviveAd: "🎬 观看视频并原地满血复活 (+3 ♥)",
-            btnDoubleAd: "🎬 观看视频双倍领取本关奖励 (2x ✪❖◆)",
+            btnReviveAd: "❤️ 原地复活并看视频 (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ 关卡奖励翻倍并看视频 (2x ✪❖◆)",
             updateTitle: "发现新版本更新！",
             updateDesc: "<strong>Marinext 2100</strong> 新版本已发布！立即前往 Google Play 更新体验最新内容。",
             btnDoUpdate: "📲 前往 GOOGLE PLAY 更新 ▶",
@@ -1685,8 +1706,8 @@
             btnTestAd: "🎬 广告测试",
             crystalLabel: "水晶:",
             btnTutorialSkip: "⏩ 跳过指引",
-            btnReviveAd1: "🎬 看广告原地复活 (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 看广告最后复活机会 (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ 原地继续复活并看广告 (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ 原地最后机会复活并看广告 (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ 极速狂飙 (120 FPS)",
             profileSpeedStd: "⚡ 标准速度",
             profileHeartsWord: "生命",
@@ -1702,6 +1723,9 @@
             adSkippedNotice: "ℹ️ 请观看完整视频以获得奖励。",
             adUnavailableAlert: "当前无可用视频广告或网络未连接，请稍后再试。",
             adOverlayBadge: "激励视频广告",
+            adOverlayDefaultDesc: "播放完成后，奖励将立即自动发放到您的账户！",
+            adOverlayDefaultTitle: "激励奖励视频",
+            adOverlayPrefix: "🎁 游戏内奖励 •",
             adOverlayPlaying: "⏳ 正在准备... ({sec})",
             adOverlayReady: "🎁 领取奖励并关闭",
             adOverlayClaimBtn: "🎁 领取奖励并关闭",
@@ -1736,8 +1760,8 @@
                 "エリア10: 帝国の玉座"
             ],
             charSub: "ステージで集めた<strong>コイン(✪)</strong>で歴史＆サイバー衣装を解放！衣装を着せるとキャラクターの<strong>顔立ち・髭・ポーズ</strong>もリアルに変化します！",
-            btnAdChestChar: "🎬 動画を見る (+50 ✪ コイン)",
-            btnAdChestCust: "🎬 動画を見る (+10 ❖ エメラルド & +50 ✪)",
+            btnAdChestChar: "✪ +50コイン獲得＆広告を見る",
+            btnAdChestCust: "🎁 +10 ❖エメラルド＆+50 ✪コイン獲得 • 広告を見る",
             charTabAll: "🌟 全キャラ",
             charTabOwned: "✅ 所持済み",
             charTabLocked: "🔒 未解放",
@@ -1871,16 +1895,16 @@
             btnCloseFeedback: "閉じる ✕",
             insuffEmeraldTitle: "古代エメラルド (❖) が足りません！",
             insuffEmeraldDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ❖ エメラルド</strong> 必要です。<br>短い動画を見ると即座に <strong>+10 ❖ エメラルド + 25 ✪ コイン</strong> を獲得できます！",
-            insuffEmeraldBtn: "🎬 動画を見て +10 ❖ エメラルド獲得",
+            insuffEmeraldBtn: "❖ +10エメラルド獲得＆広告を見る",
             insuffCrystalTitle: "ブルークリスタル (◆) が足りません！",
             insuffCrystalDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ◆ クリスタル</strong> 必要です。<br>短い動画を見ると即座に <strong>+80 ◆ クリスタル + 5 ❖ エメラルド</strong> を獲得できます！",
-            insuffCrystalBtn: "🎬 動画を見て +80 ◆ クリスタル獲得",
+            insuffCrystalBtn: "◆ +80クリスタル獲得＆広告を見る",
             insuffGoldTitle: "ゴールドコイン (✪) が足りません！",
             insuffGoldDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ✪ コイン</strong> 必要です。<br>短い動画を見ると即座に <strong>+50 ✪ ゴールドコイン</strong> を獲得できます！",
-            insuffGoldBtn: "🎬 動画を見て +50 ✪ コイン獲得",
+            insuffGoldBtn: "✪ +50コイン獲得＆広告を見る",
             btnCancel: "キャンセル",
-            btnReviveAd: "🎬 動画を見てその場で復活 (+3 ♥)",
-            btnDoubleAd: "🎬 動画を見てステージ報酬を2倍にする (2x ✪❖◆)",
+            btnReviveAd: "❤️ その場から復活＆動画を見る (+3 ♥ + 🛡)",
+            btnDoubleAd: "⭐ ステージ報酬を2倍＆動画を見る (2x ✪❖◆)",
             updateTitle: "新しいアップデートがあります！",
             updateDesc: "<strong>Marinext 2100</strong> の最新バージョンが公開されました！Google Play で今すぐ更新しましょう。",
             btnDoUpdate: "📲 GOOGLE PLAY で更新 ▶",
@@ -1898,8 +1922,8 @@
             btnTestAd: "🎬 広告テスト",
             crystalLabel: "クリスタル:",
             btnTutorialSkip: "⏩ スキップ",
-            btnReviveAd1: "🎬 広告を見て復活 (1/2) (+3 ♥ + 🛡)",
-            btnReviveAd2: "🎬 広告を見てラストチャンス復活 (2/2) (+3 ♥ + 🛡)",
+            btnReviveAd1: "❤️ その場から復活＆広告を見る (1/2) (+3 ♥ + 🛡)",
+            btnReviveAd2: "❤️ その場からラスト復活＆広告を見る (2/2) (+3 ♥ + 🛡)",
             profileSpeedHyper: "⚡ ハイパースピード (120 FPS)",
             profileSpeedStd: "⚡ 標準スピード",
             profileHeartsWord: "ライフ",
@@ -1915,6 +1939,9 @@
             adSkippedNotice: "ℹ️ 報酬を獲得するには、動画を最後まで視聴してください。",
             adUnavailableAlert: "現在利用可能な動画広告がないか、インターネットに接続されていません。少し待ってからお試しください。",
             adOverlayBadge: "リワード動画",
+            adOverlayDefaultDesc: "再生が完了すると報酬が自動的にアカウントへ付与されます！",
+            adOverlayDefaultTitle: "リワードボーナス動画",
+            adOverlayPrefix: "🎁 ゲーム内ボーナス •",
             adOverlayPlaying: "⏳ 準備中... ({sec})",
             adOverlayReady: "🎁 報酬を受け取って閉じる",
             adOverlayClaimBtn: "🎁 報酬を受け取って閉じる",
@@ -5146,10 +5173,39 @@ window.MARINEXT_TUTORIAL_DATA = {
             setTxt("btn-close-feedback", t("btnCloseFeedback"));
         }
 
-        // Pause / GameOver / Victory Ad Buttons & Update Modal
+        // Pause / GameOver / Victory Ad Buttons, Overlay & Update Modal
         setTxt("btn-ad-revive", t("btnReviveAd"));
         setTxt("btn-ad-double", t("btnDoubleAd"));
+        setTxt("ad-overlay-prefix", t("adOverlayPrefix"));
+        setTxt("ad-overlay-badge", t("adOverlayBadge"));
+        setTxt("ad-overlay-title", t("adOverlayDefaultTitle"));
+        setTxt("ad-overlay-desc", t("adOverlayDefaultDesc"));
+        setTxt("insuff-modal-title", t("insuffGoldTitle"));
+        setTxt("btn-insuff-watch-ad", t("insuffGoldBtn"));
         setTxt("btn-insuff-cancel", t("btnCancel"));
+        if (typeof window.getMarinextBillingText === "function") {
+            const bt = (k) => window.getMarinextBillingText(lang, k);
+            const scrollHintTxt = bt("scrollMoreHint");
+            if (scrollHintTxt) {
+                setTxt("char-scroll-hint", scrollHintTxt);
+                setTxt("cust-scroll-hint", scrollHintTxt);
+                setTxt("shop-scroll-hint", scrollHintTxt);
+            }
+            const isTvMode = Boolean(game && typeof game.isAndroidTvMode === "function" && game.isAndroidTvMode());
+            setTxt("btn-gameover-vip-revive", bt(isTvMode ? "tvBtnGameOverVipRevive" : "btnGameOverVipRevive"));
+            setTxt("btn-victory-vip-double", bt(isTvMode ? "tvBtnVictoryVipDouble" : "btnVictoryVipDouble"));
+            setTxt("btn-modal-vip-nudge", bt(isTvMode ? "tvModalVipNudge" : "modalVipNudge"));
+            setTxt("btn-insuff-vip", bt("btnInsuffVip"));
+            setTxt("vip-modal-title", bt(isTvMode ? "tvModalTitle" : "modalTitle"));
+            setTxt("vip-modal-sub", bt(isTvMode ? "tvModalSub" : "modalSub"));
+            setTxt("btn-vip-restore", bt("btnRestore"));
+            setTxt("btn-vip-manage-sub", bt("btnManageSub"));
+            setTxt("btn-vip-privacy", bt("btnPrivacy"));
+            setTxt("btn-vip-terms", bt("btnTerms"));
+        }
+        if (game && game.playerName) {
+            setTxt("lb-my-name", game.playerName);
+        }
         setTxt("update-modal-title", t("updateTitle"));
         setHtml("update-modal-desc", t("updateDesc"));
         setTxt("btn-do-update", t("btnDoUpdate"));
@@ -5268,7 +5324,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "Profil Fotoğrafını Değiştir",
                 hudScore: "Tıkla: Puan & Liderlik Tablosu (🏆)",
                 tLeft: "Sol", tRight: "Sağ", tFire: "Ateş Topu", tJump: "Zıpla",
-                unlockAll: "Geliştirici Test Butonu"
+                unlockAll: "Geliştirici Test Butonu",
+                liveFps: "Canlı Kare Hızı (FPS)",
+                toggleGuide: "Başlangıç rehber balonlarını aç/kapat",
+                tvPadBtn: "Telefon veya Tableti Oyun Kolu Yap",
+                testAct2: "Geliştirici Testi: Öte Evren & Yetenekleri Aç",
+                versionBadge: "Yüklü Sürüm & Profil"
             },
             en: {
                 profile: "View and Edit Profile",
@@ -5290,7 +5351,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "Change Profile Avatar",
                 hudScore: "Click: Score & Leaderboard (🏆)",
                 tLeft: "Left", tRight: "Right", tFire: "Fireball", tJump: "Jump",
-                unlockAll: "Developer Test Button"
+                unlockAll: "Developer Test Button",
+                liveFps: "Live Frame Rate (FPS)",
+                toggleGuide: "Toggle starter guide bubbles",
+                tvPadBtn: "Turn Phone or Tablet into TV Gamepad",
+                testAct2: "Developer Test: Unlock Beyondverse & Abilities",
+                versionBadge: "Installed Version & Profile"
             },
             ko: {
                 profile: "프로필 보기 및 편집",
@@ -5312,7 +5378,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "프로필 아바타 변경",
                 hudScore: "클릭: 점수 & 리더보드 (🏆)",
                 tLeft: "왼쪽", tRight: "오른쪽", tFire: "화염구", tJump: "점프",
-                unlockAll: "개발자 테스트 버튼"
+                unlockAll: "개발자 테스트 버튼",
+                liveFps: "실시간 프레임 속도 (FPS)",
+                toggleGuide: "초보자 가이드 말풍선 켜기/끄기",
+                tvPadBtn: "스마트폰·태블릿을 TV 게임패드로 연결",
+                testAct2: "개발자 테스트: 이세계(Beyondverse) 및 능력 잠금 해제",
+                versionBadge: "설치된 버전 & 프로필"
             },
             ja: {
                 profile: "プロフィールの表示・編集",
@@ -5334,7 +5405,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "アバターを変更",
                 hudScore: "クリック: スコア＆ランキング (🏆)",
                 tLeft: "左", tRight: "右", tFire: "ファイアボール", tJump: "ジャンプ",
-                unlockAll: "開発者テストボタン"
+                unlockAll: "開発者テストボタン",
+                liveFps: "リアルタイム FPS 表示",
+                toggleGuide: "初心者ガイド吹き出しのオン/オフ",
+                tvPadBtn: "スマホ・タブレットをTVゲームパッドにする",
+                testAct2: "開発者テスト: 異世界＆スキルをアンロック",
+                versionBadge: "インストール済みバージョン＆プロフィール"
             },
             zh: {
                 profile: "查看并编辑个人资料",
@@ -5356,7 +5432,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "更换个人头像",
                 hudScore: "点击查看：得分与排行榜 (🏆)",
                 tLeft: "向左", tRight: "向右", tFire: "火球", tJump: "跳跃",
-                unlockAll: "开发者测试按钮"
+                unlockAll: "开发者测试按钮",
+                liveFps: "实时帧率 (FPS)",
+                toggleGuide: "开启/关闭新手引导气泡",
+                tvPadBtn: "将手机或平板变成 TV 游戏手柄",
+                testAct2: "开发者测试：解锁异界与全技能",
+                versionBadge: "已安装版本与档案"
             },
             ru: {
                 profile: "Просмотр и правка профиля",
@@ -5378,7 +5459,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "Сменить аватар профиля",
                 hudScore: "Счёт и таблица лидеров (🏆)",
                 tLeft: "Влево", tRight: "Вправо", tFire: "Огненный шар", tJump: "Прыжок",
-                unlockAll: "Кнопка тестирования разработчика"
+                unlockAll: "Кнопка тестирования разработчика",
+                liveFps: "Текущая частота кадров (FPS)",
+                toggleGuide: "Вкл/выкл подсказки для новичков",
+                tvPadBtn: "Превратить телефон или планшет в геймпад ТВ",
+                testAct2: "Тест разработчика: открыть Иной мир и способности",
+                versionBadge: "Установленная версия и профиль"
             },
             es: {
                 profile: "Ver y editar perfil",
@@ -5400,7 +5486,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "Cambiar avatar de perfil",
                 hudScore: "Puntuación y clasificación (🏆)",
                 tLeft: "Izquierda", tRight: "Derecha", tFire: "Bola de fuego", tJump: "Saltar",
-                unlockAll: "Botón de prueba de desarrollador"
+                unlockAll: "Botón de prueba de desarrollador",
+                liveFps: "Tasa de fotogramas en vivo (FPS)",
+                toggleGuide: "Activar o desactivar globos de guía inicial",
+                tvPadBtn: "Convierte tu móvil o tablet en mando de TV",
+                testAct2: "Prueba de desarrollador: abrir Otro Universo y habilidades",
+                versionBadge: "Versión instalada y perfil"
             },
             fr: {
                 profile: "Voir et modifier le profil",
@@ -5422,7 +5513,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "Changer l'avatar du profil",
                 hudScore: "Score & Classement (🏆)",
                 tLeft: "Gauche", tRight: "Droite", tFire: "Boule de feu", tJump: "Sauter",
-                unlockAll: "Bouton de test développeur"
+                unlockAll: "Bouton de test développeur",
+                liveFps: "Fréquence d'images en direct (FPS)",
+                toggleGuide: "Afficher/masquer les bulles d'aide",
+                tvPadBtn: "Utiliser un téléphone ou tablette comme manette TV",
+                testAct2: "Test développeur : débloquer l'Outre-Univers et les pouvoirs",
+                versionBadge: "Version installée et profil"
             },
             it: {
                 profile: "Visualizza e modifica profilo",
@@ -5444,7 +5540,12 @@ window.MARINEXT_TUTORIAL_DATA = {
                 avatarEdit: "Cambia avatar profilo",
                 hudScore: "Punteggio e classifica (🏆)",
                 tLeft: "Sinistra", tRight: "Destra", tFire: "Sfera di fuoco", tJump: "Salta",
-                unlockAll: "Pulsante di test sviluppatore"
+                unlockAll: "Pulsante di test sviluppatore",
+                liveFps: "Frequenza fotogrammi in diretta (FPS)",
+                toggleGuide: "Attiva o disattiva i fumetti di guida iniziale",
+                tvPadBtn: "Trasforma telefono o tablet in gamepad TV",
+                testAct2: "Test sviluppatore: sblocca Altro Universo e abilità",
+                versionBadge: "Versione installata e profilo"
             }
         };
         const tp = TOOLTIPS[lang] || TOOLTIPS.en;
@@ -5454,6 +5555,12 @@ window.MARINEXT_TUTORIAL_DATA = {
         };
         setTxt("feedback-status-banner", window.translateMarinextGameText("✓ Geri bildiriminiz kaydedildi!", lang));
         setAttr("btn-unlock-all", "title", tp.unlockAll);
+        setAttr("hud-fps", "title", tp.liveFps);
+        setAttr("map-fps", "title", tp.liveFps);
+        setAttr("btn-toggle-guide", "title", tp.toggleGuide);
+        setAttr("btn-map-tv-pad", "title", tp.tvPadBtn);
+        setAttr("btn-settings-test-act2", "title", tp.testAct2);
+        setAttr("settings-version-badge", "title", tp.versionBadge);
         setAttr("btn-map-profile", "title", tp.profile);
         setAttr("map-goldcoin-pill", "title", tp.goldPill);
         setAttr("map-emerald-pill", "title", tp.emPill);
@@ -6680,7 +6787,17 @@ window.MARINEXT_TUTORIAL_DATA = {
         "🍄 ZEHİRLİ SPOR & KÖK PATLAMASI!": { en: "🍄 TOXIC SPORE & ROOT ERUPTION!", ru: "🍄 ЯДОВИТЫЕ СПОРЫ И КОРНИ!", it: "🍄 SPORE TOSSICHE & RADICI!", es: "🍄 ¡ESPORAS Y RAÍCES EXPLOSIVAS!", fr: "🍄 SPORES & RACINES EXPLOSIVES !", ko: "🍄 독포자 & 뿌리 폭발!", zh: "🍄 毒孢子与根须爆发！", ja: "🍄 毒胞子＆根爆発！" },
         "⏳ KRONO-ÇARK BARAJI & ZAMAN SIÇRAMASI!": { en: "⏳ CHRONO-GEAR BARRAGE & TIME BLINK!", ru: "⏳ ЗАЛП ШЕСТЕРЁН И СКАЧОК ВРЕМЕНИ!", it: "⏳ RAFFICA DI INGRANAGGI TEMPORALI!", es: "⏳ ¡RAFAGA DE ENGRANAJES Y SALTO!", fr: "⏳ BARRAGE D'ENGRENAGES !", ko: "⏳ 크로노 톱니 탄막 & 시간 도약!", zh: "⏳ 时光齿轮弹幕与闪现！", ja: "⏳ クロノ歯車弾幕＆時間跳躍！" },
         "🐉 ÜÇ BAŞLI ASİT BOMBARDIMANI!": { en: "🐉 TRI-HYDRA ACID RAIN!", ru: "🐉 КИСЛОТНЫЙ ЛИВЕНЬ ГИДРЫ!", it: "🐉 PIOGGIA ACIDA DELL'IDRA!", es: "🐉 ¡LLUVIA ÁCIDA DE LA HIDRA!", fr: "🐉 PLUIE ACIDE DE L'HYDRE !", ko: "🐉 삼두 히드라 산성 폭격!", zh: "🐉 三头九头蛇酸雨轰炸！", ja: "🐉 三つ首ヒドラの酸性雨！" },
-        "🪞 AYNA BOYUTU & GÖLGE İKİZİ SALDIRISI!": { en: "🪞 MIRROR DIMENSION & SHADOW TWIN!", ru: "🪞 ЗЕРКАЛЬНОЕ ИЗМЕРЕНИЕ И ТЕНЬ!", it: "🪞 DIMENSIONE SPECCHIO!", es: "🪞 ¡DIMENSIÓN ESPEJO!", fr: "🪞 DIMENSION MIROIR !", ko: "🪞 거울 차원 & 그림자 쌍둥이!", zh: "🪞 镜面次元与暗影双子！", ja: "🪞 鏡面次元＆シャドウツイン！" }
+        "🪞 AYNA BOYUTU & GÖLGE İKİZİ SALDIRISI!": { en: "🪞 MIRROR DIMENSION & SHADOW TWIN!", ru: "🪞 ЗЕРКАЛЬНОЕ ИЗМЕРЕНИЕ И ТЕНЬ!", it: "🪞 DIMENSIONE SPECCHIO!", es: "🪞 ¡DIMENSIÓN ESPEJO!", fr: "🪞 DIMENSION MIROIR !", ko: "🪞 거울 차원 & 그림자 쌍둥이!", zh: "🪞 镜面次元与暗影双子！", ja: "🪞 鏡面次元＆シャドウツイン！" },
+        "❤️ CANLANDIN! + KALKAN AKTİF 🛡️": {
+            en: "❤️ REVIVED! + SHIELD ACTIVE 🛡️",
+            ru: "❤️ ВОЗРОЖДЕНИЕ! + ЩИТ АКТИВЕН 🛡️",
+            it: "❤️ RISORTO! + SCUDO ATTIVO 🛡️",
+            es: "❤️ ¡REVIVIDO! + ESCUDO ACTIVO 🛡️",
+            fr: "❤️ RESSUSCITÉ ! + BOUCLIER ACTIF 🛡️",
+            ko: "❤️ 부활 완료! + 실드 활성화 🛡️",
+            zh: "❤️ 已复活！+ 护盾已激活 🛡️",
+            ja: "❤️ 復活しました！＋シールド発動 🛡️"
+        }
     };
 
     const A2_WORLD_DEFS = {
@@ -6703,6 +6820,76 @@ window.MARINEXT_TUTORIAL_DATA = {
             vertical_ascent: "Climb upward before the rising hazard swallows the tower!",
             gauntlet_act2: "High-speed precision gauntlet before the world guardian!",
             boss_act2: "Multi-phase World Lord battle — watch for 60% & 30% rage bursts!"
+        },
+        ko: {
+            standard_act2: "새로운 월드 기믹을 익히고 숨겨진 비밀 경로를 찾아내세요.",
+            key_vault: "모든 황금 봉인 열쇠를 모아 출구 포털을 잠금 해제하세요.",
+            escape_chase: "다가오는 레이저 장벽보다 빠르게 달리세요 — 절대 멈추지 마세요!",
+            spotlight_dark: "영웅의 스포트라이트로 칠흑 같은 어둠의 방을 돌파하세요.",
+            rhythm_phase: "공중에서 점프할 때마다 시안/핑크 위상 다리가 전환됩니다!",
+            vertical_ascent: "아래에서 차오르는 위험이 탑을 삼키기 전에 위로 오르세요!",
+            gauntlet_act2: "월드 수호자 직전의 초고속 정밀 돌파 시련 구간입니다!",
+            boss_act2: "다중 페이즈 월드 군주 결전 — 체력 60% 및 30% 폭주를 경계하세요!"
+        },
+        ja: {
+            standard_act2: "新ワールドの仕掛けを攻略し、隠しルートを発見しよう。",
+            key_vault: "黄金の封印鍵をすべて集めて出口ポータルを開放しよう。",
+            escape_chase: "迫り来るレーザー障壁を振り切れ！立ち止まるな！",
+            spotlight_dark: "ヒーローのスポットライトを頼りに漆黒の部屋を進もう。",
+            rhythm_phase: "ジャンプのたびにシアン／ピンクの位相足場が切り替わる！",
+            vertical_ascent: "下から迫る危険が塔を飲み込む前に頂上へ駆け上がれ！",
+            gauntlet_act2: "ワールド守護者の前に立ちはだかる高速精密チャレンジ！",
+            boss_act2: "多段階のワールドロード戦 — 体力60％＆30％の怒りバーストに警戒！"
+        },
+        zh: {
+            standard_act2: "掌握全新世界机制，发掘隐藏的秘密通道。",
+            key_vault: "收集全部黄金封印钥匙以解锁出口传送门。",
+            escape_chase: "甩开不断逼近的激光屏障 — 千万不要停下！",
+            spotlight_dark: "依靠英雄聚光灯照明，穿越伸手不见五指的黑暗密室。",
+            rhythm_phase: "每次跳跃都会在空中切换青色/粉色相位桥梁！",
+            vertical_ascent: "在底部蔓延的危机吞没高塔前一路向上攀登！",
+            gauntlet_act2: "直面世界守护者前的高速精准极限考验！",
+            boss_act2: "多阶段世界领主决战 — 警惕 60% 与 30% 血量的狂暴爆发！"
+        },
+        ru: {
+            standard_act2: "Освойте новые механики мира и найдите скрытые пути.",
+            key_vault: "Соберите все золотые ключи печати, чтобы открыть портал выхода.",
+            escape_chase: "Обгоните надвигающийся лазерный барьер — не останавливайтесь!",
+            spotlight_dark: "Пробирайтесь сквозь кромешную тьму при свете прожектора героя.",
+            rhythm_phase: "Прыжки меняют голубые и розовые фазовые мосты прямо в воздухе!",
+            vertical_ascent: "Поднимайтесь вверх, пока угроза снизу не поглотила башню!",
+            gauntlet_act2: "Скоростная полоса препятствий перед стражем мира!",
+            boss_act2: "Многофазный бой с Повелителем мира — берегитесь ярости на 60% и 30%!"
+        },
+        it: {
+            standard_act2: "Padroneggia le nuove meccaniche del mondo e scopri passaggi segreti.",
+            key_vault: "Raccogli tutte le chiavi sigillo d'oro per aprire il portale d'uscita.",
+            escape_chase: "Semina la barriera laser che avanza — non fermarti mai!",
+            spotlight_dark: "Attraversa camere buie pesto con il riflettore dell'eroe.",
+            rhythm_phase: "Saltare scambia i ponti di fase Ciano/Rosa a mezz'aria!",
+            vertical_ascent: "Scala verso l'alto prima che il pericolo crescente inghiotta la torre!",
+            gauntlet_act2: "Percorso ad alta velocità e precisione prima del guardiano del mondo!",
+            boss_act2: "Battaglia multifase contro il Signore del Mondo — attenzione agli scatti al 60% e 30%!"
+        },
+        es: {
+            standard_act2: "Domina las nuevas mecánicas del mundo y descubre rutas ocultas.",
+            key_vault: "Recoge todas las llaves de sello doradas para abrir el portal de salida.",
+            escape_chase: "Supera la barrera láser que avanza — ¡no te detengas jamás!",
+            spotlight_dark: "Avanza por cámaras a oscuras usando el foco de tu héroe.",
+            rhythm_phase: "¡Cada salto alterna los puentes de fase Cian/Rosa en pleno aire!",
+            vertical_ascent: "¡Sube rápido antes de que el peligro ascendente devore la torre!",
+            gauntlet_act2: "¡Circuito de precisión a alta velocidad antes del guardián del mundo!",
+            boss_act2: "¡Combate multifase contra el Señor del Mundo — cuidado con las furias al 60% y 30%!"
+        },
+        fr: {
+            standard_act2: "Maîtrisez les nouvelles mécaniques du monde et trouvez les passages secrets.",
+            key_vault: "Récupérez toutes les clés sceaux dorées pour ouvrir le portail de sortie.",
+            escape_chase: "Distancez la barrière laser qui avance — ne vous arrêtez jamais !",
+            spotlight_dark: "Traversez des salles plongées dans le noir grâce au projecteur du héros.",
+            rhythm_phase: "Sauter permute les ponts de phase Cyan/Rose en plein vol !",
+            vertical_ascent: "Grimpez vite avant que la menace montante n'engloutisse la tour !",
+            gauntlet_act2: "Parcours de précision à haute vitesse avant le gardien du monde !",
+            boss_act2: "Combat de boss en plusieurs phases — méfiez-vous des sursauts de rage à 60% et 30% !"
         }
     };
     const A2_PREFIX = { en: "Sector", ko: "구역", ja: "エリア", zh: "区域", ru: "Сектор", es: "Sector", fr: "Secteur", it: "Settore" };
@@ -7098,123 +7285,123 @@ window.MARINEXT_QUALITY_I18N = {
     }
 };
 
-// Full 9-Language "What's New in v1.7.4" (Sürüm Yenilikleri) Catalog
+// Full 9-Language "What's New in v1.7.5" (Sürüm Yenilikleri) Catalog
 window.MARINEXT_WHATS_NEW_DATA = {
     "tr": {
-        "title": "🚀 v1.7.4 — Tam Kontrollü İsteğe Bağlı VIP Güçlendirmeleri & MK-II Aç/Kapat",
-        "subtitle": "VIP Pass satın aldığınızda artık karakter hızınız veya yetenekleriniz otomatik olarak değişmez! Tüm VIP güç modülleri, MK-II kademeleri ve mağaza yükseltmeleri tamamen sizin kontrolünüzde açılıp kapatılabilir.",
+        "title": "🚀 v1.7.5 — Oyuncu Odaklı Canlanma Butonları & %100 Dil Bütünlüğü",
+        "subtitle": "Canlanma ve tüm ödül butonları artık önce kazanacağınız ödülü anlatır; 9 dilde harita rozetinden Öte Evren'e kadar her detay %100 kendi dilinizde!",
         "btnOk": "🚀 HARİKA, OYNAMAYA BAŞLA!",
         "btnWeb": "🌐 Tüm Sürüm Notlarını & Geçmişi İncele ↗",
         "items": [
-            { "icon": "🎛️", "title": "Alışık Olduğun Kontrol Dengesi Korunur", "desc": "VIP Pass aldığınızda karakterinizin hızı, zıplama dengesi ve kontrol tepkisi siz istemeden aniden değişmez." },
-            { "icon": "👑", "title": "2 VIP Güç Modülünü Dilediğin Zaman Aç & Kapat", "desc": "VIP Kuantum Güç Çekirdeği ve VIP Plazma Aşırı Yükleme artık mağazada ücretsiz açık bekler; yalnızca Aktif Et dediğinizde devreye girer." },
-            { "icon": "⚡", "title": "SV.2 VIP MK-II Yükseltmeleri Senin Kontrolünde", "desc": "Her güçlendirme kartında MK-II ekstra hız/zırh kademesini ve standart yükseltmeleri tek dokunuşla açıp kapatabilirsiniz." },
-            { "icon": "📞", "title": "Çağrı & Arka Plan Otomatik Bağlantı Koruması", "desc": "Telefon kumandasıyla TV'de oynarken arama geldiğinde oyun otomatik duraklatılır ve dönüşte aynı kodla yeniden bağlanır." },
-            { "icon": "📺", "title": "Android TV Kumandası Odak & Bulut Eşitleme", "desc": "Mağazada yaptığınız aç/kapat tercihleri profilinize kaydedilir ve TV kumandasıyla zahmetsizce yönetilir!" }
+            { "icon": "❤️", "title": "Önce Kazanç Gösteren Net Canlanma & Ödül Butonları", "desc": "Bölüm içinde kaldığınız yerden 3 Can + Kalkan ile devam etme ve 2x zafer ödülü butonları artık önce ne kazanacağınızı açıkça belirtir." },
+            { "icon": "🌍", "title": "9 Dilde %100 Kusursuz Aktif Dil Bütünlüğü", "desc": "Harita rozeti, Öte Evren senaryo kartları, canlanma bildirimleri, ipuçları ve TV kumanda klavyesi tüm 9 dilde eksiksiz yerelleştirildi." },
+            { "icon": "👑", "title": "İsteğe Bağlı VIP Güç Modülleri & MK-II Kontrolü", "desc": "VIP Pass ile gelen Kuantum Çekirdek, Plazma Aşırı Yükleme ve MK-II hız/zırh bonuslarını yalnızca istediğinizde mağazadan açabilirsiniz." },
+            { "icon": "📞", "title": "Telefon Kumandası Çağrı Koruması & Oto-Bağlantı", "desc": "TV'de oynarken gelen arama oyunu otomatik bekletir ve görüşme bitince aynı kodla kaldığınız yerden devam etmenizi sağlar." },
+            { "icon": "⚡", "title": "120 FPS Akıcı Oynanış & Bulut Profil Kaydı", "desc": "Tüm yükseltme tercihleriniz, kontrolleriniz ve oyun ilerlemeniz profilinize güvenle kaydedilir." }
         ]
     },
     "en": {
-        "title": "🚀 v1.7.4 — Opt-In VIP Power Modules & Toggleable MK-II Controls",
-        "subtitle": "Subscribing to VIP Pass no longer alters your hero speed, jump feel, or abilities automatically! Enable or disable VIP Power Modules, Lv.2 MK-II boosts, and shop upgrades anytime on your own terms.",
+        "title": "🚀 v1.7.5 — Benefit-First Revive Buttons & 100% Language Polish",
+        "subtitle": "Revive and all reward buttons now lead with what you get first, while every badge, Beyondverse scenario card, tooltip, and TV keyboard label shines in your active language!",
         "btnOk": "🚀 AWESOME, LET'S PLAY!",
         "btnWeb": "🌐 View Full Release Notes & Changelog ↗",
         "items": [
-            { "icon": "🎛️", "title": "Your Familiar Movement Feel Stays Untouched", "desc": "Activating VIP Pass never changes your hero speed or physics behind your back—keep the exact handling you are used to." },
-            { "icon": "👑", "title": "Toggle VIP Power Modules ON or OFF Anytime", "desc": "VIP Quantum Power Core and VIP Plasma Overdrive are unlocked free in the shop and activate only when you explicitly turn them ON." },
-            { "icon": "⚡", "title": "Individual Control Over Lv.2 MK-II & Standard Upgrades", "desc": "Each upgrade card now lets you turn standard upgrades and Lv.2 VIP MK-II tiers ON or OFF individually with a single press." },
-            { "icon": "📞", "title": "Phone-Call Auto-Pause & Same-PIN Reconnect", "desc": "Incoming calls pause TV gameplay safely and keep your 4-digit pairing code active for seamless auto-reconnection on return." },
-            { "icon": "📺", "title": "TV D-Pad Focus Preserved & Cloud Saved", "desc": "All ON/OFF upgrade preferences stay highlighted on Android TV and persist across devices!" }
+            { "icon": "❤️", "title": "Benefit-First Revive & Reward Button Clarity", "desc": "Continue right where you died with 3 Hearts + Shield or double level rewards—buttons now highlight your reward before the ad condition." },
+            { "icon": "🌍", "title": "100% Consistent Experience Across All 9 Languages", "desc": "Campaign map badge, Beyondverse world descriptions, revive banners, hover tooltips, and phone-to-TV labels are completely localized in all 9 languages." },
+            { "icon": "👑", "title": "Opt-In VIP Power Modules & Toggleable MK-II Boosts", "desc": "VIP Power Modules and Lv.2 MK-II upgrades never alter your familiar hero feel automatically—turn them ON or OFF anytime in the Shop." },
+            { "icon": "📞", "title": "Call-Safe TV Companion Auto-Pause & Reconnect", "desc": "Incoming phone calls pause your TV stage safely and keep your 4-digit pairing PIN ready for seamless instant reconnection." },
+            { "icon": "⚡", "title": "Silky 120 FPS Action & Cloud Profile Sync", "desc": "All your customization, upgrade toggles, and stage records stay safely synced with your profile." }
         ]
     },
     "ko": {
-        "title": "🚀 v1.7.4 — 선택형 VIP 파워 모듈 & 업그레이드 자유 ON/OFF",
-        "subtitle": "VIP 패스를 구매해도 캐릭터 속도와 조작감이 갑자기 변하지 않습니다! 이제 VIP 모듈과 MK-II·상점 업그레이드를 원할 때 직접 켜고 끌 수 있습니다.",
+        "title": "🚀 v1.7.5 — 혜택 중심 부활 버튼 & 9개 언어 100% 완벽 현지화",
+        "subtitle": "부활과 보상 버튼이 이제 내가 받을 혜택부터 먼저 안내하며, 맵 배지·이세계 설명·TV 키보드까지 모든 화면이 선택한 언어로 완벽히 표시됩니다!",
         "btnOk": "🚀 좋아요, 바로 시작!",
         "btnWeb": "🌐 전체 패치 노트 보기 ↗",
         "items": [
-            { "icon": "🎛️", "title": "익숙한 조작 밸런스 그대로 유지", "desc": "VIP 활성화 직후에도 기본 속도와 점프 감각이 자동으로 바뀌지 않아 기존 플레이 리듬이 흔들리지 않습니다." },
-            { "icon": "👑", "title": "VIP 파워 모듈 직접 켜기/끄기", "desc": "VIP 양자 파워 코어와 플라즈마 오버드라이브는 무료 해금 후 사용자가 활성화 버튼을 누를 때만 적용됩니다." },
-            { "icon": "⚡", "title": "MK-II 및 일반 업그레이드 개별 제어", "desc": "상점 카드에서 2단계 VIP MK-II 보너스와 기존 업그레이드를 원하는 조합으로 켜고 끌 수 있습니다." },
-            { "icon": "📞", "title": "통화·배경 전환 자동 일시정지 & 재연결", "desc": "TV 무선 패드 플레이 중 전화가 와도 게임이 자동 정지되며 돌아오면 같은 코드로 즉시 연결됩니다." },
-            { "icon": "📺", "title": "TV 리모컨 포커스 유지 & 클라우드 저장", "desc": "설정한 강화 ON/OFF 상태는 기기 간 동기화로 언제든 그대로 이어집니다!" }
+            { "icon": "❤️", "title": "혜택이 먼저 보이는 직관적인 부활·보상 버튼", "desc": "그 자리에서 부활(+3 ♥ + 🛡)과 스테이지 보상 2배 버튼이 광고 조건보다 먼저 플레이어가 얻는 혜택을 명확히 안내합니다." },
+            { "icon": "🌍", "title": "9개 언어 100% 일치하는 UI & 이세계(Beyondverse) 번역", "desc": "지도 시즌 배지, 이세계 스테이지 설명, 부활 알림, 툴팁, 스마트폰 TV 패드 문구까지 빠짐없이 현지화되었습니다." },
+            { "icon": "👑", "title": "선택형 VIP 파워 모듈 & MK-II 자유 ON/OFF", "desc": "VIP 가입 후에도 익숙한 속도가 그대로 유지되며, 원할 때만 상점에서 VIP 모듈과 MK-II 보너스를 켤 수 있습니다." },
+            { "icon": "📞", "title": "통화 중 TV 자동 일시정지 & 원터치 재연결", "desc": "플레이 중 전화가 와도 게임이 안전하게 일시정지되며 같은 4자리 코드로 바로 다시 이어서 조작할 수 있습니다." },
+            { "icon": "⚡", "title": "최적화된 프레임 & 클라우드 프로필 동기화", "desc": "설정한 강화 ON/OFF 상태와 클리어 기록이 안전하게 저장됩니다." }
         ]
     },
     "ja": {
-        "title": "🚀 v1.7.4 — 選択式VIPパワーモジュール＆強化ON/OFF機能",
-        "subtitle": "VIPパス購入時にキャラ速度や操作感が勝手に変わらなくなりました！VIPモジュール・MK-II強化・ショップ強化をすべて自分のタイミングで自由に切り替えられます。",
+        "title": "🚀 v1.7.5 — 報酬がひと目で分かる復活ボタン＆全9言語100%完全対応",
+        "subtitle": "復活・報酬ボタンがまず「得られるメリット」を先に表示するよう刷新され、マップバッジや異世界シナリオ、TVキーボードまで選択言語で統一されました！",
         "btnOk": "🚀 最高！プレイ開始",
         "btnWeb": "🌐 リリースノート全文を見る ↗",
         "items": [
-            { "icon": "🎛️", "title": "慣れ親しんだ操作フィールをそのまま維持", "desc": "VIP加入直後に移動速度やジャンプ感覚が突然変わることなく、これまでの感覚のまま遊べます。" },
-            { "icon": "👑", "title": "2つのVIPモジュールをいつでもON/OFF", "desc": "VIPクォンタムコアやプラズマオーバードライブは無料解放され、有効ボタンを押したときだけ発動します。" },
-            { "icon": "⚡", "title": "Lv.2 MK-II＆通常強化を個別にコントロール", "desc": "各カードから通常の強化やVIP MK-IIブーストをいつでもワンタッチでオン/オフ可能です。" },
-            { "icon": "📞", "title": "着信時の自動ポーズ＆同コード自動再接続", "desc": "テレビでスマホパッド中に電話が来てもゲームが自動停止し、戻れば同じPINで再接続します。" },
-            { "icon": "📺", "title": "TVリモコン操作対応＆クラウド保存", "desc": "有効化設定は保存され、Android TVでも迷わず操作できます！" }
+            { "icon": "❤️", "title": "メリット優先のわかりやすい復活＆報酬ボタン", "desc": "倒れたその場からの復活(+3 ♥ + 🛡)やステージ報酬2倍ボタンで、受け取れる内容が先頭でひと目で分かります。" },
+            { "icon": "🌍", "title": "9言語すべてで混在ゼロのUI・異世界完全翻訳", "desc": "マップバッジ、異世界シナリオ説明、復活トースト、各種ヒント、TVゲームパッド表記まで選択中の言語に100%統一しました。" },
+            { "icon": "👑", "title": "選択式VIPモジュール＆MK-II自由切替", "desc": "VIPパスでも操作感は勝手に変わらず、ショップから自分の好きなタイミングだけで強化をON/OFFできます。" },
+            { "icon": "📞", "title": "着信時のTV自動ポーズ＆同じPINで自動再接続", "desc": "通話や画面切替が入ってもゲームが自動一時停止し、戻れば同じ番号でそのまま続きから操作できます。" },
+            { "icon": "⚡", "title": "快適ハイフレームレート＆クラウドセーブ連携", "desc": "強化設定やステージ進行状況がプロフィールにしっかり保存されます。" }
         ]
     },
     "zh": {
-        "title": "🚀 v1.7.4 — 自主开启 VIP 强化模块与升级自由开关",
-        "subtitle": "开通 VIP 通行证后不再自动改变角色移速与手感！所有 VIP 强化模块、MK-II 进阶效果与商店升级均由您主动开启或关闭。",
+        "title": "🚀 v1.7.5 — 收益优先复活按钮与 9 国语言 100% 完整本地化",
+        "subtitle": "复活与奖励按钮现已优先展示您可获得的收益，同时地图徽章、异界关卡说明与电视手柄键盘等界面已实现 9 种语言 100% 纯净显示！",
         "btnOk": "🚀 太棒了，立即开始！",
         "btnWeb": "🌐 查看完整更新日志 ↗",
         "items": [
-            { "icon": "🎛️", "title": "保留熟悉的跑跳操作手感", "desc": "开通 VIP 后英雄移动速度与控制手感和此前完全一致，绝不突发加速影响节奏。" },
-            { "icon": "👑", "title": "2 大 VIP 强化模块随心开关", "desc": "VIP 量子核心与等离子超频免费解锁待命，仅在您点击激活后才会正式生效。" },
-            { "icon": "⚡", "title": "MK-II 与常规升级逐项可控", "desc": "每张强化卡片均支持一键开启或停用，轻松定制最顺手的通关配置。" },
-            { "icon": "📞", "title": "来电自动暂停 & 原配对码重连", "desc": "电视手柄游玩时接听电话自动暂停关卡，返回即凭原 4 位码自动恢复连接。" },
-            { "icon": "📺", "title": "TV 遥控器焦点记忆与云端同步", "desc": "您的强化开关偏好将保存至个人档案并随云端存档同步！" }
+            { "icon": "❤️", "title": "收益优先的清晰复活与双倍奖励按钮", "desc": "原地复活 (+3 ♥ + 🛡) 及双倍奖励按钮现在首先告知您获得的收益，随后再标注观看广告说明。" },
+            { "icon": "🌍", "title": "9 种语言 100% 一致的界面与异界翻译", "desc": "全面补全战役徽章、异界场景介绍、复活提示、悬停提示以及电视手机手柄文案，消除外语混用。" },
+            { "icon": "👑", "title": "自主开关 VIP 强化模块与 MK-II 增益", "desc": "开通 VIP 后英雄手感保持熟悉稳定，所有 VIP 强化模块与 MK-II 效果均可由您随时手动开启或关闭。" },
+            { "icon": "📞", "title": "来电自动暂停 TV 游戏与原码断线重连", "desc": "电话来电自动暂停电视端关卡并保留配对码 5 分钟，返回手机即无缝继续操作。" },
+            { "icon": "⚡", "title": "丝滑高帧率体验与云端档案同步", "desc": "您的强化开关偏好与冒险进度将自动保存至个人云端档案。" }
         ]
     },
     "ru": {
-        "title": "🚀 v1.7.4 — Ручное включение VIP-модулей и MK-II по выбору игрока",
-        "subtitle": "Покупка VIP-пропуска больше не меняет скорость и управление героя без вашего спроса! Все VIP-модули, ступени MK-II и обычные улучшения свободно включаются и отключаются.",
+        "title": "🚀 v1.7.5 — Понятные кнопки возрождения и 100% целостность 9 языков",
+        "subtitle": "Кнопки возрождения и бонусов теперь сначала показывают вашу награду, а каждый бейдж карты, описание Иного мира, подсказка и экран геймпада полностью переведены!",
         "btnOk": "🚀 ОТЛИЧНО, ПОЕХАЛИ!",
         "btnWeb": "🌐 Полный список изменений ↗",
         "items": [
-            { "icon": "🎛️", "title": "Привычная физика и скорость остаются прежними", "desc": "После активации VIP-подписки движение и прыжки героя не меняются автоматически — всё под вашим контролем." },
-            { "icon": "👑", "title": "Включайте и отключайте VIP-модули в любой момент", "desc": "Квантовое ядро и плазменный форсаж открываются бесплатно и срабатывают только после нажатия кнопки активации." },
-            { "icon": "⚡", "title": "Гибкое управление ступенью VIP MK-II и усилениями", "desc": "Каждую карточку улучшения и бонус MK-II можно отдельно включать и ставить на паузу одним нажатием." },
-            { "icon": "📞", "title": "Автопауза на ТВ во время звонка и автовозврат", "desc": "Игра автоматически ставится на паузу при вызове, а код подключения сохраняется на 5 минут." },
-            { "icon": "📺", "title": "Удобный фокус на Android TV и облачное сохранение", "desc": "Все выбранные настройки улучшений сохраняются в вашем профиле и синхронизируются!" }
+            { "icon": "❤️", "title": "Сначала награда — затем условие рекламы", "desc": "Кнопки возрождения на месте (+3 ♥ + 🛡) и удвоения наград теперь четко ставят вашу выгоду на первое место." },
+            { "icon": "🌍", "title": "100% точность всех 9 языков интерфейса", "desc": "Переведены бейдж карты, сценарии Иного мира, уведомления о возрождении, всплывающие подсказки и элементы пульта ТВ." },
+            { "icon": "👑", "title": "Добровольные VIP-модули и переключение MK-II", "desc": "При покупке VIP привычная скорость героя не меняется автоматически — все бонусы включаются и отключаются по вашему выбору." },
+            { "icon": "📞", "title": "Автопауза на ТВ при звонке и возврат по PIN", "desc": "Входящий звонок безопасно ставит игру на паузу и сохраняет 4-значный код подключения на 5 минут." },
+            { "icon": "⚡", "title": "Плавный геймплей и облачное сохранение", "desc": "Все ваши настройки улучшений и прогресс надежно синхронизируются." }
         ]
     },
     "it": {
-        "title": "🚀 v1.7.4 — Moduli VIP & Potenziamenti MK-II Attivabili a Scelta",
-        "subtitle": "L'acquisto del VIP Pass non modifica più automaticamente velocità o comandi del personaggio! Moduli VIP, livelli MK-II e potenziamenti si attivano e disattivano solo quando lo decidi tu.",
+        "title": "🚀 v1.7.5 — Pulsanti Rinascita Chiari & Coerenza al 100% in 9 Lingue",
+        "subtitle": "I pulsanti di rinascita e ricompensa mostrano subito ciò che ottieni per primo; ogni badge, scenario Altro Universo, tooltip e comando TV è tradotto al 100%!",
         "btnOk": "🚀 FANTASTICO, GIOCHIAMO!",
         "btnWeb": "🌐 Note di Rilascio Complete ↗",
         "items": [
-            { "icon": "🎛️", "title": "Il Tuo Feeling di Gioco Resta Inalterato", "desc": "Attivando il VIP Pass, velocità e controllo restano identici finché non scegli tu di potenziarli." },
-            { "icon": "👑", "title": "Moduli VIP Attivabili ON/OFF Quando Vuoi", "desc": "Nucleo Quantico e Overdrive Plasma sono sbloccati gratis nel negozio ed entrano in azione solo se li attivi." },
-            { "icon": "⚡", "title": "Controllo Totale su Livelli MK-II e Miglioramenti", "desc": "Accendi o spegni ogni potenziamento e il relativo bonus VIP MK-II con un clic." },
-            { "icon": "📞", "title": "Pausa Automatica TV & Riconnessione dopo Chiamate", "desc": "Le chiamate mettono in pausa la partita TV in sicurezza e mantengono valido il codice per 5 minuti." },
-            { "icon": "📺", "title": "Focus Telecomando TV & Salvataggio Cloud", "desc": "Le preferenze ON/OFF dei potenziamenti vengono salvate e sincronizzate nel tuo profilo!" }
+            { "icon": "❤️", "title": "Pulsanti orientati al vantaggio del giocatore", "desc": "Risorgi dal punto esatto (+3 ♥ + 🛡) o raddoppia i premi: ogni pulsante mette in risalto il beneficio prima della condizione video." },
+            { "icon": "🌍", "title": "Integrità totale nelle 9 lingue attive", "desc": "Badge mappa, descrizioni dell'Altro Universo, avvisi di rinascita, suggerimenti e gamepad TV sono localizzati senza testi estranei." },
+            { "icon": "👑", "title": "Moduli VIP e MK-II attivabili a tua scelta", "desc": "Il VIP Pass non altera più i comandi in automatico: attivi o disattivi ogni potenziamento e MK-II solo quando vuoi tu." },
+            { "icon": "📞", "title": "Pausa automatica TV su chiamata e riconnessione", "desc": "Le chiamate mettono al sicuro la partita TV e conservano il codice a 4 cifre per riprendere subito al rientro." },
+            { "icon": "⚡", "title": "Fluidità fino a 120 FPS e salvataggio cloud", "desc": "Le preferenze di potenziamento e i progressi restano sincronizzati nel tuo profilo." }
         ]
     },
     "es": {
-        "title": "🚀 v1.7.4 — Módulos VIP y Mejoras MK-II Activables a Tu Elección",
-        "subtitle": "¡Tener Pase VIP ya no cambia de golpe la velocidad ni el tacto de tu héroe! Activa o desactiva módulos VIP, niveles MK-II y mejoras de tienda cuando tú quieras.",
+        "title": "🚀 v1.7.5 — Botones de Revivir Claros e Integridad al 100% en 9 Idiomas",
+        "subtitle": "Los botones de revivir y recompensa destacan primero lo que ganas; ¡cada insignia, escenario del Otro Universo, pista y teclado TV está traducido al 100%!",
         "btnOk": "🚀 ¡GENIAL, A JUGAR!",
         "btnWeb": "🌐 Notas de la Versión Completas ↗",
         "items": [
-            { "icon": "🎛️", "title": "Tu Control Habitual Permanece Intacto", "desc": "Comprar VIP no acelera ni altera automáticamente tus saltos hasta que tú decidas activarlo." },
-            { "icon": "👑", "title": "Enciende y Apaga los Módulos VIP Cuando Quieras", "desc": "Núcleo Cuántico y Sobrecarga Plasma quedan desbloqueados gratis y solo actúan si pulsas Activar." },
-            { "icon": "⚡", "title": "Control Individual de Nivel MK-II y Mejoras", "desc": "Cada tarjeta te permite activar o pausar tanto la mejora base como su nivel VIP MK-II." },
-            { "icon": "📞", "title": "Pausa Automática en TV y Reconexión tras Llamadas", "desc": "Las llamadas pausan tu partida en TV al instante y conservan el código 5 minutos para volver sin escanear." },
-            { "icon": "📺", "title": "Enfoque TV Fluido y Guardado en la Nube", "desc": "Tus ajustes de mejoras encendidas y apagadas se guardan y sincronizan en tu cuenta!" }
+            { "icon": "❤️", "title": "Botones enfocados primero en tu beneficio", "desc": "Revivir donde caíste (+3 ♥ + 🛡) y duplicar premios ahora explican primero la ventaja para el jugador antes del vídeo." },
+            { "icon": "🌍", "title": "Pureza total del idioma activo en los 9 paquetes", "desc": "Insignia del mapa, descripciones del Otro Universo, avisos de revivir, ayudas y mando móvil TV completamente localizados." },
+            { "icon": "👑", "title": "Módulos VIP y niveles MK-II activables a tu gusto", "desc": "Tu velocidad habitual no cambia sola con VIP; activa o pausa cada mejora y bonus MK-II cuando tú lo decidas." },
+            { "icon": "📞", "title": "Pausa automática en TV al recibir llamadas", "desc": "Las llamadas pausan la partida en TV al instante y mantienen el PIN listo 5 minutos para reconectar sin esfuerzo." },
+            { "icon": "⚡", "title": "Acción fluida hasta 120 FPS y guardado en la nube", "desc": "Tus ajustes de mejoras encendidas y progreso se sincronizan con tu perfil." }
         ]
     },
     "fr": {
-        "title": "🚀 v1.7.4 — Modules VIP & Améliorations MK-II Activables au Choix",
-        "subtitle": "L'abonnement VIP ne modifie plus brusquement la vitesse ni les sensations de votre héros ! Activez ou coupez librement modules VIP, paliers MK-II et améliorations de boutique.",
+        "title": "🚀 v1.7.5 — Boutons de Reprise Clairs & Cohérence 100% en 9 Langues",
+        "subtitle": "Les boutons de reprise et récompenses mettent d'abord en avant ce que vous gagnez ; badge de carte, scénarios Outre-Univers, infobulles et clavier TV sont traduits à 100% !",
         "btnOk": "🚀 SUPER, C'EST PARTI !",
         "btnWeb": "🌐 Notes de Version Complètes ↗",
         "items": [
-            { "icon": "🎛️", "title": "Vos Sensations de Contrôle Restent Identiques", "desc": "Passer VIP conserve exactement votre vitesse et votre réactivité habituelles tant que vous n'activez rien." },
-            { "icon": "👑", "title": "2 Modules VIP à Activer/Couper Librements", "desc": "Cœur Quantique et Surcharge Plasma sont inclus gratuitement mais attendent votre clic pour s'appliquer." },
-            { "icon": "⚡", "title": "Contrôle Précis du Niveau MK-II & des Bonus", "desc": "Chaque carte permet d'activer ou de désactiver l'amélioration et son bonus VIP MK-II en un geste." },
-            { "icon": "📞", "title": "Pause Auto TV & Reconnexion Après Appel", "desc": "Un appel met la partie sur TV en pause et garde le code 5 minutes pour une reconnexion automatique." },
-            { "icon": "📺", "title": "Navigation TV Fluide & Sauvegarde Cloud", "desc": "Vos choix d'activation sont sauvegardés dans votre profil et synchronisés sur vos appareils !" }
+            { "icon": "❤️", "title": "Des boutons axés d'abord sur votre récompense", "desc": "Reprendre sur place (+3 ♥ + 🛡) et doubler les gains indiquent désormais votre avantage en premier, suivi de la vidéo." },
+            { "icon": "🌍", "title": "Aucune fuite de langue dans les 9 traductions", "desc": "Badge de carte, scénarios Outre-Univers, bannière de résurrection, infobulles et manette mobile TV sont 100% dans votre langue." },
+            { "icon": "👑", "title": "Modules VIP et bonus MK-II activables librement", "desc": "Le Pass VIP conserve vos sensations de jeu : activez ou coupez chaque module VIP et palier MK-II à votre rythme." },
+            { "icon": "📞", "title": "Pause auto TV lors d'un appel & reconnexion PIN", "desc": "Un appel met votre partie TV en pause et garde le code actif 5 minutes pour reprendre instantanément." },
+            { "icon": "⚡", "title": "Fluidité 120 FPS & sauvegarde cloud du profil", "desc": "Vos choix d'améliorations et votre progression restent synchronisés en toute sécurité." }
         ]
     }
 };
