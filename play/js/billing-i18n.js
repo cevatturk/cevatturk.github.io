@@ -1475,7 +1475,8 @@
             termsCloseBtn: "OKUDUM VE KAPAT ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. Lisans &amp; Kullanım:</strong> Marinext 2100 kişisel eğlence amaçlıdır. Tüm oyun içi varlıklar ve telif hakları CG Studio Home'a aittir.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. Satın Almalar &amp; Abonelikler:</strong> Ödemeler ve abonelik yenilemeleri Google Play Faturalandırma üzerinden yönetilir. Abonelikler Google Play Aboneliklerim sayfasından dilediğiniz an tek tıkla iptal edilebilir.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. Çoklu Cihaz &amp; Bulut Kayıt:</strong> Google hesabınız ve Google Play Games ile ilerleme ve haklarınız Android telefon, tablet ve Android TV arasında senkronize edilir.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. Adil Oyun &amp; İletişim:</strong> Sıralama manipülasyonu yapan hesaplar küresel tablodan gizlenebilir. Destek ve iade talepleri için: info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 Oyun Kolu Bağlandı ({name}): A Zıpla • X Ateş • B/R1 Atılma • L1 Darbe • Y Krono",
-            gamepadDisconnectedToast: "🎮 Oyun kolu bağlantısı kesildi — oyun duraklatıldı."
+            gamepadDisconnectedToast: "🎮 Oyun kolu bağlantısı kesildi — oyun duraklatıldı.",
+            mpadKbFieldLabel: "TV Yazı Alanı"
         },
         en: {
             btnMapTvPad: "📱 PHONE GAMEPAD",
@@ -1564,7 +1565,8 @@
             termsCloseBtn: "I UNDERSTAND & CLOSE ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. License &amp; Use:</strong> Marinext 2100 is licensed for personal entertainment. All game assets and copyrights belong to CG Studio Home.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. Purchases &amp; Subscriptions:</strong> All payments and renewals are processed by Google Play Billing. Subscriptions can be canceled anytime with one tap from Google Play Subscriptions.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. Cross-Device Cloud Sync:</strong> Sign in with the same Google account &amp; Google Play Games to sync saves and eligible unlocks across Android phone, tablet, and Android TV.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. Fair Play &amp; Support:</strong> Tampered scores may be hidden from public leaderboards. Questions or refund help: info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 Gamepad Connected ({name}): A Jump • X Fire • B/R1 Dash • L1 Slam • Y Slow",
-            gamepadDisconnectedToast: "🎮 Gamepad disconnected — game paused."
+            gamepadDisconnectedToast: "🎮 Gamepad disconnected — game paused.",
+            mpadKbFieldLabel: "TV Text Field"
         },
         ko: {
             btnMapTvPad: "📱 스마트폰 게임패드",
@@ -1653,7 +1655,8 @@
             termsCloseBtn: "확인 및 닫기 ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. 라이선스:</strong> Marinext 2100은 개인 여가용이며 모든 자산과 저작권은 CG Studio Home에 있습니다.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. 결제 및 구독:</strong> 모든 결제와 정기 구독은 Google Play 결제를 통해 처리되며 언제든 Google Play에서 해지할 수 있습니다.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. 기기 간 동기화:</strong> Google Play 게임 계정으로 휴대폰, 태블릿, Android TV 간 진행 상황이 동기화됩니다.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. 문의:</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 게임패드 연결됨 ({name}): A 점프 • X 발사 • B/R1 대시 • L1 강타",
-            gamepadDisconnectedToast: "🎮 게임패드 연결 해제 — 일시정지됨."
+            gamepadDisconnectedToast: "🎮 게임패드 연결 해제 — 일시정지됨.",
+            mpadKbFieldLabel: "TV 텍스트 입력창"
         },
         ja: {
             btnMapTvPad: "📱 スマホゲームパッド",
@@ -1742,7 +1745,8 @@
             termsCloseBtn: "確認して閉じる ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. ライセンス:</strong> 本作は個人利用向けであり、著作権はCG Studio Homeに帰属します。</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. 購入と定期購入:</strong> 支払いはGoogle Play決済で管理され、Google Playからいつでも解約できます。</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. 端末間同期:</strong> Google Play Gamesでスマホ・タブレット・Android TVの進行状況を同期できます。</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. サポート:</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 ゲームパッド接続 ({name}): A ジャンプ • X 炎 • B/R1 ダッシュ • L1 衝撃",
-            gamepadDisconnectedToast: "🎮 コントローラー切断 — 一時停止しました。"
+            gamepadDisconnectedToast: "🎮 コントローラー切断 — 一時停止しました。",
+            mpadKbFieldLabel: "TV入力欄"
         },
         zh: {
             btnMapTvPad: "📱 手机手柄",
@@ -1831,7 +1835,8 @@
             termsCloseBtn: "已阅读并关闭 ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. 授权许可:</strong> 本游戏仅供个人娱乐使用，所有资产与版权归 CG Studio Home 所有。</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. 购买与订阅:</strong> 所有购买与订阅由 Google Play 结算管理，可随时在 Google Play 订阅中取消。</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. 多设备同步:</strong> 通过 Google Play Games 在手机、平板和 Android TV 之间同步进度。</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. 联系方式:</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 手柄已连接 ({name}): A 跳跃 • X 火球 • B/R1 冲刺 • L1 重击",
-            gamepadDisconnectedToast: "🎮 游戏手柄已断开 — 游戏已暂停。"
+            gamepadDisconnectedToast: "🎮 游戏手柄已断开 — 游戏已暂停。",
+            mpadKbFieldLabel: "TV 文本输入框"
         },
         ru: {
             btnMapTvPad: "📱 ТЕЛЕФОН-ГЕЙМПАД",
@@ -1920,7 +1925,8 @@
             termsCloseBtn: "ПОНЯТНО И ЗАКРЫТЬ ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. Лицензия:</strong> Игра предназначена для личного использования. Все права принадлежат CG Studio Home.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. Покупки и подписки:</strong> Платежи обрабатываются через Google Play Billing; отмена доступна в любое время в Google Play.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. Синхронизация устройств:</strong> Google Play Игры синхронизируют прогресс между телефоном, планшетом и Android TV.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. Контакты:</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 Геймпад подключен ({name}): A Прыжок • X Огонь • B/R1 Рывок",
-            gamepadDisconnectedToast: "🎮 Геймпад отключен — игра на паузе."
+            gamepadDisconnectedToast: "🎮 Геймпад отключен — игра на паузе.",
+            mpadKbFieldLabel: "Поле ввода ТВ"
         },
         it: {
             btnMapTvPad: "📱 PAD TELEFONO",
@@ -2009,7 +2015,8 @@
             termsCloseBtn: "HO CAPITO E CHIUDI ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. Licenza:</strong> Marinext 2100 è destinato all'uso personale. Tutti i diritti appartengono a CG Studio Home.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. Acquisti e abbonamenti:</strong> Gestiti tramite Google Play Billing; annullabili in qualsiasi momento da Google Play.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. Sincronizzazione:</strong> Google Play Giochi sincronizza salvataggi e sblocchi tra telefono, tablet e Android TV.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. Contatto:</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 Controller connesso ({name}): A Salta • X Fuoco • B/R1 Scatto",
-            gamepadDisconnectedToast: "🎮 Controller disconnesso — gioco in pausa."
+            gamepadDisconnectedToast: "🎮 Controller disconnesso — gioco in pausa.",
+            mpadKbFieldLabel: "Campo testo TV"
         },
         es: {
             btnMapTvPad: "📱 MANDO MÓVIL",
@@ -2098,7 +2105,8 @@
             termsCloseBtn: "ENTENDIDO Y CERRAR ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. Licencia:</strong> Marinext 2100 es para uso personal. Todos los derechos pertenecen a CG Studio Home.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. Compras y suscripciones:</strong> Procesadas por Google Play Billing; cancelables en cualquier momento en Google Play.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. Sincronización multidispositivo:</strong> Google Play Juegos sincroniza partidas entre móvil, tablet y Android TV.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. Contacto:</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 Mando Conectado ({name}): A Saltar • X Fuego • B/R1 Impulso",
-            gamepadDisconnectedToast: "🎮 Mando desconectado — juego en pausa."
+            gamepadDisconnectedToast: "🎮 Mando desconectado — juego en pausa.",
+            mpadKbFieldLabel: "Campo de texto TV"
         },
         fr: {
             btnMapTvPad: "📱 MANETTE MOBILE",
@@ -2187,7 +2195,8 @@
             termsCloseBtn: "LU ET FERMER ✓",
             termsBodyHtml: `<div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>1. Licence :</strong> Marinext 2100 est destiné à un usage personnel. Tous droits réservés à CG Studio Home.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>2. Achats et abonnements :</strong> Gérés via Google Play Billing ; résiliables à tout moment dans Google Play.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>3. Synchronisation multi-appareils :</strong> Google Play Jeux synchronise progression et accès entre mobile, tablette et Android TV.</div><div style="background:rgba(15,23,42,0.85);border:1px solid rgba(56,189,248,0.3);border-radius:10px;padding:10px 12px;"><strong>4. Contact :</strong> info@erpdanisman.com</div>`,
             gamepadConnectedToast: "🎮 Manette Connectée ({name}) : A Sauter • X Feu • B/R1 Dash",
-            gamepadDisconnectedToast: "🎮 Manette déconnectée — jeu en pause."
+            gamepadDisconnectedToast: "🎮 Manette déconnectée — jeu en pause.",
+            mpadKbFieldLabel: "Champ texte TV"
         }
     };
 
