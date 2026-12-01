@@ -24,8 +24,8 @@
             ],
             // Character Studio
             charSub: "Bölümlerde topladığın <strong>Coin (✪)</strong> ile gerçekçi tarihi ve modern kıyafetleri aç! Kıyafeti giydirince karakterin <strong>yüz tipi, bıyığı/sakalı ve duruşu</strong> da gerçekle birebir değişir!",
-            btnAdChestChar: "✪ +50 Coin Kazan & Reklam İzle",
-            btnAdChestCust: "🎁 +10 ❖ Zümrüt & +50 ✪ Coin Kazan • Reklam İzle",
+            btnAdChestChar: "✪ +80 Coin Kazan & Reklam İzle",
+            btnAdChestCust: "🎁 +15 ❖ Zümrüt & +60 ✪ Coin Kazan • Reklam İzle",
             charTabAll: "🌟 Tüm Karakterler",
             charTabOwned: "✅ Satın Alınanlar",
             charTabLocked: "🔒 Satın Alınabilir",
@@ -145,7 +145,7 @@
             adConsentTitle: "🔒 Reklam & Gizlilik Tercihleri (GDPR / UMP)",
             adConsentSub: "Google AdMob reklam kişiselleştirme, sıklık sınırı ve veri işleme tercihlerinizi buradan yönetebilirsiniz.",
             adPersonalizedLabel: "🎯 Kişiselleştirilmiş Reklamlar (İlgi Alanı)",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Akıllı & Kullanıcı Dostu Reklam Kuralımız:</strong><br>• Oyun sırasında asla tam ekran zorunlu reklam çıkmaz.<br>• Bölüm sonu geçiş reklamları en fazla <strong>3 bölüm zaferinde 1 kez</strong> gösterilir.<br>• Ödüllü videolar tamamen <strong>isteğe bağlıdır</strong>.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Akıllı & Kullanıcı Dostu Reklam Kuralımız:</strong><br>• Oyun sırasında asla tam ekran zorunlu reklam çıkmaz.<br>• Bölüm sonu geçiş reklamları en fazla <strong>2 bölüm zaferinde 1 kez</strong> gösterilir.<br>• Ödüllü videolar tamamen <strong>isteğe bağlıdır</strong>.",
             adGdprHtml: "<strong>🇪🇺 AB / AEA & Birleşik Krallık (GDPR / Google UMP):</strong> Google Resmi UMP İzin Formunu aşağıdaki butonla istediğiniz zaman yeniden açıp güncelleyebilirsiniz.",
             btnOpenUmpForm: "📋 Google UMP İzin Formunu Denetle",
             btnSaveConsent: "TERCİHLERİ KAYDET ✓",
@@ -165,14 +165,14 @@
             btnCloseFeedback: "KAPAT ✕",
             // Insufficient Balance Modal
             insuffEmeraldTitle: "ANTİK ZÜMRÜT (❖) BAKİYESİ YETERSİZ!",
-            insuffEmeraldDesc: "<strong>{item}</strong> özelliğini açmak için <strong>{missing} ❖ Antik Zümrüt</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+10 ❖ Zümrüt + 25 ✪ Coin</strong> hediye alabilirsin!",
-            insuffEmeraldBtn: "❖ +10 Zümrüt Hediye Al & Reklam İzle",
+            insuffEmeraldDesc: "<strong>{item}</strong> özelliğini açmak için <strong>{missing} ❖ Antik Zümrüt</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+15 ❖ Zümrüt + 25 ✪ Coin</strong> hediye alabilirsin!",
+            insuffEmeraldBtn: "❖ +15 Zümrüt Hediye Al & Reklam İzle",
             insuffCrystalTitle: "MAVİ KRİSTAL (◆) BAKİYESİ YETERSİZ!",
-            insuffCrystalDesc: "<strong>{item}</strong> güçlendirmesini açmak için <strong>{missing} ◆ Kristal</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+80 ◆ Kristal + 5 ❖ Zümrüt</strong> hediye alabilirsin!",
+            insuffCrystalDesc: "<strong>{item}</strong> güçlendirmesini açmak için <strong>{missing} ◆ Kristal</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+50 ◆ Kristal + 5 ❖ Zümrüt</strong> hediye alabilirsin!",
             insuffCrystalBtn: "◆ +80 Kristal Hediye Al & Reklam İzle",
             insuffGoldTitle: "ALTIN COİN (✪) BAKİYESİ YETERSİZ!",
-            insuffGoldDesc: "<strong>{item}</strong> karakterini açmak için <strong>{missing} ✪ Coin</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+50 ✪ Altın Coin Hediye</strong> alabilirsin!",
-            insuffGoldBtn: "✪ +50 Coin Hediye Al & Reklam İzle",
+            insuffGoldDesc: "<strong>{item}</strong> karakterini açmak için <strong>{missing} ✪ Coin</strong> eksik.<br>Kısa bir ödüllü video izleyerek anında <strong>+80 ✪ Altın Coin Hediye</strong> alabilirsin!",
+            insuffGoldBtn: "✪ +80 Coin Hediye Al & Reklam İzle",
             btnCancel: "Vazgeç",
             // Pause / Victory / Game Over Ad buttons & Update Modal
             btnReviveAd: "❤️ Kaldığın Yerden Canlan & Reklam İzle (+3 ♥ + 🛡)",
@@ -201,11 +201,11 @@
             profileHeartsWord: "Can",
             profileStageWord: "Bölüm",
             adRewardEmeraldTitle: "🎁 Zümrüt & Coin Ödülü",
-            adRewardEmeraldDesc: "+10 ❖ Antik Zümrüt ve +50 ✪ Coin hesabına eklendi!",
+            adRewardEmeraldDesc: "+15 ❖ Antik Zümrüt ve +25 ✪ Coin hesabına eklendi!",
             adRewardCrystalTitle: "🎁 Mavi Kristal Ödülü",
-            adRewardCrystalDesc: "+80 ◆ Mavi Kristal ve +5 ❖ Zümrüt hesabına eklendi!",
+            adRewardCrystalDesc: "+50 ◆ Mavi Kristal ve +5 ❖ Zümrüt hesabına eklendi!",
             adRewardGoldTitle: "🎁 Altın Coin Ödülü",
-            adRewardGoldDesc: "+50 ✪ Altın Coin hesabına eklendi!",
+            adRewardGoldDesc: "+80 ✪ Altın Coin hesabına eklendi!",
             adLoadingBtn: "⏳ Reklam Yükleniyor, Lütfen Bekleyin...",
             adOpeningBtn: "📺 Reklam Açılıyor...",
             adSkippedNotice: "ℹ️ Ödülü kazanmak için video sonuna kadar izlenmelidir.",
@@ -248,8 +248,8 @@
                 "ZONE 10: IMPERIAL THRONE"
             ],
             charSub: "Unlock realistic historical and cyber outfits using <strong>Coins (✪)</strong> collected in levels! Equipping an outfit also changes your hero's <strong>face, beard/mustache, and stance</strong>!",
-            btnAdChestChar: "✪ Get +50 Coins & Watch Ad",
-            btnAdChestCust: "🎁 Get +10 ❖ Emeralds & +50 ✪ Coins • Watch Ad",
+            btnAdChestChar: "✪ Get +80 Coins & Watch Ad",
+            btnAdChestCust: "🎁 Get +15 ❖ Emeralds & +60 ✪ Coins • Watch Ad",
             charTabAll: "🌟 All Heroes",
             charTabOwned: "✅ Owned",
             charTabLocked: "🔒 Available to Unlock",
@@ -364,7 +364,7 @@
             adConsentTitle: "🔒 Ad & Privacy Preferences (GDPR / UMP)",
             adConsentSub: "Manage your Google AdMob ad personalization, frequency cap, and data processing preferences.",
             adPersonalizedLabel: "🎯 Personalized Ads (Interest-Based)",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Our Player-Friendly Ad Policy:</strong><br>• Never interrupts active gameplay.<br>• Interstitial ads appear at most <strong>once every 3 level victories</strong>.<br>• Rewarded videos are <strong>100% optional</strong>.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Our Player-Friendly Ad Policy:</strong><br>• Never interrupts active gameplay.<br>• Interstitial ads appear at most <strong>once every 2 level victories</strong>.<br>• Rewarded videos are <strong>100% optional</strong>.",
             adGdprHtml: "<strong>🇪🇺 EU / EEA & UK (GDPR / Google UMP):</strong> You can review and update your official Google UMP Consent Form at any time below.",
             btnOpenUmpForm: "📋 Review Google UMP Consent Form",
             btnSaveConsent: "SAVE PREFERENCES ✓",
@@ -382,14 +382,14 @@
             btnSubmitDirect: "📨 Send Direct Report to Developer",
             btnCloseFeedback: "CLOSE ✕",
             insuffEmeraldTitle: "NOT ENOUGH ANCIENT EMERALDS (❖)!",
-            insuffEmeraldDesc: "You need <strong>{missing} ❖ more Ancient Emeralds</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+10 ❖ Emeralds + 25 ✪ Coins</strong> instantly!",
-            insuffEmeraldBtn: "❖ Get +10 Free Emeralds & Watch Ad",
+            insuffEmeraldDesc: "You need <strong>{missing} ❖ more Ancient Emeralds</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+15 ❖ Emeralds + 25 ✪ Coins</strong> instantly!",
+            insuffEmeraldBtn: "❖ Get +15 Free Emeralds & Watch Ad",
             insuffCrystalTitle: "NOT ENOUGH BLUE CRYSTALS (◆)!",
-            insuffCrystalDesc: "You need <strong>{missing} ◆ more Crystals</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+80 ◆ Crystals + 5 ❖ Emeralds</strong> instantly!",
+            insuffCrystalDesc: "You need <strong>{missing} ◆ more Crystals</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+50 ◆ Crystals + 5 ❖ Emeralds</strong> instantly!",
             insuffCrystalBtn: "◆ Get +80 Free Crystals & Watch Ad",
             insuffGoldTitle: "NOT ENOUGH GOLD COINS (✪)!",
-            insuffGoldDesc: "You need <strong>{missing} ✪ more Coins</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+50 ✪ Gold Coins</strong> instantly!",
-            insuffGoldBtn: "✪ Get +50 Free Coins & Watch Ad",
+            insuffGoldDesc: "You need <strong>{missing} ✪ more Coins</strong> to unlock <strong>{item}</strong>.<br>Watch a short rewarded video to get <strong>+80 ✪ Gold Coins</strong> instantly!",
+            insuffGoldBtn: "✪ Get +80 Free Coins & Watch Ad",
             btnCancel: "Cancel",
             btnReviveAd: "❤️ Revive Where You Died & Watch Ad (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ Double Level Rewards & Watch Ad (2x ✪❖◆)",
@@ -417,11 +417,11 @@
             profileHeartsWord: "Hearts",
             profileStageWord: "Level",
             adRewardEmeraldTitle: "🎁 Emerald & Coin Reward",
-            adRewardEmeraldDesc: "+10 ❖ Ancient Emeralds and +50 ✪ Coins added to your wallet!",
+            adRewardEmeraldDesc: "+15 ❖ Ancient Emeralds and +25 ✪ Coins added to your wallet!",
             adRewardCrystalTitle: "🎁 Blue Crystal Reward",
-            adRewardCrystalDesc: "+80 ◆ Blue Crystals and +5 ❖ Emeralds added to your wallet!",
+            adRewardCrystalDesc: "+50 ◆ Blue Crystals and +5 ❖ Emeralds added to your wallet!",
             adRewardGoldTitle: "🎁 Gold Coin Reward",
-            adRewardGoldDesc: "+50 ✪ Gold Coins added to your wallet!",
+            adRewardGoldDesc: "+80 ✪ Gold Coins added to your wallet!",
             adLoadingBtn: "⏳ Loading Ad, Please Wait...",
             adOpeningBtn: "📺 Opening Ad...",
             adSkippedNotice: "ℹ️ Please watch the full video to receive your reward.",
@@ -464,8 +464,8 @@
                 "ЗОНА 10: ИМПЕРСКИЙ ТРОН"
             ],
             charSub: "Открывай исторические и кибер-костюмы за <strong>Монеты (✪)</strong>! При смене костюма меняются <strong>черты лица, борода/усы и стойка героя</strong>!",
-            btnAdChestChar: "✪ Получить +50 монет и реклама",
-            btnAdChestCust: "🎁 Получить +10 ❖ изумрудов и +50 ✪ монет • Реклама",
+            btnAdChestChar: "✪ Получить +80 монет и реклама",
+            btnAdChestCust: "🎁 Получить +15 ❖ изумрудов и +60 ✪ монет • Реклама",
             charTabAll: "🌟 Все Герои",
             charTabOwned: "✅ Купленные",
             charTabLocked: "🔒 Доступные",
@@ -580,7 +580,7 @@
             adConsentTitle: "🔒 Настройки рекламы и конфиденциальности (GDPR / UMP)",
             adConsentSub: "Управляйте персонализацией рекламы Google AdMob и обработкой данных.",
             adPersonalizedLabel: "🎯 Персонализированная реклама",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Честные правила рекламы:</strong><br>• Реклама никогда не прерывает игровой процесс.<br>• Межстраничная реклама — не чаще чем раз в <strong>3 пройденных уровня</strong>.<br>• Бонусные видео — <strong>полностью по желанию</strong>.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Честные правила рекламы:</strong><br>• Реклама никогда не прерывает игровой процесс.<br>• Межстраничная реклама — не чаще чем раз в <strong>2 пройденных уровня</strong>.<br>• Бонусные видео — <strong>полностью по желанию</strong>.",
             adGdprHtml: "<strong>🇪🇺 ЕС / ЕЭЗ и Великобритания (GDPR / UMP):</strong> Вы можете изменить согласие Google UMP в любой момент.",
             btnOpenUmpForm: "📋 Открыть форму согласия Google UMP",
             btnSaveConsent: "СОХРАНИТЬ НАСТРОЙКИ ✓",
@@ -598,14 +598,14 @@
             btnSubmitDirect: "📨 Отправить напрямую разработчику",
             btnCloseFeedback: "ЗАКРЫТЬ ✕",
             insuffEmeraldTitle: "НЕДОСТАТОЧНО ДРЕВНИХ ИЗУМРУДОВ (❖)!",
-            insuffEmeraldDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ❖ Изумрудов</strong>.<br>Посмотрите короткое видео и получите <strong>+10 ❖ Изумрудов + 25 ✪ Монет</strong>!",
-            insuffEmeraldBtn: "❖ Получить +10 изумрудов и посмотреть рекламу",
+            insuffEmeraldDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ❖ Изумрудов</strong>.<br>Посмотрите короткое видео и получите <strong>+15 ❖ Изумрудов + 25 ✪ Монет</strong>!",
+            insuffEmeraldBtn: "❖ Получить +15 изумрудов и посмотреть рекламу",
             insuffCrystalTitle: "НЕДОСТАТОЧНО СИНИХ КРИСТАЛЛОВ (◆)!",
-            insuffCrystalDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ◆ Кристаллов</strong>.<br>Посмотрите короткое видео и получите <strong>+80 ◆ Кристаллов + 5 ❖ Изумрудов</strong>!",
+            insuffCrystalDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ◆ Кристаллов</strong>.<br>Посмотрите короткое видео и получите <strong>+50 ◆ Кристаллов + 5 ❖ Изумрудов</strong>!",
             insuffCrystalBtn: "◆ Получить +80 кристаллов и посмотреть рекламу",
             insuffGoldTitle: "НЕДОСТАТОЧНО ЗОЛОТЫХ МОНЕТ (✪)!",
-            insuffGoldDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ✪ Монет</strong>.<br>Посмотрите короткое видео и получите <strong>+50 ✪ Золотых Монет</strong>!",
-            insuffGoldBtn: "✪ Получить +50 монет и посмотреть рекламу",
+            insuffGoldDesc: "Для открытия <strong>{item}</strong> не хватает <strong>{missing} ✪ Монет</strong>.<br>Посмотрите короткое видео и получите <strong>+80 ✪ Золотых Монет</strong>!",
+            insuffGoldBtn: "✪ Получить +80 монет и посмотреть рекламу",
             btnCancel: "Отмена",
             btnReviveAd: "❤️ Воскреснуть на месте и посмотреть рекламу (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ Удвоить награды уровня и посмотреть рекламу (2x ✪❖◆)",
@@ -633,11 +633,11 @@
             profileHeartsWord: "Жизни",
             profileStageWord: "Уровень",
             adRewardEmeraldTitle: "🎁 Награда: Изумруды и Монеты",
-            adRewardEmeraldDesc: "+10 ❖ Изумрудов и +50 ✪ Монет добавлено в ваш кошелек!",
+            adRewardEmeraldDesc: "+15 ❖ Изумрудов и +25 ✪ Монет добавлено в ваш кошелек!",
             adRewardCrystalTitle: "🎁 Награда: Синие Кристаллы",
-            adRewardCrystalDesc: "+80 ◆ Кристаллов и +5 ❖ Изумрудов добавлено в ваш кошелек!",
+            adRewardCrystalDesc: "+50 ◆ Кристаллов и +5 ❖ Изумрудов добавлено в ваш кошелек!",
             adRewardGoldTitle: "🎁 Награда: Золотые Монеты",
-            adRewardGoldDesc: "+50 ✪ Монет добавлено в ваш кошелек!",
+            adRewardGoldDesc: "+80 ✪ Монет добавлено в ваш кошелек!",
             adLoadingBtn: "⏳ Загрузка рекламы...",
             adOpeningBtn: "📺 Открытие рекламы...",
             adSkippedNotice: "ℹ️ Пожалуйста, досмотрите видео до конца, чтобы получить награду.",
@@ -680,8 +680,8 @@
                 "ZONA 10: TRONO IMPERIALE"
             ],
             charSub: "Sblocca costumi storici e cyber con le <strong>Monete (✪)</strong>! Ogni costume cambia anche <strong>il volto, la barba/baffi e la postura dell'eroe</strong>!",
-            btnAdChestChar: "✪ Ottieni +50 Monete & Guarda Video",
-            btnAdChestCust: "🎁 Ottieni +10 ❖ Smeraldi & +50 ✪ Monete • Guarda Video",
+            btnAdChestChar: "✪ Ottieni +80 Monete & Guarda Video",
+            btnAdChestCust: "🎁 Ottieni +15 ❖ Smeraldi & +60 ✪ Monete • Guarda Video",
             charTabAll: "🌟 Tutti gli Eroi",
             charTabOwned: "✅ Sbloccati",
             charTabLocked: "🔒 Da Sbloccare",
@@ -796,7 +796,7 @@
             adConsentTitle: "🔒 Preferenze Annunci e Privacy (GDPR / UMP)",
             adConsentSub: "Gestisci la personalizzazione degli annunci Google AdMob e le preferenze sui dati.",
             adPersonalizedLabel: "🎯 Annunci Personalizzati",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Regola Annunci Amichevole:</strong><br>• Nessun annuncio interrompe il gioco attivo.<br>• Annunci di fine livello al massimo <strong>ogni 3 vittorie</strong>.<br>• I video con premio sono <strong>100% facoltativi</strong>.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Regola Annunci Amichevole:</strong><br>• Nessun annuncio interrompe il gioco attivo.<br>• Annunci di fine livello al massimo <strong>ogni 2 vittorie</strong>.<br>• I video con premio sono <strong>100% facoltativi</strong>.",
             adGdprHtml: "<strong>🇪🇺 UE / SEE e Regno Unito (GDPR / UMP):</strong> Puoi aggiornare il modulo di consenso Google UMP in qualsiasi momento.",
             btnOpenUmpForm: "📋 Modulo di Consenso Google UMP",
             btnSaveConsent: "SALVA PREFERENZE ✓",
@@ -814,14 +814,14 @@
             btnSubmitDirect: "📨 Invia Rapporto Diretto allo Sviluppatore",
             btnCloseFeedback: "CHIUDI ✕",
             insuffEmeraldTitle: "SMERALDI ANTICHI (❖) INSUFFICIENTI!",
-            insuffEmeraldDesc: "Ti mancano <strong>{missing} ❖ Smeraldi</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+10 ❖ Smeraldi + 25 ✪ Monete</strong>!",
-            insuffEmeraldBtn: "❖ Ottieni +10 Smeraldi Gratis & Guarda Video",
+            insuffEmeraldDesc: "Ti mancano <strong>{missing} ❖ Smeraldi</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+15 ❖ Smeraldi + 25 ✪ Monete</strong>!",
+            insuffEmeraldBtn: "❖ Ottieni +15 Smeraldi Gratis & Guarda Video",
             insuffCrystalTitle: "CRISTALLI BLU (◆) INSUFFICIENTI!",
-            insuffCrystalDesc: "Ti mancano <strong>{missing} ◆ Cristalli</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+80 ◆ Cristalli + 5 ❖ Smeraldi</strong>!",
+            insuffCrystalDesc: "Ti mancano <strong>{missing} ◆ Cristalli</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+50 ◆ Cristalli + 5 ❖ Smeraldi</strong>!",
             insuffCrystalBtn: "◆ Ottieni +80 Cristalli Gratis & Guarda Video",
             insuffGoldTitle: "MONETE D'ORO (✪) INSUFFICIENTI!",
-            insuffGoldDesc: "Ti mancano <strong>{missing} ✪ Monete</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+50 ✪ Monete d'Oro</strong>!",
-            insuffGoldBtn: "✪ Ottieni +50 Monete Gratis & Guarda Video",
+            insuffGoldDesc: "Ti mancano <strong>{missing} ✪ Monete</strong> per sbloccare <strong>{item}</strong>.<br>Guarda un breve video per ricevere subito <strong>+80 ✪ Monete d'Oro</strong>!",
+            insuffGoldBtn: "✪ Ottieni +80 Monete Gratis & Guarda Video",
             btnCancel: "Annulla",
             btnReviveAd: "❤️ Risorgi dal Punto Esatto & Guarda Video (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ Raddoppia i Premi del Livello & Guarda Video (2x ✪❖◆)",
@@ -849,11 +849,11 @@
             profileHeartsWord: "Cuori",
             profileStageWord: "Livello",
             adRewardEmeraldTitle: "🎁 Premio Smeraldi & Monete",
-            adRewardEmeraldDesc: "+10 ❖ Smeraldi Antichi e +50 ✪ Monete aggiunti al tuo portafoglio!",
+            adRewardEmeraldDesc: "+15 ❖ Smeraldi Antichi e +25 ✪ Monete aggiunti al tuo portafoglio!",
             adRewardCrystalTitle: "🎁 Premio Cristalli Blu",
-            adRewardCrystalDesc: "+80 ◆ Cristalli Blu e +5 ❖ Smeraldi aggiunti al tuo portafoglio!",
+            adRewardCrystalDesc: "+50 ◆ Cristalli Blu e +5 ❖ Smeraldi aggiunti al tuo portafoglio!",
             adRewardGoldTitle: "🎁 Premio Monete d'Oro",
-            adRewardGoldDesc: "+50 ✪ Monete d'Oro aggiunte al tuo portafoglio!",
+            adRewardGoldDesc: "+80 ✪ Monete d'Oro aggiunte al tuo portafoglio!",
             adLoadingBtn: "⏳ Caricamento pubblicità...",
             adOpeningBtn: "📺 Apertura pubblicità...",
             adSkippedNotice: "ℹ️ Guarda il video fino alla fine per ricevere la ricompensa.",
@@ -896,8 +896,8 @@
                 "ZONA 10: TRONO IMPERIAL"
             ],
             charSub: "¡Desbloquea trajes históricos y cibernéticos con las <strong>Monedas (✪)</strong>! ¡Al equipar un traje también cambian <strong>el rostro, la barba/bigote y la postura del héroe</strong>!",
-            btnAdChestChar: "✪ Gana +50 Monedas y Ver Video",
-            btnAdChestCust: "🎁 Gana +10 ❖ Esmeraldas y +50 ✪ Monedas • Ver Video",
+            btnAdChestChar: "✪ Gana +80 Monedas y Ver Video",
+            btnAdChestCust: "🎁 Gana +15 ❖ Esmeraldas y +60 ✪ Monedas • Ver Video",
             charTabAll: "🌟 Todos los Héroes",
             charTabOwned: "✅ Desbloqueados",
             charTabLocked: "🔒 Por Desbloquear",
@@ -1012,7 +1012,7 @@
             adConsentTitle: "🔒 Preferencias de Anuncios y Privacidad (GDPR / UMP)",
             adConsentSub: "Administra la personalización de anuncios de Google AdMob y tus preferencias de datos.",
             adPersonalizedLabel: "🎯 Anuncios Personalizados",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Política de Anuncios Amigable:</strong><br>• Nunca interrumpe el juego activo.<br>• Anuncios entre niveles máximo <strong>cada 3 victorias</strong>.<br>• Los videos con recompensa son <strong>100% opcionales</strong>.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Política de Anuncios Amigable:</strong><br>• Nunca interrumpe el juego activo.<br>• Anuncios entre niveles máximo <strong>cada 2 victorias</strong>.<br>• Los videos con recompensa son <strong>100% opcionales</strong>.",
             adGdprHtml: "<strong>🇪🇺 UE / EEE y Reino Unido (GDPR / UMP):</strong> Puedes revisar el formulario oficial de Google UMP en cualquier momento.",
             btnOpenUmpForm: "📋 Revisar Formulario Google UMP",
             btnSaveConsent: "GUARDAR PREFERENCIAS ✓",
@@ -1030,14 +1030,14 @@
             btnSubmitDirect: "📨 Enviar Reporte Directo al Desarrollador",
             btnCloseFeedback: "CERRAR ✕",
             insuffEmeraldTitle: "¡ESMERALDAS ANTIGUAS (❖) INSUFICIENTES!",
-            insuffEmeraldDesc: "Te faltan <strong>{missing} ❖ Esmeraldas</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+10 ❖ Esmeraldas + 25 ✪ Monedas</strong> al instante!",
-            insuffEmeraldBtn: "❖ Recibir +10 Esmeraldas Gratis y Ver Video",
+            insuffEmeraldDesc: "Te faltan <strong>{missing} ❖ Esmeraldas</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+15 ❖ Esmeraldas + 25 ✪ Monedas</strong> al instante!",
+            insuffEmeraldBtn: "❖ Recibir +15 Esmeraldas Gratis y Ver Video",
             insuffCrystalTitle: "¡CRISTALES AZULES (◆) INSUFICIENTES!",
-            insuffCrystalDesc: "Te faltan <strong>{missing} ◆ Cristales</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+80 ◆ Cristales + 5 ❖ Esmeraldas</strong> al instante!",
+            insuffCrystalDesc: "Te faltan <strong>{missing} ◆ Cristales</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+50 ◆ Cristales + 5 ❖ Esmeraldas</strong> al instante!",
             insuffCrystalBtn: "◆ Recibir +80 Cristales Gratis y Ver Video",
             insuffGoldTitle: "¡MONEDAS DE ORO (✪) INSUFICIENTES!",
-            insuffGoldDesc: "Te faltan <strong>{missing} ✪ Monedas</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+50 ✪ Monedas de Oro</strong> al instante!",
-            insuffGoldBtn: "✪ Recibir +50 Monedas Gratis y Ver Video",
+            insuffGoldDesc: "Te faltan <strong>{missing} ✪ Monedas</strong> para desbloquear <strong>{item}</strong>.<br>¡Mira un video corto para obtener <strong>+80 ✪ Monedas de Oro</strong> al instante!",
+            insuffGoldBtn: "✪ Recibir +80 Monedas Gratis y Ver Video",
             btnCancel: "Cancelar",
             btnReviveAd: "❤️ Revivir Donde Caíste y Ver Video (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ Duplicar Premios del Nivel y Ver Video (2x ✪❖◆)",
@@ -1065,11 +1065,11 @@
             profileHeartsWord: "Corazones",
             profileStageWord: "Nivel",
             adRewardEmeraldTitle: "🎁 Recompensa de Esmeraldas y Monedas",
-            adRewardEmeraldDesc: "¡+10 ❖ Esmeraldas Antiguas y +50 ✪ Monedas añadidas!",
+            adRewardEmeraldDesc: "¡+15 ❖ Esmeraldas Antiguas y +25 ✪ Monedas añadidas!",
             adRewardCrystalTitle: "🎁 Recompensa de Cristales Azules",
-            adRewardCrystalDesc: "¡+80 ◆ Cristales Azules y +5 ❖ Esmeraldas añadidas!",
+            adRewardCrystalDesc: "¡+50 ◆ Cristales Azules y +5 ❖ Esmeraldas añadidas!",
             adRewardGoldTitle: "🎁 Recompensa de Monedas de Oro",
-            adRewardGoldDesc: "¡+50 ✪ Monedas de Oro añadidas!",
+            adRewardGoldDesc: "¡+80 ✪ Monedas de Oro añadidas!",
             adLoadingBtn: "⏳ Cargando anuncio...",
             adOpeningBtn: "📺 Abriendo anuncio...",
             adSkippedNotice: "ℹ️ Mira el video completo para recibir tu recompensa.",
@@ -1112,8 +1112,8 @@
                 "ZONE 10 : TRÔNE IMPÉRIAL"
             ],
             charSub: "Débloque des tenues historiques et cyber avec les <strong>Pièces (✪)</strong> ! Chaque tenue change aussi <strong>le visage, la barbe/moustache et la posture du héros</strong> !",
-            btnAdChestChar: "✪ Gagner +50 Pièces & Voir une Pub",
-            btnAdChestCust: "🎁 Gagner +10 ❖ Émeraudes & +50 ✪ Pièces • Voir Pub",
+            btnAdChestChar: "✪ Gagner +80 Pièces & Voir une Pub",
+            btnAdChestCust: "🎁 Gagner +15 ❖ Émeraudes & +60 ✪ Pièces • Voir Pub",
             charTabAll: "🌟 Tous les Héros",
             charTabOwned: "✅ Débloqués",
             charTabLocked: "🔒 À Débloquer",
@@ -1228,7 +1228,7 @@
             adConsentTitle: "🔒 Préférences Publicitaires et Confidentialité (RGPD / UMP)",
             adConsentSub: "Gère la personnalisation des annonces Google AdMob et tes préférences de données.",
             adPersonalizedLabel: "🎯 Publicités Personnalisées",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Charte Publicitaire Respectueuse :</strong><br>• Aucune pub n'interrompt une partie en cours.<br>• Pubs de fin de niveau au maximum <strong>1 fois toutes les 3 victoires</strong>.<br>• Les vidéos bonus sont <strong>100% facultatives</strong>.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 Charte Publicitaire Respectueuse :</strong><br>• Aucune pub n'interrompt une partie en cours.<br>• Pubs de fin de niveau au maximum <strong>1 fois toutes les 2 victoires</strong>.<br>• Les vidéos bonus sont <strong>100% facultatives</strong>.",
             adGdprHtml: "<strong>🇪🇺 UE / EEE & Royaume-Uni (RGPD / UMP) :</strong> Tu peux rouvrir le formulaire officiel Google UMP à tout moment ci-dessous.",
             btnOpenUmpForm: "📋 Formulaire de Consentement Google UMP",
             btnSaveConsent: "ENREGISTRER ✓",
@@ -1246,14 +1246,14 @@
             btnSubmitDirect: "📨 Envoyer Directement au Développeur",
             btnCloseFeedback: "FERMER ✕",
             insuffEmeraldTitle: "ÉMERAUDES ANCIENNES (❖) INSUFFISANTES !",
-            insuffEmeraldDesc: "Il te manque <strong>{missing} ❖ Émeraudes</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+10 ❖ Émeraudes + 25 ✪ Pièces</strong> immédiatement !",
-            insuffEmeraldBtn: "❖ Recevoir +10 Émeraudes Gratuites & Voir Pub",
+            insuffEmeraldDesc: "Il te manque <strong>{missing} ❖ Émeraudes</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+15 ❖ Émeraudes + 25 ✪ Pièces</strong> immédiatement !",
+            insuffEmeraldBtn: "❖ Recevoir +15 Émeraudes Gratuites & Voir Pub",
             insuffCrystalTitle: "CRISTAUX BLEUS (◆) INSUFFISANTS !",
-            insuffCrystalDesc: "Il te manque <strong>{missing} ◆ Cristaux</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+80 ◆ Cristaux + 5 ❖ Émeraudes</strong> immédiatement !",
+            insuffCrystalDesc: "Il te manque <strong>{missing} ◆ Cristaux</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+50 ◆ Cristaux + 5 ❖ Émeraudes</strong> immédiatement !",
             insuffCrystalBtn: "◆ Recevoir +80 Cristaux Gratuits & Voir Pub",
             insuffGoldTitle: "PIÈCES D'OR (✪) INSUFFISANTES !",
-            insuffGoldDesc: "Il te manque <strong>{missing} ✪ Pièces</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+50 ✪ Pièces d'Or</strong> immédiatement !",
-            insuffGoldBtn: "✪ Recevoir +50 Pièces Gratuites & Voir Pub",
+            insuffGoldDesc: "Il te manque <strong>{missing} ✪ Pièces</strong> pour débloquer <strong>{item}</strong>.<br>Regarde une courte vidéo pour recevoir <strong>+80 ✪ Pièces d'Or</strong> immédiatement !",
+            insuffGoldBtn: "✪ Recevoir +80 Pièces Gratuites & Voir Pub",
             btnCancel: "Annuler",
             btnReviveAd: "❤️ Reprendre sur Place & Voir une Vidéo (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ Doubler les Gains du Niveau & Voir une Vidéo (2x ✪❖◆)",
@@ -1281,11 +1281,11 @@
             profileHeartsWord: "Cœurs",
             profileStageWord: "Niveau",
             adRewardEmeraldTitle: "🎁 Récompense Émeraudes & Pièces",
-            adRewardEmeraldDesc: "+10 ❖ Émeraudes Anciennes et +50 ✪ Pièces ajoutées !",
+            adRewardEmeraldDesc: "+15 ❖ Émeraudes Anciennes et +25 ✪ Pièces ajoutées !",
             adRewardCrystalTitle: "🎁 Récompense Cristaux Bleus",
-            adRewardCrystalDesc: "+80 ◆ Cristaux Bleus et +5 ❖ Émeraudes ajoutés !",
+            adRewardCrystalDesc: "+50 ◆ Cristaux Bleus et +5 ❖ Émeraudes ajoutés !",
             adRewardGoldTitle: "🎁 Récompense Pièces d'Or",
-            adRewardGoldDesc: "+50 ✪ Pièces d'Or ajoutées !",
+            adRewardGoldDesc: "+80 ✪ Pièces d'Or ajoutées !",
             adLoadingBtn: "⏳ Chargement de la pub...",
             adOpeningBtn: "📺 Ouverture de la pub...",
             adSkippedNotice: "ℹ️ Regardez la vidéo jusqu'au bout pour recevoir la récompense.",
@@ -1328,8 +1328,8 @@
                 "지역 10: 제국의 왕좌"
             ],
             charSub: "스테이지에서 모은 <strong>코인(✪)</strong>으로 역사와 사이버 의상을 해금하세요! 의상을 장착하면 캐릭터의 <strong>얼굴형, 수염, 자세</strong>도 함께 변합니다!",
-            btnAdChestChar: "✪ +50 코인 받기 & 광고 보기",
-            btnAdChestCust: "🎁 +10 ❖ 에메랄드 & +50 ✪ 코인 받기 • 광고 보기",
+            btnAdChestChar: "✪ +80 코인 받기 & 광고 보기",
+            btnAdChestCust: "🎁 +15 ❖ 에메랄드 & +60 ✪ 코인 받기 • 광고 보기",
             charTabAll: "🌟 전체 캐릭터",
             charTabOwned: "✅ 보유 중",
             charTabLocked: "🔒 해금 가능",
@@ -1444,7 +1444,7 @@
             adConsentTitle: "🔒 광고 및 개인정보 설정 (GDPR / UMP)",
             adConsentSub: "Google AdMob 맞춤형 광고 및 데이터 처리 설정을 관리합니다.",
             adPersonalizedLabel: "🎯 맞춤형 광고",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 사용자 친화적 광고 정책:</strong><br>• 게임 플레이 도중 강제 광고가 나오지 않습니다.<br>• 스테이지 종료 광고는 최대 <strong>3회 클리어당 1번</strong>만 표시됩니다.<br>• 보상형 비디오는 <strong>100% 선택 사항</strong>입니다.",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 사용자 친화적 광고 정책:</strong><br>• 게임 플레이 도중 강제 광고가 나오지 않습니다.<br>• 스테이지 종료 광고는 최대 <strong>2회 클리어당 1번</strong>만 표시됩니다.<br>• 보상형 비디오는 <strong>100% 선택 사항</strong>입니다.",
             adGdprHtml: "<strong>🇪🇺 EU / EEA & 영국 (GDPR / UMP):</strong> 아래 버튼으로 언제든 Google UMP 동의 양식을 확인할 수 있습니다.",
             btnOpenUmpForm: "📋 Google UMP 동의 양식 확인",
             btnSaveConsent: "설정 저장 ✓",
@@ -1462,13 +1462,13 @@
             btnSubmitDirect: "📨 개발자에게 직접 보고서 전송",
             btnCloseFeedback: "닫기 ✕",
             insuffEmeraldTitle: "고대 에메랄드(❖)가 부족합니다!",
-            insuffEmeraldDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ❖ 에메랄드</strong>가 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+10 ❖ 에메랄드 + 25 ✪ 코인</strong>을 받으세요!",
-            insuffEmeraldBtn: "❖ +10 에메랄드 선물 받기 & 광고 보기",
+            insuffEmeraldDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ❖ 에메랄드</strong>가 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+15 ❖ 에메랄드 + 25 ✪ 코인</strong>을 받으세요!",
+            insuffEmeraldBtn: "❖ +15 에메랄드 선물 받기 & 광고 보기",
             insuffCrystalTitle: "블루 크리스탈(◆)이 부족합니다!",
-            insuffCrystalDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ◆ 크리스탈</strong>이 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+80 ◆ 크리스탈 + 5 ❖ 에메랄드</strong>를 받으세요!",
+            insuffCrystalDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ◆ 크리스탈</strong>이 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+50 ◆ 크리스탈 + 5 ❖ 에메랄드</strong>를 받으세요!",
             insuffCrystalBtn: "◆ +80 크리스탈 선물 받기 & 광고 보기",
             insuffGoldTitle: "골드 코인(✪)이 부족합니다!",
-            insuffGoldDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ✪ 코인</strong>이 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+50 ✪ 골드 코인</strong>을 받으세요!",
+            insuffGoldDesc: "<strong>{item}</strong> 해금에 <strong>{missing} ✪ 코인</strong>이 더 필요합니다.<br>짧은 광고를 시청하고 즉시 <strong>+80 ✪ 골드 코인</strong>을 받으세요!",
             insuffGoldBtn: "✪ +50 코인 선물 받기 & 광고 보기",
             btnCancel: "취소",
             btnReviveAd: "❤️ 그 자리에서 부활 & 광고 보기 (+3 ♥ + 🛡)",
@@ -1497,11 +1497,11 @@
             profileHeartsWord: "생명",
             profileStageWord: "스테이지",
             adRewardEmeraldTitle: "🎁 에메랄드 & 코인 보상",
-            adRewardEmeraldDesc: "+10 ❖ 고대 에메랄드 및 +50 ✪ 코인이 지급되었습니다!",
+            adRewardEmeraldDesc: "+15 ❖ 고대 에메랄드 및 +25 ✪ 코인이 지급되었습니다!",
             adRewardCrystalTitle: "🎁 블루 크리스탈 보상",
-            adRewardCrystalDesc: "+80 ◆ 크리스탈 및 +5 ❖ 에메랄드가 지급되었습니다!",
+            adRewardCrystalDesc: "+50 ◆ 크리스탈 및 +5 ❖ 에메랄드가 지급되었습니다!",
             adRewardGoldTitle: "🎁 골드 코인 보상",
-            adRewardGoldDesc: "+50 ✪ 골드 코인이 지급되었습니다!",
+            adRewardGoldDesc: "+80 ✪ 골드 코인이 지급되었습니다!",
             adLoadingBtn: "⏳ 광고 불러오는 중...",
             adOpeningBtn: "📺 광고 시작 중...",
             adSkippedNotice: "ℹ️ 보상을 받으려면 동영상을 끝까지 시청해야 합니다.",
@@ -1544,8 +1544,8 @@
                 "区域 10: 帝国王座"
             ],
             charSub: "使用关卡中收集的<strong>金币 (✪)</strong>解锁历史与赛博服装！穿上服装后角色的<strong>脸型、胡须与姿态</strong>也会同步改变！",
-            btnAdChestChar: "✪ 领取+50金币并看广告",
-            btnAdChestCust: "🎁 领取+10 ❖翡翠和+50 ✪金币 • 看广告",
+            btnAdChestChar: "✪ 领取+80金币并看广告",
+            btnAdChestCust: "🎁 领取+15 ❖翡翠和+60 ✪金币 • 看广告",
             charTabAll: "🌟 全部角色",
             charTabOwned: "✅ 已拥有",
             charTabLocked: "🔒 可解锁",
@@ -1660,7 +1660,7 @@
             adConsentTitle: "🔒 广告与隐私偏好 (GDPR / UMP)",
             adConsentSub: "在此管理 Google AdMob 个性化广告和数据处理偏好。",
             adPersonalizedLabel: "🎯 个性化广告",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 友好广告规则：</strong><br>• 绝不在游戏进行中弹出强制广告。<br>• 关卡结算插屏广告最多每 <strong>通关3次出现1次</strong>。<br>• 激励视频广告 <strong>100% 自愿观看</strong>。",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 友好广告规则：</strong><br>• 绝不在游戏进行中弹出强制广告。<br>• 关卡结算插屏广告最多每 <strong>通关2次出现1次</strong>。<br>• 激励视频广告 <strong>100% 自愿观看</strong>。",
             adGdprHtml: "<strong>🇪🇺 欧盟 / 欧洲经济区及英国 (GDPR / UMP)：</strong> 您可以随时通过下方按钮重新打开 Google UMP 授权表单。",
             btnOpenUmpForm: "📋 查看 Google UMP 授权表单",
             btnSaveConsent: "保存偏好 ✓",
@@ -1678,14 +1678,14 @@
             btnSubmitDirect: "📨 直接发送给开发者",
             btnCloseFeedback: "关闭 ✕",
             insuffEmeraldTitle: "远古翡翠 (❖) 余额不足！",
-            insuffEmeraldDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ❖ 远古翡翠</strong>。<br>观看简短激励视频即可立即获得 <strong>+10 ❖ 翡翠 + 25 ✪ 金币</strong>！",
-            insuffEmeraldBtn: "❖ 免费领+10翡翠并看广告",
+            insuffEmeraldDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ❖ 远古翡翠</strong>。<br>观看简短激励视频即可立即获得 <strong>+15 ❖ 翡翠 + 25 ✪ 金币</strong>！",
+            insuffEmeraldBtn: "❖ 免费领+15翡翠并看广告",
             insuffCrystalTitle: "蓝色水晶 (◆) 余额不足！",
-            insuffCrystalDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ◆ 水晶</strong>。<br>观看简短激励视频即可立即获得 <strong>+80 ◆ 水晶 + 5 ❖ 翡翠</strong>！",
-            insuffCrystalBtn: "◆ 免费领+80水晶并看广告",
+            insuffCrystalDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ◆ 水晶</strong>。<br>观看简短激励视频即可立即获得 <strong>+50 ◆ 水晶 + 5 ❖ 翡翠</strong>！",
+            insuffCrystalBtn: "◆ 免费领+50水晶并看广告",
             insuffGoldTitle: "金币 (✪) 余额不足！",
-            insuffGoldDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ✪ 金币</strong>。<br>观看简短激励视频即可立即获得 <strong>+50 ✪ 金币</strong>！",
-            insuffGoldBtn: "✪ 免费领+50金币并看广告",
+            insuffGoldDesc: "解锁 <strong>{item}</strong> 还差 <strong>{missing} ✪ 金币</strong>。<br>观看简短激励视频即可立即获得 <strong>+80 ✪ 金币</strong>！",
+            insuffGoldBtn: "✪ 免费领+80金币并看广告",
             btnCancel: "取消",
             btnReviveAd: "❤️ 原地复活并看视频 (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ 关卡奖励翻倍并看视频 (2x ✪❖◆)",
@@ -1713,11 +1713,11 @@
             profileHeartsWord: "生命",
             profileStageWord: "关卡",
             adRewardEmeraldTitle: "🎁 绿宝石与金币奖励",
-            adRewardEmeraldDesc: "+10 ❖ 远古绿宝石和 +50 ✪ 金币已存入您的账户！",
+            adRewardEmeraldDesc: "+15 ❖ 远古绿宝石和 +25 ✪ 金币已存入您的账户！",
             adRewardCrystalTitle: "🎁 蓝水晶奖励",
-            adRewardCrystalDesc: "+80 ◆ 蓝水晶和 +5 ❖ 绿宝石已存入您的账户！",
+            adRewardCrystalDesc: "+50 ◆ 蓝水晶和 +5 ❖ 绿宝石已存入您的账户！",
             adRewardGoldTitle: "🎁 金币奖励",
-            adRewardGoldDesc: "+50 ✪ 金币已存入您的账户！",
+            adRewardGoldDesc: "+80 ✪ 金币已存入您的账户！",
             adLoadingBtn: "⏳ 广告加载中，请稍候...",
             adOpeningBtn: "📺 正在打开广告...",
             adSkippedNotice: "ℹ️ 请观看完整视频以获得奖励。",
@@ -1760,8 +1760,8 @@
                 "エリア10: 帝国の玉座"
             ],
             charSub: "ステージで集めた<strong>コイン(✪)</strong>で歴史＆サイバー衣装を解放！衣装を着せるとキャラクターの<strong>顔立ち・髭・ポーズ</strong>もリアルに変化します！",
-            btnAdChestChar: "✪ +50コイン獲得＆広告を見る",
-            btnAdChestCust: "🎁 +10 ❖エメラルド＆+50 ✪コイン獲得 • 広告を見る",
+            btnAdChestChar: "✪ +80コイン獲得＆広告を見る",
+            btnAdChestCust: "🎁 +15 ❖エメラルド＆+60 ✪コイン獲得 • 広告を見る",
             charTabAll: "🌟 全キャラ",
             charTabOwned: "✅ 所持済み",
             charTabLocked: "🔒 未解放",
@@ -1876,7 +1876,7 @@
             adConsentTitle: "🔒 広告とプライバシー設定 (GDPR / UMP)",
             adConsentSub: "Google AdMob パーソナライズド広告とデータ設定を管理します。",
             adPersonalizedLabel: "🎯 パーソナライズド広告",
-            adRulesHtml: "<strong style='color:#00f2fe;'>📺 プレイヤー重視の広告ルール：</strong><br>• プレイ中に強制広告で中断されることはありません。<br>• ステージ間広告は最大でも<strong>3ステージクリアごとに1回</strong>のみ。<br>• リワード動画は<strong>100%任意</strong>です。",
+            adRulesHtml: "<strong style='color:#00f2fe;'>📺 プレイヤー重視の広告ルール：</strong><br>• プレイ中に強制広告で中断されることはありません。<br>• ステージ間広告は最大でも<strong>2ステージクリアごとに1回</strong>のみ。<br>• リワード動画は<strong>100%任意</strong>です。",
             adGdprHtml: "<strong>🇪🇺 EU / EEA & 英国 (GDPR / UMP)：</strong> 下のボタンからいつでも Google UMP 同意フォームを確認・変更できます。",
             btnOpenUmpForm: "📋 Google UMP 同意フォームを確認",
             btnSaveConsent: "設定を保存 ✓",
@@ -1894,14 +1894,14 @@
             btnSubmitDirect: "📨 開発者へ直接レポートを送信",
             btnCloseFeedback: "閉じる ✕",
             insuffEmeraldTitle: "古代エメラルド (❖) が足りません！",
-            insuffEmeraldDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ❖ エメラルド</strong> 必要です。<br>短い動画を見ると即座に <strong>+10 ❖ エメラルド + 25 ✪ コイン</strong> を獲得できます！",
-            insuffEmeraldBtn: "❖ +10エメラルド獲得＆広告を見る",
+            insuffEmeraldDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ❖ エメラルド</strong> 必要です。<br>短い動画を見ると即座に <strong>+15 ❖ エメラルド + 25 ✪ コイン</strong> を獲得できます！",
+            insuffEmeraldBtn: "❖ +15エメラルド獲得＆広告を見る",
             insuffCrystalTitle: "ブルークリスタル (◆) が足りません！",
-            insuffCrystalDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ◆ クリスタル</strong> 必要です。<br>短い動画を見ると即座に <strong>+80 ◆ クリスタル + 5 ❖ エメラルド</strong> を獲得できます！",
+            insuffCrystalDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ◆ クリスタル</strong> 必要です。<br>短い動画を見ると即座に <strong>+50 ◆ クリスタル + 5 ❖ エメラルド</strong> を獲得できます！",
             insuffCrystalBtn: "◆ +80クリスタル獲得＆広告を見る",
             insuffGoldTitle: "ゴールドコイン (✪) が足りません！",
-            insuffGoldDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ✪ コイン</strong> 必要です。<br>短い動画を見ると即座に <strong>+50 ✪ ゴールドコイン</strong> を獲得できます！",
-            insuffGoldBtn: "✪ +50コイン獲得＆広告を見る",
+            insuffGoldDesc: "<strong>{item}</strong> の解放にあと <strong>{missing} ✪ コイン</strong> 必要です。<br>短い動画を見ると即座に <strong>+80 ✪ ゴールドコイン</strong> を獲得できます！",
+            insuffGoldBtn: "✪ +80コイン獲得＆広告を見る",
             btnCancel: "キャンセル",
             btnReviveAd: "❤️ その場から復活＆動画を見る (+3 ♥ + 🛡)",
             btnDoubleAd: "⭐ ステージ報酬を2倍＆動画を見る (2x ✪❖◆)",
@@ -1929,11 +1929,11 @@
             profileHeartsWord: "ライフ",
             profileStageWord: "ステージ",
             adRewardEmeraldTitle: "🎁 エメラルド＆コイン報酬",
-            adRewardEmeraldDesc: "+10 ❖ 古代エメラルドと +50 ✪ コインを獲得しました！",
+            adRewardEmeraldDesc: "+15 ❖ 古代エメラルドと +25 ✪ コインを獲得しました！",
             adRewardCrystalTitle: "🎁 ブルークリスタル報酬",
-            adRewardCrystalDesc: "+80 ◆ クリスタルと +5 ❖ エメラルドを獲得しました！",
+            adRewardCrystalDesc: "+50 ◆ クリスタルと +5 ❖ エメラルドを獲得しました！",
             adRewardGoldTitle: "🎁 ゴールドコイン報酬",
-            adRewardGoldDesc: "+50 ✪ ゴールドコインを獲得しました！",
+            adRewardGoldDesc: "+80 ✪ ゴールドコインを獲得しました！",
             adLoadingBtn: "⏳ 広告を読み込み中...",
             adOpeningBtn: "📺 広告を再生中...",
             adSkippedNotice: "ℹ️ 報酬を獲得するには、動画を最後まで視聴してください。",
@@ -2143,7 +2143,8 @@
             emeraldMagnet: { title: "Ancient Emerald & Crystal Magnet", perkDesc: "🧲 160px Treasure Magnet (Ignores Fake Traps)", vipMk2Desc: "🧲 260px Wide-Area Super Treasure Magnet", desc: "Automatically pulls nearby real Crystals, Coins, and Ancient Emeralds to you!" },
             tripleJump: { title: "Triple Jump Module", perkDesc: "🚀 Jump 3 Times in Mid-Air (Triple Jump)", vipMk2Desc: "🚀 Triple Jump + Bonus Wing Glide & +4% Lift", desc: "Unlocks the ability to jump 3 times in a row while airborne!" },
             vip_quantum_core: { title: "VIP Quantum Power Core", perkDesc: "👑 VIP Included (ON/OFF): +25% Score/Coin, +60px Magnet & +15 Frames Protection", desc: "Unlocked free with VIP Pass—toggle ON or OFF anytime: extra score, coin luck, magnet range, and armor protection!" },
-            vip_plasma_overdrive: { title: "VIP Plasma Overdrive", perkDesc: "⚡ VIP Included (ON/OFF): +10% Speed, +15% Air Control & -16% Fire Cooldown", desc: "Unlocked free with VIP Pass—toggle ON or OFF anytime: faster run speed, sharper air control, and rapid fireball!" }
+            vip_plasma_overdrive: { title: "VIP Plasma Overdrive", perkDesc: "⚡ VIP Included (ON/OFF): +10% Speed, +15% Air Control & -16% Fire Cooldown", desc: "Unlocked free with VIP Pass—toggle ON or OFF anytime: faster run speed, sharper air control, and rapid fireball!" },
+            vip_phoenix_core: { title: "VIP Phoenix Rebirth Core", perkDesc: "🐦‍🔥 VIP Included (ON/OFF): 1x Auto-Revive with Shield per Stage", desc: "Unlocked free with VIP Pass—activate anytime to revive once per stage from lethal hits with a protective shield!" }
         },
         ru: {
             heart1: { title: "Титановая Броня и +1 Жизнь", perkDesc: "❤️ +1 Макс. Жизнь и +20 кадров защиты", vipMk2Desc: "❤️ +1 Жизнь и +38 кадров защиты брони", desc: "Увеличивает здоровье на +1 сердце (♥) и продлевает неуязвимость!" },
@@ -2155,7 +2156,8 @@
             emeraldMagnet: { title: "Магнит Изумрудов и Кристаллов", perkDesc: "🧲 Магнит 160px для сокровищ (кроме ловушек)", vipMk2Desc: "🧲 Супер-магнит 260px широкого радиуса", desc: "Автоматически притягивает ближайшие кристаллы, монеты и изумруды!" },
             tripleJump: { title: "Модуль Тройного Прыжка", perkDesc: "🚀 3 прыжка подряд в воздухе", vipMk2Desc: "🚀 3 прыжка + планерное парение и +4% тяга", desc: "Позволяет прыгать 3 раза подряд в воздухе вместо двух!" },
             vip_quantum_core: { title: "VIP Квантовое Ядро Силы", perkDesc: "👑 В VIP (Вкл/Выкл): +25% Счёт/Монеты, +60px Магнит и +15 кадров защиты", desc: "Открывается бесплатно с VIP — включайте и отключайте когда угодно: больше очков, удача монет, магнит и броня!" },
-            vip_plasma_overdrive: { title: "VIP Плазменный Форсаж", perkDesc: "⚡ В VIP (Вкл/Выкл): +10% Скорость, +15% Контроль в воздухе и -16% Откат огня", desc: "Открывается бесплатно с VIP — включайте и отключайте когда угодно: ускорение бега, маневренность и быстрый огонь!" }
+            vip_plasma_overdrive: { title: "VIP Плазменный Форсаж", perkDesc: "⚡ В VIP (Вкл/Выкл): +10% Скорость, +15% Контроль в воздухе и -16% Откат огня", desc: "Открывается бесплатно с VIP — включайте и отключайте когда угодно: ускорение бега, маневренность и быстрый огонь!" },
+            vip_phoenix_core: { title: "VIP Ядро Возрождения Феникса", perkDesc: "🐦‍🔥 В VIP (Вкл/Выкл): 1x Авто-Возрождение со щитом за уровень", desc: "Открывается бесплатно с VIP — активируйте, чтобы 1 раз за уровень автоматически возродиться со щитом!" }
         },
         ko: {
             heart1: { title: "티타늄 아머 & 최대 체력 +1", perkDesc: "❤️ 최대 하트 +1 & 피격 무적 +20프레임", vipMk2Desc: "❤️ 최대 하트 +1 & 슈퍼 아머 무적 +38프레임", desc: "최대 체력을 1칸 늘리고 피격 후 보호 시간을 연장합니다!" },
@@ -2167,7 +2169,8 @@
             emeraldMagnet: { title: "고대 에메랄드·크리스탈 자석", perkDesc: "🧲 160px 보물 자석 (가짜 함정 제외)", vipMk2Desc: "🧲 260px 광역 슈퍼 보물 자석", desc: "주변의 진짜 크리스탈, 코인, 에메랄드를 자동으로 끌어당깁니다!" },
             tripleJump: { title: "트리플 점프 모듈", perkDesc: "🚀 공중에서 3회 연속 점프 가능", vipMk2Desc: "🚀 트리플 점프 + 날개 활공 & 점프력 +4%", desc: "공중에서 2회가 아닌 최대 3회까지 연속 점프합니다!" },
             vip_quantum_core: { title: "VIP 양자 파워 코어", perkDesc: "👑 VIP 포함 (켜기/끄기): 점수/코인 +25%, 자석 +60px & 무적 +15프레임", desc: "VIP 패스로 무료 해금 — 원할 때 언제든 켜고 끌 수 있습니다: 보너스 점수, 코인 행운, 자석 범위 및 보호!" },
-            vip_plasma_overdrive: { title: "VIP 플라즈마 오버드라이브", perkDesc: "⚡ VIP 포함 (켜기/끄기): 속도 +10%, 공중 제어 +15% & 화염 쿨다운 -16%", desc: "VIP 패스로 무료 해금 — 원할 때 언제든 켜고 끌 수 있습니다: 빠른 질주, 정밀한 공중 제어 & 연사 속도!" }
+            vip_plasma_overdrive: { title: "VIP 플라즈마 오버드라이브", perkDesc: "⚡ VIP 포함 (켜기/끄기): 속도 +10%, 공중 제어 +15% & 화염 쿨다운 -16%", desc: "VIP 패스로 무료 해금 — 원할 때 언제든 켜고 끌 수 있습니다: 빠른 질주, 정밀한 공중 제어 & 연사 속도!" },
+            vip_phoenix_core: { title: "VIP 불사조 부활 코어", perkDesc: "🐦‍🔥 VIP 포함 (켜기/끄기): 스테이지당 1회 보호막 자동 부활", desc: "VIP 패스로 무료 해금 — 활성화 시 스테이지마다 1회 치명타 시 보호막과 함께 자동 부활합니다!" }
         },
         ja: {
             heart1: { title: "チタンアーマー＆最大HP+1", perkDesc: "❤️ 最大ハート+1＆無敵+20フレーム", vipMk2Desc: "❤️ 最大ハート+1＆強化アーマー無敵+38フレーム", desc: "最大ライフを+1増やし、被弾後の無敵時間を延長します！" },
@@ -2179,7 +2182,8 @@
             emeraldMagnet: { title: "古代エメラルド＆クリスタル磁石", perkDesc: "🧲 160px 宝物マグネット（罠は吸い寄せない）", vipMk2Desc: "🧲 260px 広範囲スーパー宝物マグネット", desc: "近くの本物のクリスタル・コイン・エメラルドを自動回収します！" },
             tripleJump: { title: "トリプルジャンプモジュール", perkDesc: "🚀 空中で3回連続ジャンプ可能", vipMk2Desc: "🚀 3段ジャンプ＋滑空グライド＆上昇力+4%", desc: "空中で2回ではなく3回連続でジャンプできるようになります！" },
             vip_quantum_core: { title: "VIP クォンタムパワーコア", perkDesc: "👑 VIP特典 (ON/OFF): スコア/コイン+25%、磁石+60px＆無敵+15F", desc: "VIPパスで無料解放—いつでもオン/オフ切替可能：獲得倍率・幸運・磁石範囲＆防御がアップ！" },
-            vip_plasma_overdrive: { title: "VIP プラズマオーバードライブ", perkDesc: "⚡ VIP特典 (ON/OFF): 速度+10%、空中制御+15%＆炎クール-16%", desc: "VIPパスで無料解放—いつでもオン/オフ切替可能：走行速度・空中機動＆連射速度を強化！" }
+            vip_plasma_overdrive: { title: "VIP プラズマオーバードライブ", perkDesc: "⚡ VIP特典 (ON/OFF): 速度+10%、空中制御+15%＆炎クール-16%", desc: "VIPパスで無料解放—いつでもオン/オフ切替可能：走行速度・空中機動＆連射速度を強化！" },
+            vip_phoenix_core: { title: "VIP 不死鳥リバースコア", perkDesc: "🐦‍🔥 VIP特典 (ON/OFF): 1ステージ1回シールド付き自動復活", desc: "VIPパスで無料解放—ONにするとステージにつき1回、倒れてもシールド状態で自動復活します！" }
         },
         zh: {
             heart1: { title: "钛金装甲 & 额外 +1 生命值", perkDesc: "❤️ 生命上限 +1 心 & 受伤无敌 +20 帧", vipMk2Desc: "❤️ 生命上限 +1 心 & 护甲无敌延长至 +38 帧", desc: "永久增加 1 颗最大生命值 (♥) 并延长受伤后无敌保护！" },
@@ -2191,7 +2195,8 @@
             emeraldMagnet: { title: "远古翡翠 & 晶核磁铁", perkDesc: "🧲 160px 宝藏吸附（自动避开假翡翠陷阱）", vipMk2Desc: "🧲 260px 广域超级宝藏磁力场", desc: "自动将附近的真晶核、金币与远古翡翠吸引到身边！" },
             tripleJump: { title: "三段跳推进模块", perkDesc: "🚀 空中可连续跳跃 3 次", vipMk2Desc: "🚀 三段跳 + 滑翔之翼与 +4% 升力", desc: "突破二段跳极限，让你在危险深渊上完成惊险三段跳！" },
             vip_quantum_core: { title: "VIP 量子能量核心", perkDesc: "👑 VIP 包含 (开/关): 得分/金币 +25%、磁铁 +60px & 无敌 +15帧", desc: "拥有 VIP 通行证即可免费解锁，随时自主开关：提升得分倍率、金币运气、吸附范围与护甲保护！" },
-            vip_plasma_overdrive: { title: "VIP 等离子超频", perkDesc: "⚡ VIP 包含 (开/关): 移速 +10%、空中控制 +15% & 冷却 -16%", desc: "拥有 VIP 通行证即可免费解锁，随时自主开关：疾跑速度、空中微操与火球连发按需开启！" }
+            vip_plasma_overdrive: { title: "VIP 等离子超频", perkDesc: "⚡ VIP 包含 (开/关): 移速 +10%、空中控制 +15% & 冷却 -16%", desc: "拥有 VIP 通行证即可免费解锁，随时自主开关：疾跑速度、空中微操与火球连发按需开启！" },
+            vip_phoenix_core: { title: "VIP 凤凰涅槃核心", perkDesc: "🐦‍🔥 VIP 包含 (开/关): 每关 1 次带护盾自动复活", desc: "拥有 VIP 通行证即可免费解锁，开启后每关可触发 1 次带护盾的自动复活！" }
         },
         it: {
             heart1: { title: "Armatura al Titanio & +1 Cuore", perkDesc: "❤️ +1 Cuore Max & +20 Frame Scudo", vipMk2Desc: "❤️ +1 Cuore Max & +38 Frame Protezione Totale", desc: "Aumenta la salute massima di +1 cuore (♥) ed estende l'invulnerabilità!" },
@@ -2203,7 +2208,8 @@
             emeraldMagnet: { title: "Magnete Smeraldi & Cristalli", perkDesc: "🧲 Magnete Tesori 160px (Ignora Trappole)", vipMk2Desc: "🧲 Super Magnete Tesori ad Ampio Raggio 260px", desc: "Attira automaticamente cristalli, monete e smeraldi veri vicini!" },
             tripleJump: { title: "Modulo Triplo Salto", perkDesc: "🚀 Salta 3 Volte in Aria (Triplo Salto)", vipMk2Desc: "🚀 Triplo Salto + Planata Aerea & +4% Spinta", desc: "Sblocca la possibilità di effettuare 3 salti consecutivi in aria!" },
             vip_quantum_core: { title: "Nucleo Quantico VIP", perkDesc: "👑 Incluso VIP (ON/OFF): +25% Punti/Monete, Magnete +60px & +15 Frame Scudo", desc: "Sbloccato gratis con VIP Pass — attivalo o disattivalo quando vuoi: punteggio extra, fortuna monete, magnete e protezione!" },
-            vip_plasma_overdrive: { title: "Overdrive Plasma VIP", perkDesc: "⚡ Incluso VIP (ON/OFF): +10% Velocità, +15% Controllo Aereo & -16% Ricarica", desc: "Sbloccato gratis con VIP Pass — attivalo o disattivalo quando vuoi: corsa più veloce, controllo aereo e fuoco rapido!" }
+            vip_plasma_overdrive: { title: "Overdrive Plasma VIP", perkDesc: "⚡ Incluso VIP (ON/OFF): +10% Velocità, +15% Controllo Aereo & -16% Ricarica", desc: "Sbloccato gratis con VIP Pass — attivalo o disattivalo quando vuoi: corsa più veloce, controllo aereo e fuoco rapido!" },
+            vip_phoenix_core: { title: "Nucleo Fenice VIP", perkDesc: "🐦‍🔥 Incluso VIP (ON/OFF): 1x Rinascita Automatica con Scudo per Livello", desc: "Sbloccato gratis con VIP Pass — attivalo per rinascere automaticamente 1 volta per livello con scudo protettivo!" }
         },
         es: {
             heart1: { title: "Armadura Titanio y +1 Corazón", perkDesc: "❤️ +1 Corazón Máx y +20 Marcos Escudo", vipMk2Desc: "❤️ +1 Corazón Máx y +38 Marcos de Protección", desc: "¡Aumenta la salud máxima en +1 corazón (♥) y extiende la protección!" },
@@ -2215,7 +2221,8 @@
             emeraldMagnet: { title: "Imán de Esmeraldas y Cristales", perkDesc: "🧲 Imán de Tesoros 160px (Evita Trampas)", vipMk2Desc: "🧲 Súper Imán de Tesoros 260px Gran Alcance", desc: "¡Atrae automáticamente cristales, monedas y esmeraldas reales cercanos!" },
             tripleJump: { title: "Módulo Salto Triple", perkDesc: "🚀 Salta 3 Veces en el Aire (Triple Salto)", vipMk2Desc: "🚀 Triple Salto + Planeo Aéreo y +4% Impulso", desc: "¡Desbloquea la capacidad de realizar 3 saltos seguidos en el aire!" },
             vip_quantum_core: { title: "Núcleo Cuántico VIP", perkDesc: "👑 Incluido VIP (ON/OFF): +25% Puntos/Monedas, Imán +60px y +15 Marcos Escudo", desc: "Desbloqueado gratis con Pase VIP — actívalo o apágalo cuando quieras: más puntos, suerte en monedas, imán y protección!" },
-            vip_plasma_overdrive: { title: "Sobrecarga Plasma VIP", perkDesc: "⚡ Incluido VIP (ON/OFF): +10% Velocidad, +15% Control Aéreo y -16% Recarga", desc: "Desbloqueado gratis con Pase VIP — actívalo o apágalo cuando quieras: mayor velocidad, maniobra aérea y disparo rápido!" }
+            vip_plasma_overdrive: { title: "Sobrecarga Plasma VIP", perkDesc: "⚡ Incluido VIP (ON/OFF): +10% Velocidad, +15% Control Aéreo y -16% Recarga", desc: "Desbloqueado gratis con Pase VIP — actívalo o apágalo cuando quieras: mayor velocidad, maniobra aérea y disparo rápido!" },
+            vip_phoenix_core: { title: "Núcleo Fénix VIP", perkDesc: "🐦‍🔥 Incluido VIP (ON/OFF): 1x Revivir Automático con Escudo por Nivel", desc: "¡Desbloqueado gratis con Pase VIP — actívalo para renacer 1 vez por nivel con escudo protector!" }
         },
         fr: {
             heart1: { title: "Armure Titane & +1 Cœur Extra", perkDesc: "❤️ +1 Cœur Max & +20 Frames Invulnérabilité", vipMk2Desc: "❤️ +1 Cœur Max & +38 Frames Protection Totale", desc: "Augmente la santé maximale d'un cœur (♥) et prolonge l'immunité !" },
@@ -2227,7 +2234,8 @@
             emeraldMagnet: { title: "Aimant Émeraudes & Cristaux", perkDesc: "🧲 Aimant Trésor 160px (Ignore les Pièges)", vipMk2Desc: "🧲 Super Aimant Trésor Longue Portée 260px", desc: "Attire automatiquement cristaux, pièces d'or et vraies émeraudes !" },
             tripleJump: { title: "Module Triple Saut", perkDesc: "🚀 Sautez 3 Fois d'Affilée en Plein Vol", vipMk2Desc: "🚀 Triple Saut + Planage & +4% Impulsion", desc: "Débloquez le triple saut aérien pour franchir les pires précipices !" },
             vip_quantum_core: { title: "Cœur Quantique VIP", perkDesc: "👑 Inclus VIP (ON/OFF) : +25% Score/Pièces, Aimant +60px & +15 Frames", desc: "Débloqué gratuitement avec le Pass VIP — activez ou coupez à tout moment : score, chance, aimant et protection renforcée !" },
-            vip_plasma_overdrive: { title: "Surcharge Plasma VIP", perkDesc: "⚡ Inclus VIP (ON/OFF) : +10% Vitesse, +15% Contrôle Aérien & -16% Recharge", desc: "Débloqué gratuitement avec le Pass VIP — activez ou coupez à tout moment : course plus rapide, agilité aérienne et tir rapide !" }
+            vip_plasma_overdrive: { title: "Surcharge Plasma VIP", perkDesc: "⚡ Inclus VIP (ON/OFF) : +10% Vitesse, +15% Contrôle Aérien & -16% Recharge", desc: "Débloqué gratuitement avec le Pass VIP — activez ou coupez à tout moment : course plus rapide, agilité aérienne et tir rapide !" },
+            vip_phoenix_core: { title: "Cœur Phénix VIP", perkDesc: "🐦‍🔥 Inclus VIP (ON/OFF) : 1x Résurrection Auto avec Bouclier par Niveau", desc: "Débloqué gratuitement avec le Pass VIP — activez-le pour renaître automatiquement une fois par niveau avec un bouclier !" }
         }
     };
 
@@ -2357,7 +2365,30 @@
         act2ModalBannerTitle: { tr: "🌌 YENİ EVREN AKTİF! 50 BÖLÜMLÜK ÖTE EVREN AÇILDI", en: "🌌 NEW UNIVERSE ACTIVE! 50-STAGE BEYONDVERSE UNLOCKED", ko: "🌌 신규 우주 개방! 50스테이지 비욘드버스 활성화", ja: "🌌 新次元アクティブ！50ステージの新世界が解放", zh: "🌌 新宇宙已激活！50关超维宇宙现已开放", ru: "🌌 НОВАЯ ВСЕЛЕННАЯ АКТИВНА! ОТКРЫТО 50 УРОВНЕЙ", es: "🌌 ¡NUEVO UNIVERSO ACTIVO! 50 NIVELES DESBLOQUEADOS", fr: "🌌 NOUVEL UNIVERS ACTIF ! 50 NIVEAUX OUVERTS", it: "🌌 NUOVO UNIVERSO ATTIVO! 50 LIVELLI APERTI" },
         act2ModalBannerSub: { tr: "5 yeni dünya (101–150), gizli yadigar sandıkları ve ⚡ Faz Atılması seni bekliyor — hemen keşfet!", en: "5 new worlds (101–150), hidden Relic Chests & ⚡ Phase Dash await — jump in now!", ko: "5개 신규 월드(101–150), 비밀 유물 상자, ⚡ 페이즈 대시가 기다립니다!", ja: "5つの新ワールド(101〜150)、秘宝チェスト＆⚡フェーズダッシュが待っています！", zh: "5大全新世界（101–150）、遗迹宝箱与⚡相位冲刺等你探索！", ru: "5 новых миров (101–150), сундуки реликвий и ⚡ Фазовый рывок ждут вас!", es: "¡5 nuevos mundos (101–150), Cofres Reliquia y ⚡ Impulso de Fase te esperan!", fr: "5 nouveaux mondes (101–150), Coffres Reliques et ⚡ Dash de Phase vous attendent !", it: "5 nuovi mondi (101–150), Scrigni Reliquia e ⚡ Scatto Fasico ti aspettano!" },
         act2NextLevel101Btn: { tr: "🌌 ÖTE EVRENE DEVAM ET (BÖLÜM 101) ▶", en: "🌌 CONTINUE TO BEYONDVERSE (LEVEL 101) ▶", ko: "🌌 비욘드버스 계속하기 (101레벨) ▶", ja: "🌌 ビヨンドバースへ進む (レベル101) ▶", zh: "🌌 继续前往超维宇宙 (第101关) ▶", ru: "🌌 ПРОДОЛЖИТЬ В ЗАПРЕДЕЛЬЕ (УР. 101) ▶", es: "🌌 CONTINUAR AL MÁS ALLÁ (NIVEL 101) ▶", fr: "🌌 CONTINUER DANS L'AU-DELÀ (NIV. 101) ▶", it: "🌌 CONTINUA IN OLTREMONDO (LIV. 101) ▶" },
-        act2EnterToast: { tr: "🌌 ÖTE EVREN AKTİF! 50 Yeni Bölüm & ⚡ Faz Atılması Başladı!", en: "🌌 BEYONDVERSE ACTIVE! 50 New Stages & ⚡ Phase Dash Unleashed!", ko: "🌌 비욘드버스 가동! 50개 신규 스테이지 & ⚡ 페이즈 대시 시작!", ja: "🌌 ビヨンドバース始動！新50ステージ＆⚡フェーズダッシュ発動！", zh: "🌌 超维宇宙已开启！50个新关卡与⚡相位冲刺已激活！", ru: "🌌 ЗАПРЕДЕЛЬЕ АКТИВНО! 50 новых уровней и ⚡ Фазовый рывок!", es: "🌌 ¡MÁS ALLÁ ACTIVO! ¡50 Niveles y ⚡ Impulso de Fase Desatados!", fr: "🌌 AU-DELÀ ACTIF ! 50 Niveaux & ⚡ Dash de Phase Activés !", it: "🌌 OLTREMONDO ATTIVO! 50 Nuovi Livelli & ⚡ Scatto Fasico!" }
+        act2EnterToast: { tr: "🌌 ÖTE EVREN AKTİF! 50 Yeni Bölüm & ⚡ Faz Atılması Başladı!", en: "🌌 BEYONDVERSE ACTIVE! 50 New Stages & ⚡ Phase Dash Unleashed!", ko: "🌌 비욘드버스 가동! 50개 신규 스테이지 & ⚡ 페이즈 대시 시작!", ja: "🌌 ビヨンドバース始動！新50ステージ＆⚡フェーズダッシュ発動！", zh: "🌌 超维宇宙已开启！50个新关卡与⚡相位冲刺已激活！", ru: "🌌 ЗАПРЕДЕЛЬЕ АКТИВНО! 50 новых уровней и ⚡ Фазовый рывок!", es: "🌌 ¡MÁS ALLÁ ACTIVO! ¡50 Niveles y ⚡ Impulso de Fase Desatados!", fr: "🌌 AU-DELÀ ACTIF ! 50 Niveaux & ⚡ Dash de Phase Activés !", it: "🌌 OLTREMONDO ATTIVO! 50 Nuovi Livelli & ⚡ Scatto Fasico!" },
+        custUnequipBtn: { tr: "✕ Çıkar", en: "✕ Unequip", ko: "✕ 해제", ja: "✕ 外す", zh: "✕ 卸下", ru: "✕ Снять", es: "✕ Quitar", fr: "✕ Retirer", it: "✕ Rimuovi" },
+        custSlotEmpty: { tr: "Yok", en: "None", ko: "없음", ja: "なし", zh: "无", ru: "Нет", es: "Ninguno", fr: "Aucun", it: "Nessuno" },
+        charUnequipBtn: { tr: "✕ Karakteri Çıkar (Varsayılan)", en: "✕ Reset to Default Hero", ko: "✕ 기본 영웅으로 되돌리기", ja: "✕ デフォルトに戻す", zh: "✕ 恢复默认英雄", ru: "✕ Снять героя (Базовый)", es: "✕ Quitar Héroe (Base)", fr: "✕ Retirer Héros (Défaut)", it: "✕ Rimuovi Eroe (Base)" },
+        charDefaultActiveBtn: { tr: "✓ VARSAYILAN ŞÖVALYE", en: "✓ DEFAULT KNIGHT ACTIVE", ko: "✓ 기본 기사 활성화됨", ja: "✓ 基本ナイト有効", zh: "✓ 默认骑士已装备", ru: "✓ БАЗОВЫЙ РЫЦАРЬ", es: "✓ CABALLERO BASE ACTIVO", fr: "✓ CHEVALIER DE BASE", it: "✓ CAVALIERE BASE ATTIVO" },
+        worldLockedBadge: { tr: "🌍 Dünya {w}+", en: "🌍 World {w}+", ko: "🌍 월드 {w}+", ja: "🌍 ワールド{w}+", zh: "🌍 世界 {w}+", ru: "🌍 Мир {w}+", es: "🌍 Mundo {w}+", fr: "🌍 Monde {w}+", it: "🌍 Mondo {w}+" },
+        worldLockedBtn: { tr: "🔒 Dünya {w} Gerekli", en: "🔒 Requires World {w}", ko: "🔒 월드 {w} 필요", ja: "🔒 ワールド{w}が必要", zh: "🔒 需要解锁世界 {w}", ru: "🔒 Нужен Мир {w}", es: "🔒 Requiere Mundo {w}", fr: "🔒 Monde {w} Requis", it: "🔒 Richiede Mondo {w}" },
+        worldLockedToast: { tr: "🔒 Bunu açmak için Dünya {w}'e ulaşmalısın!", en: "🔒 Reach World {w} to unlock this item!", ko: "🔒 해금하려면 월드 {w}에 도달하세요!", ja: "🔒 ワールド{w}に到達すると購入できます！", zh: "🔒 抵达世界 {w} 即可解锁购买！", ru: "🔒 Достигните Мира {w}, чтобы открыть!", es: "🔒 ¡Llega al Mundo {w} para desbloquearlo!", fr: "🔒 Atteignez le Monde {w} pour débloquer !", it: "🔒 Raggiungi il Mondo {w} per sbloccarlo!" },
+        tournamentStripLabel: { tr: "🏆 TURNUVA ETABI {done}/{total}", en: "🏆 TOURNAMENT STAGE {done}/{total}", ko: "🏆 토너먼트 단계 {done}/{total}", ja: "🏆 トーナメント段階 {done}/{total}", zh: "🏆 锦标赛阶段 {done}/{total}", ru: "🏆 ЭТАП ТУРНИРА {done}/{total}", es: "🏆 ETAPA DEL TORNEO {done}/{total}", fr: "🏆 ÉTAPE DU TOURNOI {done}/{total}", it: "🏆 TAPPA TORNEO {done}/{total}" },
+        tournamentNextLabel: { tr: "🎯 Sonraki Hedef: Bölüm {lvl} — {reward}", en: "🎯 Next Reward: Level {lvl} — {reward}", ko: "🎯 다음 보상: 레벨 {lvl} — {reward}", ja: "🎯 次の報酬: レベル{lvl} — {reward}", zh: "🎯 下个奖励：第 {lvl} 关 — {reward}", ru: "🎯 Следующая награда: Уровень {lvl} — {reward}", es: "🎯 Siguiente Premio: Nivel {lvl} — {reward}", fr: "🎯 Prochaine Récompense : Niveau {lvl} — {reward}", it: "🎯 Prossimo Premio: Livello {lvl} — {reward}" },
+        tournamentAllDoneToast: { tr: "🏆 Tebrikler! 30 Etaplık Turnuvanın tamamını fethettin!", en: "🏆 Congrats! You conquered all 30 Tournament stages!", ko: "🏆 축하합니다! 30개 토너먼트 단계를 모두 정복했습니다!", ja: "🏆 おめでとう！全30トーナメント段階を制覇しました！", zh: "🏆 恭喜！你已征服全部 30 个锦标赛里程碑！", ru: "🏆 Поздравляем! Все 30 этапов турнира пройдены!", es: "🏆 ¡Felicidades! ¡Completaste las 30 etapas del torneo!", fr: "🏆 Félicitations ! Les 30 étapes du tournoi sont terminées !", it: "🏆 Congratulazioni! Hai completato tutte le 30 tappe!" },
+        tournamentModalBadge: { tr: "🏆 TURNUVA ETABI {stage}/{total}", en: "🏆 TOURNAMENT STAGE {stage}/{total}", ko: "🏆 토너먼트 {stage}/{total}단계", ja: "🏆 トーナメント {stage}/{total}", zh: "🏆 锦标赛第 {stage}/{total} 阶段", ru: "🏆 ЭТАП ТУРНИРА {stage}/{total}", es: "🏆 ETAPA {stage}/{total} DEL TORNEO", fr: "🏆 ÉTAPE DU TOURNOI {stage}/{total}", it: "🏆 TAPPA TORNEO {stage}/{total}" },
+        tournamentModalTitle: { tr: "Bölüm {lvl} Turnuva Ödülü Açıldı!", en: "Level {lvl} Tournament Reward Unlocked!", ko: "레벨 {lvl} 토너먼트 보상 획득!", ja: "レベル{lvl} トーナメント報酬解放！", zh: "第 {lvl} 关锦标赛奖励已解锁！", ru: "Награда турнира (уровень {lvl}) получена!", es: "¡Recompensa de Torneo (Nivel {lvl}) Desbloqueada!", fr: "Récompense du Tournoi (Niveau {lvl}) Débloquée !", it: "Premio Torneo Livello {lvl} Sbloccato!" },
+        tournamentModalSub: { tr: "Harika ilerleme! Turnuva ganimetlerin cüzdanına eklendi.", en: "Awesome progress! Your tournament rewards are now in your wallet.", ko: "멋진 진행입니다! 토너먼트 보상이 지갑에 지급되었습니다.", ja: "素晴らしい進行です！トーナメント報酬がウォレットに届きました。", zh: "干得漂亮！你的锦标赛战利品已放入钱包。", ru: "Отличный прогресс! Награды турнира зачислены.", es: "¡Gran progreso! Tus recompensas de torneo ya están en tu cuenta.", fr: "Super progression ! Vos récompenses ont été ajoutées.", it: "Ottimo progresso! I premi del torneo sono stati aggiunti." },
+        tournamentModalSubItem: { tr: "Harika ilerleme! \"{item}\" ve turnuva ganimetlerin hesabına tanımlandı. Hemen önizleyip kuşanabilirsin!", en: "Awesome progress! \"{item}\" and your tournament rewards are unlocked. Preview & equip right now!", ko: "멋진 진행입니다! \"{item}\" 및 토너먼트 보상이 해금되었습니다. 지금 바로 착용해 보세요!", ja: "素晴らしい！『{item}』とトーナメント報酬が解放されました。今すぐ試着できます！", zh: "太棒了！“{item}”与锦标赛战利品已解锁，立即前往试穿并激活！", ru: "Отлично! \"{item}\" и награды турнира открыты — можно сразу примерить!", es: "¡Genial! \"{item}\" y tus premios ya están listos. ¡Pruébalos ahora!", fr: "Super ! \"{item}\" et vos gains sont débloqués. Essayez-les dès maintenant !", it: "Fantastico! \"{item}\" e i premi sono sbloccati. Provali ed equipaggiali ora!" },
+        tournamentInspectBtn: { tr: "✨ Ödülü İncele & Aktif Et →", en: "✨ Inspect Reward & Activate →", ko: "✨ 보상 확인 및 장착하기 →", ja: "✨ 報酬を確認＆装備する →", zh: "✨ 查看奖励并立即激活 →", ru: "✨ Осмотреть и активировать →", es: "✨ Ver y Activar Premio →", fr: "✨ Voir & Activer la Récompense →", it: "✨ Ispeziona e Attiva Premio →" },
+        tournamentContinueBtn: { tr: "▶ Sonraki Bölüme Geç", en: "▶ Next Stage", ko: "▶ 다음 스테이지로", ja: "▶ 次のステージへ", zh: "▶ 继续下一关", ru: "▶ К следующему уровню", es: "▶ Siguiente Nivel", fr: "▶ Niveau Suivant", it: "▶ Prossimo Livello" },
+        btnMapVipChestReady: { tr: "🎁 VIP SANDIK AL", en: "🎁 CLAIM VIP CHEST", ko: "🎁 VIP 상자 받기", ja: "🎁 VIP宝箱を受取", zh: "🎁 领取 VIP 宝箱", ru: "🎁 VIP СУНДУК", es: "🎁 COFRE VIP", fr: "🎁 COFFRE VIP", it: "🎁 FORZIERE VIP" },
+        btnMapVipChestDone: { tr: "✓ VIP SANDIK", en: "✓ VIP CHEST", ko: "✓ VIP 상자 완료", ja: "✓ 受取済み", zh: "✓ 今日已领", ru: "✓ ПОЛУЧЕНО", es: "✓ RECOGIDO", fr: "✓ RÉCUPÉRÉ", it: "✓ RITIRATO" },
+        toastVipChestClaimed: { tr: "🎁 Günlük VIP Sandığı açıldı: +{coins} ✪ Coin, +{emeralds} ❖ Zümrüt & +{crystals} ◆ Kristal!", en: "🎁 Daily VIP Chest claimed: +{coins} ✪ Coins, +{emeralds} ❖ Emeralds & +{crystals} ◆ Crystals!", ko: "🎁 일일 VIP 상자 획득: +{coins} ✪ 코인, +{emeralds} ❖ 에메랄드 & +{crystals} ◆ 크리스탈!", ja: "🎁 デイリーVIP宝箱獲得: +{coins} ✪コイン、+{emeralds} ❖エメラルド＆+{crystals} ◆クリスタル！", zh: "🎁 每日 VIP 宝箱已开启：+{coins} ✪金币、+{emeralds} ❖翡翠与 +{crystals} ◆水晶！", ru: "🎁 VIP-сундук открыт: +{coins} ✪ монет, +{emeralds} ❖ изумрудов и +{crystals} ◆ кристаллов!", es: "🎁 Cofre VIP diario abierto: +{coins} ✪ Monedas, +{emeralds} ❖ Esmeraldas y +{crystals} ◆ Cristales!", fr: "🎁 Coffre VIP du jour ouvert : +{coins} ✪ Pièces, +{emeralds} ❖ Émeraudes & +{crystals} ◆ Cristaux !", it: "🎁 Forziere VIP aperto: +{coins} ✪ Monete, +{emeralds} ❖ Smeraldi & +{crystals} ◆ Cristalli!" },
+        toastVipChestAlready: { tr: "✅ Bugünkü VIP Hazine Sandığını zaten aldın! Yarın tekrar gel.", en: "✅ You already claimed today's VIP Chest! Come back tomorrow.", ko: "✅ 오늘의 VIP 보물 상자를 이미 받았습니다! 내일 다시 오세요.", ja: "✅ 本日のVIP宝箱は受取済みです。明日またお越しください！", zh: "✅ 今日 VIP 宝箱已领取，明天再来吧！", ru: "✅ Вы уже получили сегодняшний VIP-сундук! Возвращайтесь завтра.", es: "✅ ¡Ya recogiste tu Cofre VIP de hoy! Vuelve mañana.", fr: "✅ Coffre VIP déjà récupéré aujourd'hui ! Revenez demain.", it: "✅ Hai già ritirato il Forziere VIP di oggi! Torna domani." },
+        coachSuggestText: { tr: "💡 İpucu: Sahip olduğun \"{item}\" güçlendirmesi şu an kapalı! Açarak bu bölümü çok daha rahat geçebilirsin.", en: "💡 Tip: Your unlocked upgrade \"{item}\" is currently OFF! Activate it now to breeze through this stage.", ko: "💡 팁: 보유 중인 \"{item}\" 강화가 꺼져 있습니다! 지금 켜면 훨씬 수월하게 통과할 수 있습니다.", ja: "💡 ヒント: 所持中の強化「{item}」がOFFになっています！ONにするとクリアがぐっと楽になります。", zh: "💡 提示：你已拥有的强化「{item}」目前处于关闭状态！立即开启可轻松通关。", ru: "💡 Совет: У вас есть улучшение «{item}», но оно выключено! Включите его, чтобы легко пройти уровень.", es: "💡 Consejo: Tu mejora \"{item}\" está desactivada. ¡Actívala ahora para superar el nivel!", fr: "💡 Astuce : Votre amélioration « {item} » est désactivée ! Activez-la pour passer facilement.", it: "💡 Suggerimento: Il potenziamento \"{item}\" è disattivato! Attivalo ora per superare il livello." },
+        coachActivateBtn: { tr: "⚡ ŞİMDİ AKTİF ET", en: "⚡ ACTIVATE NOW", ko: "⚡ 지금 활성화", ja: "⚡ 今すぐONにする", zh: "⚡ 立即激活", ru: "⚡ ВКЛЮЧИТЬ СЕЙЧАС", es: "⚡ ACTIVAR AHORA", fr: "⚡ ACTIVER", it: "⚡ ATTIVA ORA" },
+        coachActivatedToast: { tr: "⚡ {item} aktif edildi!", en: "⚡ {item} activated!", ko: "⚡ {item} 활성화됨!", ja: "⚡ {item} が有効になりました！", zh: "⚡ {item} 已激活！", ru: "⚡ {item} активировано!", es: "⚡ ¡{item} activado!", fr: "⚡ {item} activé !", it: "⚡ {item} attivato!" }
     };
 
     window.getMarinextUiText = function (lang, key, vars) {
@@ -3085,99 +3116,99 @@
     const PERK_TEMPLATES = {
         en: {
             defaultGear: "⚡ Standard Cyber Gear",
-            helmet: "🛡️ Armor Protection: +{inv} Invuln Frames & +{spd}% Speed",
-            wings: "🪽 Mid-Air Glide & +{jmp}% Jump Power",
-            weapon: "⚔️ Attack Speed: -{cd}% Fire Cooldown & +{sc}% Score",
-            skinLegend: "❤️ Legendary Armor: +1 Max Heart (♥) & +{inv} Protection",
-            skinStd: "🛡️ Cyber Plating: +{inv} Protection & +{sc}% Score",
-            visor: "👁️ Targeting Visor: +{mag}px Magnet Range & +{coin}% Coin Chance",
+            helmet: "👑 Collection Prestige: +{sc}% Score & +{coin}% Coin Chance",
+            wings: "✨ Back Gear Prestige: +{sc}% Score & +{coin}% Coin Chance",
+            weapon: "✨ Back Gear Prestige: +{sc}% Score & +{coin}% Coin Chance",
+            skinLegend: "🛡️ Armor Collection: +{sc}% Score & +{coin}% Coin Chance",
+            skinStd: "🛡️ Armor Collection: +{sc}% Score & +{coin}% Coin Chance",
+            visor: "👁️ Treasure Scanner: +{mag}px Magnet Range & +{coin}% Coin Chance",
             auraNone: "⭕ Clean Look (No Extra Aura)",
             auraActive: "✨ Energy Aura: +{sc}% Score Multiplier & +{mag}px Magnet",
-            cape: "🧣 Aerodynamic Cape: +{air}% Air Control & +{jmp}% Jump"
+            cape: "🧣 Cape Prestige: +{sc}% Score & +{coin}% Coin Chance"
         },
         ru: {
             defaultGear: "⚡ Стандартное Кибер-Снаряжение",
-            helmet: "🛡️ Броня и Защита: +{inv} кадров защиты и +{spd}% к скорости",
-            wings: "🪽 Планирование в воздухе и +{jmp}% к высоте прыжка",
-            weapon: "⚔️ Скорость Атаки: -{cd}% к откату огня и +{sc}% к счёту",
-            skinLegend: "❤️ Легендарная Броня: +1 Макс. Жизнь (♥) и +{inv} к защите",
-            skinStd: "🛡️ Кибер-Покрытие: +{inv} к защите и +{sc}% к счёту",
-            visor: "👁️ Визор Наведения: +{mag}px радиус магнита и +{coin}% шанс монет",
+            helmet: "👑 Престиж коллекции: +{sc}% к Счёту и +{coin}% шанс Монет",
+            wings: "✨ Престиж спины: +{sc}% к Счёту и +{coin}% шанс Монет",
+            weapon: "✨ Престиж спины: +{sc}% к Счёту и +{coin}% шанс Монет",
+            skinLegend: "🛡️ Коллекция брони: +{sc}% к Счёту и +{coin}% шанс Монет",
+            skinStd: "🛡️ Коллекция брони: +{sc}% к Счёту и +{coin}% шанс Монет",
+            visor: "👁️ Сканер сокровищ: +{mag}px магнит и +{coin}% шанс Монет",
             auraNone: "⭕ Чистый Вид (Без дополнительной ауры)",
             auraActive: "✨ Энерго-Аура: +{sc}% множитель счёта и +{mag}px магнит",
-            cape: "🧣 Аэро-Плащ: +{air}% контроль в воздухе и +{jmp}% прыжок"
+            cape: "🧣 Престиж плаща: +{sc}% к Счёту и +{coin}% шанс Монет"
         },
         ko: {
             defaultGear: "⚡ 기본 사이버 장비",
-            helmet: "🛡️ 방어구 보호: 피격 무적 +{inv}프레임 & 속도 +{spd}%",
-            wings: "🪽 공중 활강 & 점프력 +{jmp}% 상승",
-            weapon: "⚔️ 공격 속도: 화염구 대기시간 -{cd}% & 점수 +{sc}%",
-            skinLegend: "❤️ 전설 갑옷: 최대 하트 +1 (♥) & +{inv}프레임 보호",
-            skinStd: "🛡️ 사이버 장갑: +{inv}프레임 보호 & 점수 +{sc}%",
-            visor: "👁️ 조준 바이저: 자석 범위 +{mag}px & 코인 확률 +{coin}%",
+            helmet: "👑 컬렉션 프레스티지: 점수 +{sc}% & 코인 확률 +{coin}%",
+            wings: "✨ 등 장비 프레스티지: 점수 +{sc}% & 코인 확률 +{coin}%",
+            weapon: "✨ 등 장비 프레스티지: 점수 +{sc}% & 코인 확률 +{coin}%",
+            skinLegend: "🛡️ 갑옷 컬렉션: 점수 +{sc}% & 코인 확률 +{coin}%",
+            skinStd: "🛡️ 갑옷 컬렉션: 점수 +{sc}% & 코인 확률 +{coin}%",
+            visor: "👁️ 보물 스캐너: 자석 범위 +{mag}px & 코인 확률 +{coin}%",
             auraNone: "⭕ 깔끔한 외형 (추가 오라 없음)",
             auraActive: "✨ 에너지 오라: 점수 배율 +{sc}% & 자석 범위 +{mag}px",
-            cape: "🧣 에어로 망토: 공중 제어 +{air}% & 점프 +{jmp}%"
+            cape: "🧣 망토 프레스티지: 점수 +{sc}% & 코인 확률 +{coin}%"
         },
         ja: {
             defaultGear: "⚡ 標準サイバー装備",
-            helmet: "🛡️ 装甲保護: 無敵+{inv}フレーム＆移動速度+{spd}%",
-            wings: "🪽 空中滑空＆ジャンプ力+{jmp}%アップ",
-            weapon: "⚔️ 攻撃速度: 火炎弾待機-{cd}%＆スコア+{sc}%",
-            skinLegend: "❤️ 伝説の鎧: 最大ハート+1 (♥)＆無敵+{inv}F",
-            skinStd: "🛡️ 電脳装甲板: +{inv}F防護＆スコア+{sc}%",
-            visor: "👁️ 照準バイザー: 磁石範囲+{mag}px＆コイン率+{coin}%",
+            helmet: "👑 コレクション栄誉: スコア+{sc}%＆コイン率+{coin}%",
+            wings: "✨ 背面装備ボーナス: スコア+{sc}%＆コイン率+{coin}%",
+            weapon: "✨ 背面装備ボーナス: スコア+{sc}%＆コイン率+{coin}%",
+            skinLegend: "🛡️ アーマー収集: スコア+{sc}%＆コイン率+{coin}%",
+            skinStd: "🛡️ アーマー収集: スコア+{sc}%＆コイン率+{coin}%",
+            visor: "👁️ トレジャースキャナー: 磁石+{mag}px＆コイン率+{coin}%",
             auraNone: "⭕ シンプル外観（追加オーラなし）",
             auraActive: "✨ エネルギーオーラ: スコア倍率+{sc}%＆磁石+{mag}px",
-            cape: "🧣 空力マント: 空中制御+{air}%＆ジャンプ+{jmp}%"
+            cape: "🧣 マント栄誉: スコア+{sc}%＆コイン率+{coin}%"
         },
         zh: {
             defaultGear: "⚡ 标准赛博装备",
-            helmet: "🛡️ 护甲保护: 无敌 +{inv} 帧 & 移速 +{spd}%",
-            wings: "🪽 空中滑翔 & 跳跃高度 +{jmp}%",
-            weapon: "⚔️ 攻击速度: 火球冷却 -{cd}% & 得分 +{sc}%",
-            skinLegend: "❤️ 传奇神甲: 最大生命 +1 (♥) & 无敌 +{inv} 帧",
-            skinStd: "🛡️ 赛博镀层: +{inv} 帧防护 & 得分 +{sc}%",
-            visor: "👁️ 瞄准面罩: 磁铁范围 +{mag}px & 金币概率 +{coin}%",
+            helmet: "👑 收藏声望: +{sc}% 得分 & +{coin}% 额外金币概率",
+            wings: "✨ 背饰声望: +{sc}% 得分 & +{coin}% 额外金币概率",
+            weapon: "✨ 背饰声望: +{sc}% 得分 & +{coin}% 额外金币概率",
+            skinLegend: "🛡️ 装甲收藏: +{sc}% 得分 & +{coin}% 额外金币概率",
+            skinStd: "🛡️ 装甲收藏: +{sc}% 得分 & +{coin}% 额外金币概率",
+            visor: "👁️ 宝藏扫描面罩: +{mag}px 吸附范围 & +{coin}% 金币概率",
             auraNone: "⭕ 纯净外观（无额外光环）",
             auraActive: "✨ 能量光环: 得分倍率 +{sc}% & 磁铁范围 +{mag}px",
-            cape: "🧣 气动披风: 空中操控 +{air}% & 跳跃 +{jmp}%"
+            cape: "🧣 披风声望: +{sc}% 得分 & +{coin}% 额外金币概率"
         },
         it: {
             defaultGear: "⚡ Equipaggiamento Cyber Standard",
-            helmet: "🛡️ Protezione Corazza: +{inv} Frame Invuln. & +{spd}% Velocità",
-            wings: "🪽 Planata in Volo & +{jmp}% Potenza di Salto",
-            weapon: "⚔️ Velocità Attacco: -{cd}% Ricarica Fuoco & +{sc}% Punti",
-            skinLegend: "❤️ Corazza Leggendaria: +1 Cuore Max (♥) & +{inv} Protezione",
-            skinStd: "🛡️ Rivestimento Cyber: +{inv} Protezione & +{sc}% Punti",
-            visor: "👁️ Visore di Puntamento: +{mag}px Magnete & +{coin}% Chance Monete",
+            helmet: "👑 Prestigio Collezione: +{sc}% Punti & +{coin}% Chance Monete",
+            wings: "✨ Prestigio Dorso: +{sc}% Punti & +{coin}% Chance Monete",
+            weapon: "✨ Prestigio Dorso: +{sc}% Punti & +{coin}% Chance Monete",
+            skinLegend: "🛡️ Collezione Corazza: +{sc}% Punti & +{coin}% Chance Monete",
+            skinStd: "🛡️ Collezione Corazza: +{sc}% Punti & +{coin}% Chance Monete",
+            visor: "👁️ Scanner Tesori: +{mag}px Magnete & +{coin}% Chance Monete",
             auraNone: "⭕ Aspetto Pulito (Nessuna Aura Extra)",
             auraActive: "✨ Aura Energetica: +{sc}% Moltiplicatore & +{mag}px Magnete",
-            cape: "🧣 Mantello Aerodinamico: +{air}% Controllo Aereo & +{jmp}% Salto"
+            cape: "🧣 Prestigio Mantello: +{sc}% Punti & +{coin}% Chance Monete"
         },
         es: {
             defaultGear: "⚡ Equipo Cíber Estándar",
-            helmet: "🛡️ Protección Blindada: +{inv} Marcos Inmunes y +{spd}% Velocidad",
-            wings: "🪽 Planeo Aéreo y +{jmp}% Potencia de Salto",
-            weapon: "⚔️ Velocidad Ataque: -{cd}% Recarga Fuego y +{sc}% Puntos",
-            skinLegend: "❤️ Armadura Legendaria: +1 Corazón Máx (♥) y +{inv} Protección",
-            skinStd: "🛡️ Blindaje Cíber: +{inv} Protección y +{sc}% Puntos",
-            visor: "👁️ Visor de Puntería: +{mag}px Imán y +{coin}% Suerte Monedas",
+            helmet: "👑 Prestigio de Colección: +{sc}% Puntos y +{coin}% Suerte Monedas",
+            wings: "✨ Prestigio Dorsal: +{sc}% Puntos y +{coin}% Suerte Monedas",
+            weapon: "✨ Prestigio Dorsal: +{sc}% Puntos y +{coin}% Suerte Monedas",
+            skinLegend: "🛡️ Colección Blindada: +{sc}% Puntos y +{coin}% Suerte Monedas",
+            skinStd: "🛡️ Colección Blindada: +{sc}% Puntos y +{coin}% Suerte Monedas",
+            visor: "👁️ Escáner de Tesoros: +{mag}px Imán y +{coin}% Suerte Monedas",
             auraNone: "⭕ Aspecto Limpio (Sin Aura Extra)",
             auraActive: "✨ Aura de Energía: +{sc}% Puntuación y +{mag}px Imán",
-            cape: "🧣 Capa Aerodinámica: +{air}% Control Aéreo y +{jmp}% Salto"
+            cape: "🧣 Prestigio de Capa: +{sc}% Puntos y +{coin}% Suerte Monedas"
         },
         fr: {
             defaultGear: "⚡ Équipement Cyber Standard",
-            helmet: "🛡️ Protection Blindée : +{inv} Frames & +{spd}% Vitesse",
-            wings: "🪽 Vol Plané & +{jmp}% Puissance de Saut",
-            weapon: "⚔️ Vitesse d'Attaque : -{cd}% Recharge Feu & +{sc}% Score",
-            skinLegend: "❤️ Armure Légendaire : +1 Cœur Max (♥) & +{inv} Protection",
-            skinStd: "🛡️ Blindage Cyber : +{inv} Protection & +{sc}% Score",
-            visor: "👁️ Visière de Ciblage : +{mag}px Aimant & +{coin}% Chance Pièces",
+            helmet: "👑 Prestige Collection : +{sc}% Score & +{coin}% Chance Pièces",
+            wings: "✨ Prestige Dorsal : +{sc}% Score & +{coin}% Chance Pièces",
+            weapon: "✨ Prestige Dorsal : +{sc}% Score & +{coin}% Chance Pièces",
+            skinLegend: "🛡️ Collection Armure : +{sc}% Score & +{coin}% Chance Pièces",
+            skinStd: "🛡️ Collection Armure : +{sc}% Score & +{coin}% Chance Pièces",
+            visor: "👁️ Scanner de Trésors : +{mag}px Aimant & +{coin}% Chance Pièces",
             auraNone: "⭕ Look Épuré (Aucune Aura)",
             auraActive: "✨ Aura d'Énergie : +{sc}% Score & +{mag}px Aimant",
-            cape: "🧣 Cape Aérodynamique : +{air}% Contrôle Aérien & +{jmp}% Saut"
+            cape: "🧣 Prestige Cape : +{sc}% Score & +{coin}% Chance Pièces"
         }
     };
 
@@ -3185,40 +3216,25 @@
         if (!perkObj || lang === "tr") return perkObj ? perkObj.desc : "";
         const pt = PERK_TEMPLATES[lang] || PERK_TEMPLATES.en;
         if (!item) return pt.defaultGear;
-        const tier = item.vipOnly ? 6 : Math.max(1, Number(item.cost) || 1);
+        const tier = item.vipOnly ? 6 : Math.max(1, Math.min(6, Math.round((Number(item.cost) || 10) / 25)));
         if (item.category === "helmet") {
-            const inv = 6 + tier * 3;
-            const spd = Math.round((0.08 + tier * 0.03) * 18);
-            return formatTemplate(pt.helmet, { inv, spd });
+            return formatTemplate(pt.helmet, { sc: Math.round(tier * 2.5), coin: Math.round(tier * 2) });
         }
         if (item.category === "backGear") {
-            const isWingOrJet = ["jetpack", "wings", "dragon_wings", "angel_wings", "vip_phoenix_wings"].includes(item.value);
-            if (isWingOrJet) {
-                return formatTemplate(pt.wings, { jmp: 4 + tier });
-            }
-            const cdRed = Math.min(6, 1 + Math.floor(tier * 0.8));
-            return formatTemplate(pt.weapon, { cd: cdRed * 4, sc: tier * 5 });
+            return formatTemplate(pt.weapon, { sc: Math.round(tier * 3), coin: Math.round(tier * 2.5) });
         }
         if (item.category === "skin") {
-            const extraHp = tier >= 5 ? 1 : 0;
-            const inv = 8 + tier * 3;
-            return extraHp > 0
-                ? formatTemplate(pt.skinLegend, { inv })
-                : formatTemplate(pt.skinStd, { inv, sc: tier * 4 });
+            return formatTemplate(pt.skinStd, { sc: Math.round(tier * 2.5), coin: Math.round(tier * 2) });
         }
         if (item.category === "visor") {
-            const mag = 20 + tier * 12;
-            return formatTemplate(pt.visor, { mag, coin: tier * 6 });
+            return formatTemplate(pt.visor, { mag: 12 + tier * 8, coin: Math.round(tier * 2.5) });
         }
         if (item.category === "aura") {
-            if (item.cost === 0 && !item.vipOnly) return pt.auraNone;
-            const sc = Math.round(tier * 6);
-            return formatTemplate(pt.auraActive, { sc, mag: tier * 12 });
+            if (item.value === "none") return pt.auraNone;
+            return formatTemplate(pt.auraActive, { sc: Math.round(tier * 3.5), mag: tier * 7 });
         }
         if (item.category === "cape") {
-            const air = Math.round((0.12 + tier * 0.04) * 100);
-            const jmp = Math.round((0.02 + tier * 0.008) * 100);
-            return formatTemplate(pt.cape, { air, jmp });
+            return formatTemplate(pt.cape, { sc: Math.round(tier * 2.5), coin: Math.round(tier * 3) });
         }
         return perkObj.desc;
     };
@@ -6287,15 +6303,15 @@ window.MARINEXT_TUTORIAL_DATA = {
             ja: "確認して閉じる ✓"
         },
         "AD_RULES_BOX_HTML": {
-            tr: `<strong style="color:#00f2fe;">📺 Akıllı &amp; Kullanıcı Dostu Reklam Kuralımız:</strong><br>• Oyun sırasında asla tam ekran zorunlu reklam çıkmaz.<br>• Bölüm sonu geçiş reklamları en fazla <strong>3 bölüm zaferinde 1 kez</strong> (en az 3 dakika arayla) gösterilir.<br>• Ödüllü videolar (Canlanma, 2x Ödül, Hazine Sandığı) tamamen <strong>isteğe bağlıdır</strong>.`,
-            en: `<strong style="color:#00f2fe;">📺 Smart &amp; Player-Friendly Ad Policy:</strong><br>• Never interrupts active gameplay with forced fullscreen ads.<br>• End-of-stage interstitials appear at most <strong>once every 3 victories</strong>.<br>• Rewarded videos (Revive, 2x Bonus, Treasure Chest) are <strong>100% optional</strong>.`,
-            ru: `<strong style="color:#00f2fe;">📺 Умная политика рекламы:</strong><br>• Никакой принудительной рекламы во время игры.<br>• Межстраничная реклама — не чаще <strong>1 раза за 3 победы</strong>.<br>• Видео с наградой (Возрождение, 2x Бонус, Сундук) — <strong>полностью по желанию</strong>.`,
-            it: `<strong style="color:#00f2fe;">📺 Regola annunci amichevole:</strong><br>• Nessun annuncio forzato durante il gioco.<br>• Annunci di fine livello al massimo <strong>1 volta ogni 3 vittorie</strong>.<br>• I video con premio (Rinasci, Bonus 2x, Baule) sono <strong>100% facoltativi</strong>.`,
-            es: `<strong style="color:#00f2fe;">📺 Política de anuncios amigable:</strong><br>• Nunca hay anuncios forzados durante la partida.<br>• Anuncios entre niveles máximo <strong>1 vez cada 3 victorias</strong>.<br>• Los videos con recompensa (Revivir, Bono 2x, Cofre) son <strong>100% opcionales</strong>.`,
-            fr: `<strong style="color:#00f2fe;">📺 Règle publicitaire respectueuse :</strong><br>• Aucune publicité forcée pendant la partie.<br>• Publicités de fin de niveau au maximum <strong>1 fois toutes les 3 victoires</strong>.<br>• Les vidéos récompensées (Revivre, Bonus 2x, Coffre) sont <strong>100% facultatives</strong>.`,
-            ko: `<strong style="color:#00f2fe;">📺 스마트 &amp; 사용자 친화적 광고 정책:</strong><br>• 게임 플레이 도중 강제 전면 광고가 절대 나오지 않습니다.<br>• 스테이지 완료 광고는 최대 <strong>3회 승리당 1회</strong>만 표시됩니다.<br>• 보상형 비디오(부활, 2배 보상, 보물 상자)는 <strong>100% 선택 사항</strong>입니다.`,
-            zh: `<strong style="color:#00f2fe;">📺 智能友好的广告规则：</strong><br>• 游戏进行中绝不弹出强制全屏广告。<br>• 过关插屏广告最多每 <strong>3 次胜利显示 1 次</strong>。<br>• 激励视频（复活、双倍奖励、宝箱）完全<strong>自愿观看</strong>。`,
-            ja: `<strong style="color:#00f2fe;">📺 プレイヤーに優しい広告ポリシー：</strong><br>• プレイ中に強制的な全画面広告は一切表示されません。<br>• ステージクリア後の広告は最大<strong>3回勝利につき1回</strong>のみです。<br>• リワード動画（復活・2倍ボーナス・宝箱）は<strong>100%任意</strong>です。`
+            tr: `<strong style="color:#00f2fe;">📺 Akıllı &amp; Kullanıcı Dostu Reklam Kuralımız:</strong><br>• Oyun sırasında asla tam ekran zorunlu reklam çıkmaz.<br>• Bölüm sonu geçiş reklamları en fazla <strong>2 bölüm zaferinde 1 kez</strong> (en az 2.5 dakika arayla) gösterilir.<br>• Ödüllü videolar (Canlanma, 2x Ödül, Hazine Sandığı) tamamen <strong>isteğe bağlıdır</strong>.`,
+            en: `<strong style="color:#00f2fe;">📺 Smart &amp; Player-Friendly Ad Policy:</strong><br>• Never interrupts active gameplay with forced fullscreen ads.<br>• End-of-stage interstitials appear at most <strong>once every 2 victories</strong>.<br>• Rewarded videos (Revive, 2x Bonus, Treasure Chest) are <strong>100% optional</strong>.`,
+            ru: `<strong style="color:#00f2fe;">📺 Умная политика рекламы:</strong><br>• Никакой принудительной рекламы во время игры.<br>• Межстраничная реклама — не чаще <strong>1 раза за 2 победы</strong>.<br>• Видео с наградой (Возрождение, 2x Бонус, Сундук) — <strong>полностью по желанию</strong>.`,
+            it: `<strong style="color:#00f2fe;">📺 Regola annunci amichevole:</strong><br>• Nessun annuncio forzato durante il gioco.<br>• Annunci di fine livello al massimo <strong>1 volta ogni 2 vittorie</strong>.<br>• I video con premio (Rinasci, Bonus 2x, Baule) sono <strong>100% facoltativi</strong>.`,
+            es: `<strong style="color:#00f2fe;">📺 Política de anuncios amigable:</strong><br>• Nunca hay anuncios forzados durante la partida.<br>• Anuncios entre niveles máximo <strong>1 vez cada 2 victorias</strong>.<br>• Los videos con recompensa (Revivir, Bono 2x, Cofre) son <strong>100% opcionales</strong>.`,
+            fr: `<strong style="color:#00f2fe;">📺 Règle publicitaire respectueuse :</strong><br>• Aucune publicité forcée pendant la partie.<br>• Publicités de fin de niveau au maximum <strong>1 fois toutes les 2 victoires</strong>.<br>• Les vidéos récompensées (Revivre, Bonus 2x, Coffre) sont <strong>100% facultatives</strong>.`,
+            ko: `<strong style="color:#00f2fe;">📺 스마트 &amp; 사용자 친화적 광고 정책:</strong><br>• 게임 플레이 도중 강제 전면 광고가 절대 나오지 않습니다.<br>• 스테이지 완료 광고는 최대 <strong>2회 승리당 1회</strong>만 표시됩니다.<br>• 보상형 비디오(부활, 2배 보상, 보물 상자)는 <strong>100% 선택 사항</strong>입니다.`,
+            zh: `<strong style="color:#00f2fe;">📺 智能友好的广告规则：</strong><br>• 游戏进行中绝不弹出强制全屏广告。<br>• 过关插屏广告最多每 <strong>2 次胜利显示 1 次</strong>。<br>• 激励视频（复活、双倍奖励、宝箱）完全<strong>自愿观看</strong>。`,
+            ja: `<strong style="color:#00f2fe;">📺 プレイヤーに優しい広告ポリシー：</strong><br>• プレイ中に強制的な全画面広告は一切表示されません。<br>• ステージクリア後の広告は最大<strong>2回勝利につき1回</strong>のみです。<br>• リワード動画（復活・2倍ボーナス・宝箱）は<strong>100%任意</strong>です。`
         },
         "GDPR_UMP_BOX_HTML": {
             tr: `<strong>🇪🇺 AB / AEA &amp; Birleşik Krallık (GDPR / Google UMP):</strong> Avrupa Ekonomik Alanı'nda bulunuyorsanız Google Resmi UMP İzin Formunu aşağıdaki butonla istediğiniz zaman yeniden açıp güncelleyebilirsiniz.`,
@@ -6468,15 +6484,15 @@ window.MARINEXT_TUTORIAL_DATA = {
             zh: "短暂过关休息",
             ja: "ショートブレイク"
         },
-        "Kullanıcı dostu mod: Sadece 3 bölüm kazanıldığında 1 kez gösterilir!": {
-            en: "Player-friendly mode: Shown at most once every 3 stage victories!",
-            ru: "Дружелюбный режим: показывается не чаще 1 раза за 3 победы!",
-            it: "Modalità amichevole: mostrato al massimo 1 volta ogni 3 vittorie!",
-            es: "¡Modo amigable: se muestra máximo 1 vez cada 3 victorias!",
-            fr: "Mode respectueux : affiché au maximum 1 fois toutes les 3 victoires !",
-            ko: "사용자 친화 모드: 3개 스테이지 승리마다 최대 1회만 표시됩니다!",
-            zh: "友好模式：每取得 3 次胜利最多仅显示 1 次！",
-            ja: "フレンドリーモード：3ステージ勝利ごとに最大1回のみ表示されます！"
+        "Kullanıcı dostu mod: Sadece 2 bölüm kazanıldığında 1 kez gösterilir!": {
+            en: "Player-friendly mode: Shown at most once every 2 stage victories!",
+            ru: "Дружелюбный режим: показывается не чаще 1 раза за 2 победы!",
+            it: "Modalità amichevole: mostrato al massimo 1 volta ogni 2 vittorie!",
+            es: "¡Modo amigable: se muestra máximo 1 vez cada 2 victorias!",
+            fr: "Mode respectueux : affiché au maximum 1 fois toutes les 2 victoires !",
+            ko: "사용자 친화 모드: 2개 스테이지 승리마다 최대 1회만 표시됩니다!",
+            zh: "友好模式：每取得 2 次胜利最多仅显示 1 次！",
+            ja: "フレンドリーモード：2ステージ勝利ごとに最大1回のみ表示されます！"
         },
 
         // 6. UNDERGROUND SUB-PLATFORM CHAMBERS & MOVING ELEVATOR CABINS (Hareketli Asansör Kabini & Alt Platform Görev Sahneleri)
@@ -7285,123 +7301,123 @@ window.MARINEXT_QUALITY_I18N = {
     }
 };
 
-// Full 9-Language "What's New in v1.7.5" (Sürüm Yenilikleri) Catalog
+// Full 9-Language "What's New in v1.8.0" (Sürüm Yenilikleri) Catalog
 window.MARINEXT_WHATS_NEW_DATA = {
     "tr": {
-        "title": "🚀 v1.7.5 — Oyuncu Odaklı Canlanma Butonları & %100 Dil Bütünlüğü",
-        "subtitle": "Canlanma ve tüm ödül butonları artık önce kazanacağınız ödülü anlatır; 9 dilde harita rozetinden Öte Evren'e kadar her detay %100 kendi dilinizde!",
+        "title": "🚀 v1.8.0 — 30 Etaplık Turnuva, Tam Kontrollü VIP & Atölye Yenilemesi",
+        "subtitle": "Her 5 bölümde dev turnuva ödülleri, ekipman çıkarma özgürlüğü, canlı güçlendirme önizlemesi ve akıllı bölüm sonu koçu şimdi oyunda!",
         "btnOk": "🚀 HARİKA, OYNAMAYA BAŞLA!",
         "btnWeb": "🌐 Tüm Sürüm Notlarını & Geçmişi İncele ↗",
         "items": [
-            { "icon": "❤️", "title": "Önce Kazanç Gösteren Net Canlanma & Ödül Butonları", "desc": "Bölüm içinde kaldığınız yerden 3 Can + Kalkan ile devam etme ve 2x zafer ödülü butonları artık önce ne kazanacağınızı açıkça belirtir." },
-            { "icon": "🌍", "title": "9 Dilde %100 Kusursuz Aktif Dil Bütünlüğü", "desc": "Harita rozeti, Öte Evren senaryo kartları, canlanma bildirimleri, ipuçları ve TV kumanda klavyesi tüm 9 dilde eksiksiz yerelleştirildi." },
-            { "icon": "👑", "title": "İsteğe Bağlı VIP Güç Modülleri & MK-II Kontrolü", "desc": "VIP Pass ile gelen Kuantum Çekirdek, Plazma Aşırı Yükleme ve MK-II hız/zırh bonuslarını yalnızca istediğinizde mağazadan açabilirsiniz." },
-            { "icon": "📞", "title": "Telefon Kumandası Çağrı Koruması & Oto-Bağlantı", "desc": "TV'de oynarken gelen arama oyunu otomatik bekletir ve görüşme bitince aynı kodla kaldığınız yerden devam etmenizi sağlar." },
-            { "icon": "⚡", "title": "120 FPS Akıcı Oynanış & Bulut Profil Kaydı", "desc": "Tüm yükseltme tercihleriniz, kontrolleriniz ve oyun ilerlemeniz profilinize güvenle kaydedilir." }
+            { "icon": "🏆", "title": "30 Etaplık Turnuva & İlerleme Ödülleri (Bölüm 5–150)", "desc": "Her 5. ve 10. bölümde özel kahramanlar, efsanevi ekipmanlar, Coin, Zümrüt ve Kristal ödülleri kazanıp tek dokunuşla önizleyebilirsin." },
+            { "icon": "🎭", "title": "Ekipman Çıkarma & Kusursuz Canlı Önizleme", "desc": "Artık dilediğin kask, silah, vizör, pelerin, aura ve kahramanı ✕ Çıkar ile çıkarabilir; güçlendirme efektlerini önizlemede canlı görebilirsin." },
+            { "icon": "👑", "title": "100% İsteğe Bağlı VIP & Günlük VIP Hazine Sandığı", "desc": "Anka Yeniden Doğuş Çekirdeği dahil 3 VIP modülü de mağazadan aç/kapat; günlük VIP sandığını dilediğinde haritadan kendin aç!" },
+            { "icon": "🗺️", "title": "15 Dünyalık Dengeli Ekonomi & İlerleme Kilitleri", "desc": "Mağaza eşyaları artık Dünya 1–15 ilerlemene paralel açılır; kazandığın ödül ve sandıklar her dünyada çok daha değerli." },
+            { "icon": "💡", "title": "Testere Dişi Tempo & Akıllı Yetenek Koçu", "desc": "Bölüm temposu 15 dünyaya göre dengelendi; zorlandığın bölümlerde açık ama kapalı duran güçlendirmelerini tek tuşla aktif edebilirsin." }
         ]
     },
     "en": {
-        "title": "🚀 v1.7.5 — Benefit-First Revive Buttons & 100% Language Polish",
-        "subtitle": "Revive and all reward buttons now lead with what you get first, while every badge, Beyondverse scenario card, tooltip, and TV keyboard label shines in your active language!",
+        "title": "🚀 v1.8.0 — 30-Stage Tournament, Full VIP Control & Studio Polish",
+        "subtitle": "Earn epic rewards every 5 stages, unequip any item freely, preview upgrade FX live on your hero, and master a balanced 15-world economy!",
         "btnOk": "🚀 AWESOME, LET'S PLAY!",
         "btnWeb": "🌐 View Full Release Notes & Changelog ↗",
         "items": [
-            { "icon": "❤️", "title": "Benefit-First Revive & Reward Button Clarity", "desc": "Continue right where you died with 3 Hearts + Shield or double level rewards—buttons now highlight your reward before the ad condition." },
-            { "icon": "🌍", "title": "100% Consistent Experience Across All 9 Languages", "desc": "Campaign map badge, Beyondverse world descriptions, revive banners, hover tooltips, and phone-to-TV labels are completely localized in all 9 languages." },
-            { "icon": "👑", "title": "Opt-In VIP Power Modules & Toggleable MK-II Boosts", "desc": "VIP Power Modules and Lv.2 MK-II upgrades never alter your familiar hero feel automatically—turn them ON or OFF anytime in the Shop." },
-            { "icon": "📞", "title": "Call-Safe TV Companion Auto-Pause & Reconnect", "desc": "Incoming phone calls pause your TV stage safely and keep your 4-digit pairing PIN ready for seamless instant reconnection." },
-            { "icon": "⚡", "title": "Silky 120 FPS Action & Cloud Profile Sync", "desc": "All your customization, upgrade toggles, and stage records stay safely synced with your profile." }
+            { "icon": "🏆", "title": "30-Stage Tournament Milestone Rewards (Levels 5–150)", "desc": "Clear every 5th and 10th level to unlock Coins, Emeralds, Crystals, Heroes, and rare gear—inspect & equip in one tap!" },
+            { "icon": "🎭", "title": "Free Unequip & Live Upgrade Preview FX", "desc": "Remove any helmet, weapon, visor, cape, aura, or hero anytime with Unequip, and see every upgrade effect animated live in the studio." },
+            { "icon": "👑", "title": "100% Opt-In VIP Control & Claimable Daily VIP Chest", "desc": "Toggle all 3 VIP modules including Phoenix Rebirth Core whenever you want, and claim your daily VIP Chest on the map at your own pace." },
+            { "icon": "🗺️", "title": "Balanced 15-World Economy & Progression Gates", "desc": "Upgrades, heroes, and cosmetics now unlock alongside your World 1–15 journey, making chests and victories truly rewarding." },
+            { "icon": "💡", "title": "Dynamic Pacing & Smart Ability Coach", "desc": "Enjoy smoother rhythm across stages plus a helpful Coach hint whenever you have an unlocked upgrade turned off." }
         ]
     },
     "ko": {
-        "title": "🚀 v1.7.5 — 혜택 중심 부활 버튼 & 9개 언어 100% 완벽 현지화",
-        "subtitle": "부활과 보상 버튼이 이제 내가 받을 혜택부터 먼저 안내하며, 맵 배지·이세계 설명·TV 키보드까지 모든 화면이 선택한 언어로 완벽히 표시됩니다!",
+        "title": "🚀 v1.8.0 — 30단계 토너먼트, 자유 해제 & 완벽한 VIP 제어",
+        "subtitle": "5레벨마다 찾아오는 토너먼트 보상, 자유로운 장비 해제, 실시간 강화 이펙트 미리보기 및 15개 월드 밸런스 개편!",
         "btnOk": "🚀 좋아요, 바로 시작!",
         "btnWeb": "🌐 전체 패치 노트 보기 ↗",
         "items": [
-            { "icon": "❤️", "title": "혜택이 먼저 보이는 직관적인 부활·보상 버튼", "desc": "그 자리에서 부활(+3 ♥ + 🛡)과 스테이지 보상 2배 버튼이 광고 조건보다 먼저 플레이어가 얻는 혜택을 명확히 안내합니다." },
-            { "icon": "🌍", "title": "9개 언어 100% 일치하는 UI & 이세계(Beyondverse) 번역", "desc": "지도 시즌 배지, 이세계 스테이지 설명, 부활 알림, 툴팁, 스마트폰 TV 패드 문구까지 빠짐없이 현지화되었습니다." },
-            { "icon": "👑", "title": "선택형 VIP 파워 모듈 & MK-II 자유 ON/OFF", "desc": "VIP 가입 후에도 익숙한 속도가 그대로 유지되며, 원할 때만 상점에서 VIP 모듈과 MK-II 보너스를 켤 수 있습니다." },
-            { "icon": "📞", "title": "통화 중 TV 자동 일시정지 & 원터치 재연결", "desc": "플레이 중 전화가 와도 게임이 안전하게 일시정지되며 같은 4자리 코드로 바로 다시 이어서 조작할 수 있습니다." },
-            { "icon": "⚡", "title": "최적화된 프레임 & 클라우드 프로필 동기화", "desc": "설정한 강화 ON/OFF 상태와 클리어 기록이 안전하게 저장됩니다." }
+            { "icon": "🏆", "title": "30단계 토너먼트 마일스톤 보상 (5–150레벨)", "desc": "5번째·10번째 스테이지마다 코인, 에메랄드, 크리스탈, 영웅과 희귀 장비를 획득하고 원터치로 바로 착용하세요!" },
+            { "icon": "🎭", "title": "자유로운 장비 해제 & 실시간 강화 이펙트", "desc": "투구, 무기, 바이저, 망토, 오라, 영웅까지 언제든 해제 가능하며 모든 강화 효과를 실시간 미리보기에서 확인할 수 있습니다." },
+            { "icon": "👑", "title": "100% 선택형 VIP & 매일 직접 여는 VIP 보물 상자", "desc": "불사조 부활 코어를 포함한 3종 VIP 모듈을 자유롭게 켜고 끄며 지도에서 일일 VIP 상자를 직접 수령하세요." },
+            { "icon": "🗺️", "title": "15개 월드 밸런스 경제 & 단계별 해금", "desc": "영웅, 강화, 장식 아이템이 월드 1–15 여정에 맞춰 균형 있게 개방되어 성장의 재미가 배가됩니다." },
+            { "icon": "💡", "title": "리듬감 있는 난이도 곡선 & 스마트 능력 코치", "desc": "월드마다 완급 조절이 적용되며 재도전 시 꺼진 강화가 있다면 한 번의 탭으로 바로 활성화할 수 있습니다." }
         ]
     },
     "ja": {
-        "title": "🚀 v1.7.5 — 報酬がひと目で分かる復活ボタン＆全9言語100%完全対応",
-        "subtitle": "復活・報酬ボタンがまず「得られるメリット」を先に表示するよう刷新され、マップバッジや異世界シナリオ、TVキーボードまで選択言語で統一されました！",
+        "title": "🚀 v1.8.0 — 30段階トーナメント、自由着脱＆完全選択制VIPアップデート",
+        "subtitle": "5ステージごとの豪華トーナメント報酬、装備の自由な取り外し、強化エフェクトのライブ試着＆15ワールド経済刷新が登場！",
         "btnOk": "🚀 最高！プレイ開始",
         "btnWeb": "🌐 リリースノート全文を見る ↗",
         "items": [
-            { "icon": "❤️", "title": "メリット優先のわかりやすい復活＆報酬ボタン", "desc": "倒れたその場からの復活(+3 ♥ + 🛡)やステージ報酬2倍ボタンで、受け取れる内容が先頭でひと目で分かります。" },
-            { "icon": "🌍", "title": "9言語すべてで混在ゼロのUI・異世界完全翻訳", "desc": "マップバッジ、異世界シナリオ説明、復活トースト、各種ヒント、TVゲームパッド表記まで選択中の言語に100%統一しました。" },
-            { "icon": "👑", "title": "選択式VIPモジュール＆MK-II自由切替", "desc": "VIPパスでも操作感は勝手に変わらず、ショップから自分の好きなタイミングだけで強化をON/OFFできます。" },
-            { "icon": "📞", "title": "着信時のTV自動ポーズ＆同じPINで自動再接続", "desc": "通話や画面切替が入ってもゲームが自動一時停止し、戻れば同じ番号でそのまま続きから操作できます。" },
-            { "icon": "⚡", "title": "快適ハイフレームレート＆クラウドセーブ連携", "desc": "強化設定やステージ進行状況がプロフィールにしっかり保存されます。" }
+            { "icon": "🏆", "title": "全30段階トーナメント報酬（レベル5〜150）", "desc": "5の倍数・10の倍数ステージ突破でコイン・エメラルド・クリスタル・ヒーローや限定装備を解放し、ワンタップで即装備！" },
+            { "icon": "🎭", "title": "全スロット取り外し対応＆強化FXライブ試着", "desc": "兜・背中装備・バイザー・マント・オーラ・ヒーローをいつでも外せ、強化効果のオーラやシールドもその場で確認できます。" },
+            { "icon": "👑", "title": "100%任意VIPコントロール＆毎日開けるVIP宝箱", "desc": "不死鳥リバースコアを含む3種のVIPモジュールを自在にON/OFFでき、デイリーVIP宝箱もマップから自分で受け取れます。" },
+            { "icon": "🗺️", "title": "15ワールド対応の成長バランス＆段階アンロック", "desc": "ヒーロー・強化・装飾品がワールド1〜15の冒険に合わせて順序よく開放され、報酬の達成感がアップしました。" },
+            { "icon": "💡", "title": "メリハリのある難易度＆スマート能力コーチ", "desc": "ステージごとに緩急あるペース配分と、OFFのままの強化をすぐ有効化できる親切コーチ機能を追加しました。" }
         ]
     },
     "zh": {
-        "title": "🚀 v1.7.5 — 收益优先复活按钮与 9 国语言 100% 完整本地化",
-        "subtitle": "复活与奖励按钮现已优先展示您可获得的收益，同时地图徽章、异界关卡说明与电视手柄键盘等界面已实现 9 种语言 100% 纯净显示！",
+        "title": "🚀 v1.8.0 — 30 阶段锦标赛、自由卸下与全掌控 VIP 系统",
+        "subtitle": "每 5 关解锁锦标赛豪礼、随时卸下任何外观或英雄、强化特效实时预览以及 15 世界平衡经济重塑现已上线！",
         "btnOk": "🚀 太棒了，立即开始！",
         "btnWeb": "🌐 查看完整更新日志 ↗",
         "items": [
-            { "icon": "❤️", "title": "收益优先的清晰复活与双倍奖励按钮", "desc": "原地复活 (+3 ♥ + 🛡) 及双倍奖励按钮现在首先告知您获得的收益，随后再标注观看广告说明。" },
-            { "icon": "🌍", "title": "9 种语言 100% 一致的界面与异界翻译", "desc": "全面补全战役徽章、异界场景介绍、复活提示、悬停提示以及电视手机手柄文案，消除外语混用。" },
-            { "icon": "👑", "title": "自主开关 VIP 强化模块与 MK-II 增益", "desc": "开通 VIP 后英雄手感保持熟悉稳定，所有 VIP 强化模块与 MK-II 效果均可由您随时手动开启或关闭。" },
-            { "icon": "📞", "title": "来电自动暂停 TV 游戏与原码断线重连", "desc": "电话来电自动暂停电视端关卡并保留配对码 5 分钟，返回手机即无缝继续操作。" },
-            { "icon": "⚡", "title": "丝滑高帧率体验与云端档案同步", "desc": "您的强化开关偏好与冒险进度将自动保存至个人云端档案。" }
+            { "icon": "🏆", "title": "30 阶段锦标赛里程碑奖励（第 5–150 关）", "desc": "每逢第 5 关和第 10 关即可解锁金币、翡翠、水晶、英雄或稀有饰品，点击即可跳转预览并立即装备！" },
+            { "icon": "🎭", "title": "自由卸下装备与强化特效实时预览", "desc": "随时卸下任意头盔、背饰、面罩、披风、光环与英雄；护盾、火焰、磁铁与 VIP 核心特效均可在预览窗实时展示。" },
+            { "icon": "👑", "title": "100% 自主开启 VIP 模块与每日 VIP 宝箱", "desc": "包含凤凰涅槃核心在内的 3 大 VIP 模块完全由你按需开关，每日 VIP 宝箱可在地图上自由领取。" },
+            { "icon": "🗺️", "title": "15 世界平衡经济与进度解锁门槛", "desc": "商店物品随世界 1–15 冒险进度逐步开放，宝箱与关卡奖励价值全面提升。" },
+            { "icon": "💡", "title": "张弛有度的关卡节奏与智能能力教练", "desc": "优化 15 世界节奏波峰与缓冲关，并在卡关时贴心提示一键开启已拥有但未启用的强化！" }
         ]
     },
     "ru": {
-        "title": "🚀 v1.7.5 — Понятные кнопки возрождения и 100% целостность 9 языков",
-        "subtitle": "Кнопки возрождения и бонусов теперь сначала показывают вашу награду, а каждый бейдж карты, описание Иного мира, подсказка и экран геймпада полностью переведены!",
+        "title": "🚀 v1.8.0 — Турнир из 30 этапов, снятие экипировки и полный контроль VIP",
+        "subtitle": "Крупные награды каждые 5 уровней, свободное снятие любых предметов, предпросмотр эффектов улучшений и сбалансированная экономика!",
         "btnOk": "🚀 ОТЛИЧНО, ПОЕХАЛИ!",
         "btnWeb": "🌐 Полный список изменений ↗",
         "items": [
-            { "icon": "❤️", "title": "Сначала награда — затем условие рекламы", "desc": "Кнопки возрождения на месте (+3 ♥ + 🛡) и удвоения наград теперь четко ставят вашу выгоду на первое место." },
-            { "icon": "🌍", "title": "100% точность всех 9 языков интерфейса", "desc": "Переведены бейдж карты, сценарии Иного мира, уведомления о возрождении, всплывающие подсказки и элементы пульта ТВ." },
-            { "icon": "👑", "title": "Добровольные VIP-модули и переключение MK-II", "desc": "При покупке VIP привычная скорость героя не меняется автоматически — все бонусы включаются и отключаются по вашему выбору." },
-            { "icon": "📞", "title": "Автопауза на ТВ при звонке и возврат по PIN", "desc": "Входящий звонок безопасно ставит игру на паузу и сохраняет 4-значный код подключения на 5 минут." },
-            { "icon": "⚡", "title": "Плавный геймплей и облачное сохранение", "desc": "Все ваши настройки улучшений и прогресс надежно синхронизируются." }
+            { "icon": "🏆", "title": "Турнир на 30 этапов и награды прогресса (Уровни 5–150)", "desc": "На каждом 5-м и 10-м уровне открывайте монеты, изумруды, кристаллы, героев и снаряжение с быстрой примеркой!" },
+            { "icon": "🎭", "title": "Свободное снятие предметов и предпросмотр эффектов", "desc": "Снимайте шлем, крылья, визор, плащ, ауру или героя в один клик и наблюдайте эффекты модулей прямо в окне героя." },
+            { "icon": "👑", "title": "100% добровольный VIP и ежедневный VIP-сундук", "desc": "Все 3 VIP-модуля (включая Ядро Феникса) включаются только по вашему желанию, а сундук на карте открывается вручную." },
+            { "icon": "🗺️", "title": "Экономика 15 миров с поэтапным открытием", "desc": "Герои, улучшения и косметика открываются по мере покорения миров 1–15, делая каждую победу ценнее." },
+            { "icon": "💡", "title": "Пилообразный ритм сложности и умный тренер", "desc": "Плавные перепады темпа и подсказка тренера для мгновенного включения неактивного улучшения после поражений." }
         ]
     },
     "it": {
-        "title": "🚀 v1.7.5 — Pulsanti Rinascita Chiari & Coerenza al 100% in 9 Lingue",
-        "subtitle": "I pulsanti di rinascita e ricompensa mostrano subito ciò che ottieni per primo; ogni badge, scenario Altro Universo, tooltip e comando TV è tradotto al 100%!",
+        "title": "🚀 v1.8.0 — Torneo in 30 Tappe, Rimozione Libera & VIP su Misura",
+        "subtitle": "Premi epici ogni 5 livelli, libertà di rimuovere ogni accessorio, anteprima live degli effetti potenziamento ed economia su 15 mondi!",
         "btnOk": "🚀 FANTASTICO, GIOCHIAMO!",
         "btnWeb": "🌐 Note di Rilascio Complete ↗",
         "items": [
-            { "icon": "❤️", "title": "Pulsanti orientati al vantaggio del giocatore", "desc": "Risorgi dal punto esatto (+3 ♥ + 🛡) o raddoppia i premi: ogni pulsante mette in risalto il beneficio prima della condizione video." },
-            { "icon": "🌍", "title": "Integrità totale nelle 9 lingue attive", "desc": "Badge mappa, descrizioni dell'Altro Universo, avvisi di rinascita, suggerimenti e gamepad TV sono localizzati senza testi estranei." },
-            { "icon": "👑", "title": "Moduli VIP e MK-II attivabili a tua scelta", "desc": "Il VIP Pass non altera più i comandi in automatico: attivi o disattivi ogni potenziamento e MK-II solo quando vuoi tu." },
-            { "icon": "📞", "title": "Pausa automatica TV su chiamata e riconnessione", "desc": "Le chiamate mettono al sicuro la partita TV e conservano il codice a 4 cifre per riprendere subito al rientro." },
-            { "icon": "⚡", "title": "Fluidità fino a 120 FPS e salvataggio cloud", "desc": "Le preferenze di potenziamento e i progressi restano sincronizzati nel tuo profilo." }
+            { "icon": "🏆", "title": "Torneo a 30 Tappe & Premi Progressivi (Livelli 5–150)", "desc": "Completa ogni 5° e 10° livello per ottenere Monete, Smeraldi, Cristalli, Eroi ed equipaggiamento da provare subito!" },
+            { "icon": "🎭", "title": "Rimozione Libera & Anteprima Effetti Potenziamento", "desc": "Rimuovi elmi, ali, visori, mantelli, aure o eroi quando vuoi e osserva gli effetti dei moduli direttamente nell'anteprima." },
+            { "icon": "👑", "title": "VIP 100% Opzionale & Forziere VIP Giornaliero", "desc": "Tutti e 3 i moduli VIP (incluso Nucleo Fenice) si attivano solo a tua scelta, e il Forziere VIP si apre manualmente dalla mappa." },
+            { "icon": "🗺️", "title": "Economia Bilanciata su 15 Mondi", "desc": "Eroi, potenziamenti e personalizzazioni seguono ora la progressione nei Mondi 1–15 con premi più soddisfacenti." },
+            { "icon": "💡", "title": "Ritmo a Dente di Sega & Coach Abilità", "desc": "Pacing equilibrato tra livelli respiro e sfide boss, più un suggerimento rapido per attivare i moduli spenti." }
         ]
     },
     "es": {
-        "title": "🚀 v1.7.5 — Botones de Revivir Claros e Integridad al 100% en 9 Idiomas",
-        "subtitle": "Los botones de revivir y recompensa destacan primero lo que ganas; ¡cada insignia, escenario del Otro Universo, pista y teclado TV está traducido al 100%!",
+        "title": "🚀 v1.8.0 — Torneo de 30 Etapas, Desequipado Libre y Control VIP Total",
+        "subtitle": "¡Grandes premios cada 5 niveles, quita cualquier accesorio cuando quieras, previsualiza mejoras en vivo y disfruta una economía equilibrada!",
         "btnOk": "🚀 ¡GENIAL, A JUGAR!",
         "btnWeb": "🌐 Notas de la Versión Completas ↗",
         "items": [
-            { "icon": "❤️", "title": "Botones enfocados primero en tu beneficio", "desc": "Revivir donde caíste (+3 ♥ + 🛡) y duplicar premios ahora explican primero la ventaja para el jugador antes del vídeo." },
-            { "icon": "🌍", "title": "Pureza total del idioma activo en los 9 paquetes", "desc": "Insignia del mapa, descripciones del Otro Universo, avisos de revivir, ayudas y mando móvil TV completamente localizados." },
-            { "icon": "👑", "title": "Módulos VIP y niveles MK-II activables a tu gusto", "desc": "Tu velocidad habitual no cambia sola con VIP; activa o pausa cada mejora y bonus MK-II cuando tú lo decidas." },
-            { "icon": "📞", "title": "Pausa automática en TV al recibir llamadas", "desc": "Las llamadas pausan la partida en TV al instante y mantienen el PIN listo 5 minutos para reconectar sin esfuerzo." },
-            { "icon": "⚡", "title": "Acción fluida hasta 120 FPS y guardado en la nube", "desc": "Tus ajustes de mejoras encendidas y progreso se sincronizan con tu perfil." }
+            { "icon": "🏆", "title": "Torneo de 30 Etapas y Recompensas (Niveles 5–150)", "desc": "Supera cada 5º y 10º nivel para desbloquear Monedas, Esmeraldas, Cristales, Héroes y equipo con acceso directo al estudio." },
+            { "icon": "🎭", "title": "Desequipado Libre y Vista Previa de Mejoras", "desc": "Quita cascos, alas, visores, capas, auras o héroes en un toque y contempla escudos, fuego o núcleos VIP en vivo." },
+            { "icon": "👑", "title": "VIP 100% a Tu Elección y Cofre VIP Diario", "desc": "Activa o apaga los 3 módulos VIP (incluido Núcleo Fénix) libremente y abre tu Cofre VIP diario cuando quieras en el mapa." },
+            { "icon": "🗺️", "title": "Economía Equilibrada por Mundos 1–15", "desc": "Los objetos ahora avanzan junto a tu progreso por los 15 mundos para que cada recompensa se sienta especial." },
+            { "icon": "💡", "title": "Ritmo Dinámico y Entrenador Inteligente", "desc": "Curva de dificultad equilibrada y aviso rápido para encender tus mejoras guardadas tras varios intentos." }
         ]
     },
     "fr": {
-        "title": "🚀 v1.7.5 — Boutons de Reprise Clairs & Cohérence 100% en 9 Langues",
-        "subtitle": "Les boutons de reprise et récompenses mettent d'abord en avant ce que vous gagnez ; badge de carte, scénarios Outre-Univers, infobulles et clavier TV sont traduits à 100% !",
+        "title": "🚀 v1.8.0 — Tournoi en 30 Étapes, Retrait Libre & Contrôle VIP Total",
+        "subtitle": "Récompenses tous les 5 niveaux, retrait libre de tout équipement, aperçu en direct des effets et économie rééquilibrée sur 15 mondes !",
         "btnOk": "🚀 SUPER, C'EST PARTI !",
         "btnWeb": "🌐 Notes de Version Complètes ↗",
         "items": [
-            { "icon": "❤️", "title": "Des boutons axés d'abord sur votre récompense", "desc": "Reprendre sur place (+3 ♥ + 🛡) et doubler les gains indiquent désormais votre avantage en premier, suivi de la vidéo." },
-            { "icon": "🌍", "title": "Aucune fuite de langue dans les 9 traductions", "desc": "Badge de carte, scénarios Outre-Univers, bannière de résurrection, infobulles et manette mobile TV sont 100% dans votre langue." },
-            { "icon": "👑", "title": "Modules VIP et bonus MK-II activables librement", "desc": "Le Pass VIP conserve vos sensations de jeu : activez ou coupez chaque module VIP et palier MK-II à votre rythme." },
-            { "icon": "📞", "title": "Pause auto TV lors d'un appel & reconnexion PIN", "desc": "Un appel met votre partie TV en pause et garde le code actif 5 minutes pour reprendre instantanément." },
-            { "icon": "⚡", "title": "Fluidité 120 FPS & sauvegarde cloud du profil", "desc": "Vos choix d'améliorations et votre progression restent synchronisés en toute sécurité." }
+            { "icon": "🏆", "title": "Tournoi en 30 Étapes & Paliers de Récompenses (Niv. 5–150)", "desc": "Gagnez pièces, émeraudes, cristaux, héros et équipements rares tous les 5 et 10 niveaux avec aperçu instantané !" },
+            { "icon": "🎭", "title": "Retrait Libre & Aperçu Animé des Améliorations", "desc": "Retirez casques, ailes, visières, capes, auras ou héros d'un clic et visualisez boucliers, feu et cœurs VIP en direct." },
+            { "icon": "👑", "title": "VIP 100% À la Carte & Coffre VIP Quotidien", "desc": "Activez librement les 3 modules VIP (dont Cœur Phénix) et ouvrez vous-même votre Coffre VIP quotidien sur la carte." },
+            { "icon": "🗺️", "title": "Économie Équilibrée sur les 15 Mondes", "desc": "Les objets se débloquent au rythme de votre progression dans les Mondes 1–15 pour valoriser chaque victoire." },
+            { "icon": "💡", "title": "Courbe de Difficulté Rythmée & Coach Tactique", "desc": "Un rythme plus naturel entre niveaux de répit et boss, plus un conseil rapide pour activer vos bonus éteints." }
         ]
     }
 };
